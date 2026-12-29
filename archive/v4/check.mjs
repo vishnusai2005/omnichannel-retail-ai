@@ -1,0 +1,143 @@
+import { chromium } from "playwright";
+import assert from "node:assert/strict";
+const browser = await chromium.launch({ channel: "chrome", headless: true });
+const page = await browser.newPage({ viewport: { width: 1420, height: 960 } });
+const errors = [];
+page.on("pageerror", (e) => errors.push(String(e)));
+page.on("response", (r) => {
+  if (r.status() >= 400 && !r.url().includes("favicon")) errors.push(r.url());
+});
+const click = async (name) =>
+  page.getByRole("button", { name, exact: true }).first().click();
+const wait = async (text) =>
+  page.getByText(text, { exact: false }).first().waitFor({ timeout: 10000 });
+const snap = async (key) => {
+  await page.waitForTimeout(1100);
+  await page.screenshot({
+    path: (process.env.SCREENSHOTS || "../.local/checks/") + key + ".png",
+    fullPage: true,
+  });
+};
+try {
+  await page.goto("http://127.0.0.1:8765/");
+  await wait("67,501,979");
+  await snap("overview");
+  await click("Next day");
+  await click("Hour");
+  await wait("busiest hour");
+  await click("Day");
+  await click("Event patterns");
+  await wait("Leading categories");
+  await click("Journeys");
+  await wait("Next channel");
+  let key = await page.locator("select").first().inputValue();
+  let pred = await (
+    await page.request.post("http://127.0.0.1:8765/predict", {
+      data: { id: key },
+    })
+  ).json();
+  for (const v of Object.values(pred.action))
+    await wait((v * 100).toFixed(1) + "%");
+  await snap("journey");
+  await click("See what happened");
+  await wait("Recorded follow-up");
+  await click("Hide follow-up");
+  await page.locator(".step summary").first().click();
+  await snap("history");
+  await click("A · Observed");
+  await wait("Next action");
+  await click("Explanations");
+  await wait("Integration residual");
+  const observed = page.waitForResponse(
+    (r) => r.url().endsWith("/explain") && r.status() === 200,
+  );
+  await click("B · Simulated");
+  await observed;
+  await wait("Integration residual");
+  await wait("top action prediction");
+  await click("Store visit");
+  await wait("chance of a store visit");
+  await click("What-if lab");
+  await click("Pickup with 30% off");
+  await click("Compare predictions");
+  await page
+    .getByRole("button", { name: "Save simulation" })
+    .and(page.locator(":enabled"))
+    .waitFor();
+  await snap("whatif");
+  await click("Save simulation");
+  await page.waitForFunction(() =>
+    document.body.textContent.includes("Change the stock"),
+  );
+  await click("Restore original");
+  await page
+    .waitForResponse((r) => r.url().endsWith("/predict"), { timeout: 3000 })
+    .catch(() => {});
+  await click("Stores & offers");
+  await wait("preferred");
+  await click("Eligible offers");
+  await click("Model results");
+  await wait("Confusion matrix");
+  await page
+    .locator("td")
+    .getByText("Matched GRU", { exact: true })
+    .first()
+    .waitFor({ timeout: 8000 });
+  await wait("Current Transformer");
+  await click("Purchase");
+  await page.getByLabel("Reference model").selectOption("full");
+  await wait("Does a longer history help?");
+  await page.getByLabel("Reference model").selectOption("v4_gru");
+  await wait("Compared with Matched GRU");
+  await click("Simulated channels");
+  await wait("interval for the change in switch F1");
+  await wait("Switch F1");
+  await click("Observed actions");
+  await page.getByLabel("Reference model").selectOption("v3");
+  await snap("results");
+  await click("Switches");
+  await wait("By direction");
+  await click("Maximum F1");
+  await click("Balanced accuracy");
+  await snap("switches");
+  for (const [tab, txt] of [
+    ["Ablations", "Which features made a difference?"],
+    ["Switches", "Simulated channel changes"],
+    ["Training", "Training history"],
+    ["Calibration", "Reliability"],
+  ]) {
+    await click(tab);
+    await wait(txt);
+  }
+  await click("Change theme");
+  await snap("calibration");
+  assert((await page.locator(".recharts-line-curve").count()) === 2);
+  assert((await page.locator(".recharts-line-dot").count()) >= 10);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await click("Overview");
+  await wait("Shopping activity");
+  await snap("mobile");
+  assert(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  );
+  await click("Model results");
+  await page
+    .locator("td")
+    .getByText("Matched GRU", { exact: true })
+    .first()
+    .waitFor({ timeout: 8000 });
+  assert(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  );
+  await page.goto("http://127.0.0.1:8765/presentation.html");
+  await page.keyboard.press("ArrowRight");
+  await wait("What can a November");
+  console.log({ key, model: pred.model, action: pred.action, errors });
+  assert.deepEqual(errors, []);
+} finally {
+  await browser.close();
+}

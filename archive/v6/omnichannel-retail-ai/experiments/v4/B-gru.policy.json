@@ -1,0 +1,53 @@
+{
+  "name": "B-gru",
+  "sha256": "6af07120ea319aa7fa9ad1a568fcd0ea63be4edc6aa8badaa4a8229a9332cd37",
+  "n": 727175,
+  "policy": {
+    "offset": [
+      0.0,
+      0.3499999940395355,
+      -0.25,
+      0.44999998807907104
+    ],
+    "validation_argmax": 0.41172737096825146,
+    "validation_policy": 0.43922550861835047
+  },
+  "action": {
+    "temperature": 0.8878599295924304,
+    "threshold": 0.55
+  },
+  "channel": {
+    "temperature": 1.003194400885953,
+    "threshold": 0.55
+  },
+  "switch": {
+    "all": {
+      "f1": 0.15,
+      "balanced": 0.31
+    },
+    "online_store": {
+      "f1": 0.13,
+      "balanced": 0.08
+    },
+    "web_store": {
+      "f1": 0.13,
+      "balanced": 0.08
+    },
+    "app_store": {
+      "f1": 0.13,
+      "balanced": 0.08
+    },
+    "web_app": {
+      "f1": 0.17,
+      "balanced": 0.17
+    },
+    "app_web": {
+      "f1": 0.19,
+      "balanced": 0.2
+    },
+    "store_online": {
+      "f1": 0.39,
+      "balanced": 0.48
+    }
+  }
+}

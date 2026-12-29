@@ -1,0 +1,105 @@
+{
+  "hashes": {
+    "experiments/v3_study/plan.md": "cfbb480d1c852f75710acca8da9cd3a9528c50cc02b2047e06de729601f9f1e6",
+    "training/v3_study.py": "83a8ebb8ed7dda1740f4c46d90deb4cac5d1042ec6b0218b875f6a2e8dab918c",
+    "models/revised.py": "80e1ea739190f5790810bf3f771da8e436abd9fb4296c462c856d59753d343e4",
+    "feature_engineering/v3_study.py": "83364899eccd92aa944c7167355059b2e2f4c7708549bdfc1fabf5499ed237ee",
+    "feature_engineering/v3_prior.py": "75b266f5df5cc67e458162024a35605cf14c6a6c316162109e9127af93d04dc1",
+    "common.py": "942f44346a66c2588132eb1db39def3fdac35a9230927b62d8e0ebe79f986f81",
+    "checkpoints/A-v3.pt": "6eb973de7f830c5800212135a9af3098b0544636f403928442e2887d05a0d4c3"
+  },
+  "configs": [
+    {
+      "name": "A",
+      "optimizer": "AdamW",
+      "rate": 0.004,
+      "batch": 4096,
+      "epochs": 4,
+      "schedule": "steps",
+      "dropout": 0.12,
+      "decay": 0.015,
+      "power": 0.42,
+      "encoding": "original"
+    },
+    {
+      "name": "B",
+      "optimizer": "AdamW",
+      "rate": 0.004,
+      "batch": 4096,
+      "epochs": 4,
+      "schedule": "steps",
+      "dropout": 0.12,
+      "decay": 0.015,
+      "power": 0.42,
+      "encoding": "history"
+    },
+    {
+      "name": "C",
+      "optimizer": "AdamW",
+      "rate": 0.003,
+      "batch": 2048,
+      "epochs": 6,
+      "schedule": "cosine",
+      "dropout": 0.09,
+      "decay": 0.01,
+      "power": 0.55,
+      "encoding": "history"
+    },
+    {
+      "name": "D",
+      "optimizer": "Adam",
+      "rate": 0.002,
+      "batch": 4096,
+      "epochs": 5,
+      "schedule": "cosine",
+      "dropout": 0.15,
+      "decay": 1e-05,
+      "power": 0.48,
+      "encoding": "history"
+    },
+    {
+      "name": "E",
+      "optimizer": "AdamW",
+      "rate": 0.005,
+      "batch": 4096,
+      "epochs": 7,
+      "schedule": "onecycle",
+      "dropout": 0.07,
+      "decay": 0.025,
+      "power": 0.61,
+      "encoding": "history"
+    },
+    {
+      "name": "F",
+      "optimizer": "AdamW",
+      "rate": 0.0035,
+      "batch": 2048,
+      "epochs": 5,
+      "schedule": "cosine",
+      "dropout": 0.18,
+      "decay": 0.035,
+      "power": 0.5,
+      "encoding": "original"
+    }
+  ],
+  "seed": 1947,
+  "device": "mps",
+  "fields": [
+    "Visit events",
+    "Prior item views",
+    "Prior item carts",
+    "Prior item purchases",
+    "Item gap",
+    "Visit item views",
+    "Time since cart",
+    "Same item as previous",
+    "Past month activity",
+    "Prior month gap",
+    "Prior month cart rate",
+    "Prior month purchase rate",
+    "Item cart rate",
+    "Item buy rate",
+    "Item quick exit rate",
+    "Category quick exit rate"
+  ]
+}

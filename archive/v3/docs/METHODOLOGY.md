@@ -1,0 +1,57 @@
+# Protocol and reproducibility
+
+## Source and target population
+
+The sole input is the supplied 2019-Nov.csv. Read reports/audit.json for the complete distributions. The original session token has 13,776,050 distinct non-null 64-bit digests. Session reconstruction creates 14,120,575 customer visits. These are different measures. Session IDs can recur, and the reconstruction also splits gaps exceeding 1,800 seconds. Missing session tokens share the same missing marker within a user until the token changes or the gap rule applies. Session conversion measures any subsequent or earlier purchase in the same visit, regardless of product. Duplicate detection compares 64-bit hashes excluding the ordering index. Collisions are possible.
+
+The unit is a stage-specific daily decision. After the first view of a UTC day, a second view can be the target but cannot generate a second view decision that day. A subsequent cart or purchase may start its own decision. This operational policy avoids alerting on every refresh. It changes the population and class mix. All 67,501,979 rows enter the stream. No random sampling is used for final training, validation or testing.
+
+With midnight November 1 UTC as zero, use half-open day intervals [0,5), [12,14) and [21,23) for decisions. Follow-up ends strictly before days 12, 21 and 30 respectively. Sorting uses customer, UTC second, then monotonically increasing CSV position in the single source. A gap of exactly seven days qualifies. Absence of a recorded next event means inactivity only if full follow-up exists. Dates outside the decision windows can supply history and labels. History begins on November 1, so earlier behaviour is unknown. Users can occur in multiple cohorts.
+
+## Storage and feature definitions
+
+PySpark runs three local workers with a 1,550 MB driver heap. Each sorted customer shard is read in turn with Polars. Numba uses a rolling buffer and cumulative counters. PyArrow independently checks Parquet metadata and streams session digests. For each split, data/features/NN contains an N by 8 by 35 float16 array with all B-only fields zero, plus [action, decision second, outcome second] labels. Separate arrays under data/simulated contain the eight synthetic fields in the SIM order declared in feature_engineering/build.py and [next channel, current channel] labels. The small gallery.json files intentionally merge both for display. The serving layer uses a BLAKE2b pseudonym. Raw Parquet retains original pseudonymous IDs. Keep both private.
+
+The canonical field order is common.FIELDS. Each token represents the state immediately after that event. Constant transforms avoid fitting on future data. The product, category and brand use 4,096, 512 and 1,024 hash or modulo buckets with separate embedding offsets. Collisions trade specificity for a bounded model. Missing brand maps to a fixed bucket. Price, elapsed gap, visit duration, counts and spend use scaled log1p. Hour is cyclic. Weekday, weekend, tenure and month progress represent time. Frequency counts include the current action. Conversion is purchases per event. Spend sums purchase-event prices without assuming item quantities. Abandonment counts completed cart visits without purchases divided by visits so far. Affinities and recent carts count matches among the prior seven events divided by seven. Relative price compares current price to the running mean, capped at four and divided by four. It is a price preference proxy, not a measured elasticity.
+
+## Simulated context
+
+PCG64 uses seed 5800 plus partition number. Distances are uniform integers 1–18 km at customer entry. Store ID equals one plus the source customer ID modulo 12. Stock exists with probability 0.72 and positive quantity is uniform from 1 to 20. Within 12 km an outlet is available with probability 0.90. Pickup requires nearby positive inventory and a 0.76 draw. An offer appears with probability 0.38 and gives 5–30% in five-point steps. Eligibility probability is 0.63. The web, app and store transition rule is on page 6 of the report. The maximum conditional store redraw probability is 0.71. Neither channel selection nor new context reads a future target. This is a stylised customer-event snapshot model, with no shared inventory ledger or stock depletion. A store-labelled view denotes hypothetical product browsing in a store. It does not prove a sale.
+
+The extra gallery outlet uses a pseudonym-seeded random draw over 4–12 km and 0–12 units. It does not affect training. Local edits affect only the PostgreSQL scenarios table. The what-if engine keeps all history fixed, constrains pickup to available stock and re-runs the same weights. Scenarios can be outside the synthetic training distribution.
+
+## Revised training and validation
+
+The repeat study leaves the original November splits, action labels, channel draws and eligible rows unchanged. The original test results were known before development. This is a repeated benchmark. A future month with no prior analysis would be needed for independent confirmation. Neither weights nor operating points use the November 22–23 targets. The original archive is in archive/v1.
+
+### Additional history
+
+The aligned files in data/v2 carry 16 extra values at the decision point. Twelve summarise events in the ongoing visit, earlier interactions with the same product, recent action and item recency. Each counter is read before it is incremented. Four describe item traffic, cart rate, purchase rate and price relative to prior prices across customers. For a decision in UTC six-hour block b, use only blocks [b−4, b). Early November histories truncate at midnight on November 1. The item statistics are rolling observed events, including earlier days of validation or testing when available at prediction time. They use no future target aggregates.
+
+For n events, c carts, p purchases and total price s, the four transformations are log(1+n)/8, 6(c+1)/(n+20), 20(p+0.25)/(n+20) and the clipped log of (current price+1)(n+1)/(s+current price+n+1). Missing histories yield a neutral price ratio. Numeric cohort checks compare each anchor time, event identity and hashed product with its original row. Additional tests perturb later inputs and verify that the current block is excluded from product features. The 768 serving histories receive the same additional values in PostgreSQL journey_context.
+
+### Model changes
+
+We keep a width-24 encoder with two heads, one pre-normalised residual block and eight prefix tokens. The feed-forward width increases from 48 to 64. Action, product, category and brand embeddings receive fixed relative weights 2, 0.2, 0.4 and 0.4. The normalised last token, observed numerical features, new history summaries and one-hot current action feed a two-layer GELU network. Synthetic inputs reach the channel branch only. Thus B shares the hidden representation and training gradients, while a stock edit at inference leaves the action score unchanged.
+
+The channel branch receives current channel, the six context values, nearby stock and effective eligible discount. These last two terms interact with current channel. The shared state enters with a scale of 0.025, giving the simulated context a direct route to the three channel logits. The learned model uses no generator transition coefficients. Switching probability equals one minus the calibrated probability of the current channel. The B objective adds masked channel cross-entropy and 0.5 times the binary stay/change loss to action loss. Inactivity has no channel or switch term.
+
+### Validation and fairness
+
+For each experiment we compared two configurations using four full epochs of AdamW, weight decay 0.015, norm clip 1, batch size 4,096 and rates 0.004, 0.003, 0.0015, 0.0006. Seed 317 initialises the weights. Epoch shuffles use 303 plus the zero-based epoch. Both omit weekday, weekend and calendar progress. Candidate v2 used inverse-frequency exponent 0.48 for action weighting. Candidate v3 additionally masks customer tenure and uses exponents 0.36 for carts and purchases, 0.68 for inactivity and unit weight for views. These changes are bundled, so the comparison cannot identify a single cause of a difference.
+
+A selects the highest validation macro F1. B uses 50% action macro F1, 15% channel macro F1, 20% switch average precision and 15% online-to-store average precision. After selection, a control GRU replaces the attention block under otherwise identical inputs and schedule. Five B variants each remove one feature family and retrain. Time removal masks time fields and explicit gaps. Behaviour removal masks aggregates, leaving item market statistics. Channel removal hides the history from the model. The evaluation formula still requires current channel to convert a destination probability to a switch probability.
+
+The original five baseline families and original Transformer retain their fitted parameters. All 21 entries undergo fresh inference in exactly the same order with label equality checks. The historical models had different features and a two-epoch budget. The matched GRUs are the cleaner architectural comparisons. No additional holdout was set aside inside validation. Multiple uses of validation may overfit that period.
+
+### Probability and decision rules
+
+The primary action comparison uses the maximum-probability class. A secondary rule fits three additive class offsets on validation logits by coordinate search, with the view offset fixed to zero. Two passes use grid spacings 0.10 and 0.05, each with 20 steps either side. We apply the same procedure to every model and report adjusted F1 separately. Probability bars, ECE, recommendations and explanations retain calibrated probabilities.
+
+Average precision summarises the precision-recall curve without choosing a cutoff. Reported switch F1 uses validation F1 cutoffs from 0.05 through 0.95 in steps of 0.02. We also report 0.50 and the threshold that maximises validation balanced accuracy on a 0.01 grid. The app’s switch flag uses balanced accuracy. This is a decision policy, separate from the ranking model. A lower alert rate can cost recall. No threshold is a real offer policy.
+
+
+Macro precision, recall and F1 average classes without weighting. Balanced accuracy equals macro recall. PR area uses one-vs-rest average precision. ROC area also uses one-vs-rest macro averaging. Brier sums squared probability errors per row, then averages. Top two uses the two largest class scores. Latency is a warmed 100-call mean on CPU, one example per call. Time for database, explanation and HTTP work is excluded. Test throughput includes streaming. Temperature minimises validation NLL between 0.3 and 5 for each learned head. Frequency baselines use their native probabilities. Switch thresholds maximise validation F1 over 0.05 to 0.95 in steps of 0.02. These thresholds differ from the recommendation confidence gates.
+
+Intervals are an exploratory paired bootstrap with 2,000 draws of 64 customer partitions with replacement, seed 830. Customers never split across buckets. This measures variability across groups under a fixed trained model and dates. It does not account for training seed uncertainty, seasonality, repeated analysis or selecting a particular metric. The earlier frozen switching probe belongs to the archived original study. The revised model trains its channel scores directly with an additional binary term.
+

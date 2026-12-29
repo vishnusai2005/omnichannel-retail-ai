@@ -1,0 +1,53 @@
+{
+  "name": "B-markov",
+  "sha256": "cc060b998a11d81827eb1eed8e5d59fc32f6a2b6ad5fdeea76db78c571cfd0e9",
+  "n": 727175,
+  "policy": {
+    "offset": [
+      0.0,
+      2.0,
+      2.0,
+      0.0
+    ],
+    "validation_argmax": 0.2211358811366021,
+    "validation_policy": 0.29496549815326295
+  },
+  "action": {
+    "temperature": 1.0,
+    "threshold": 0.55
+  },
+  "channel": {
+    "temperature": 1.0,
+    "threshold": 0.55
+  },
+  "switch": {
+    "all": {
+      "f1": 0.05,
+      "balanced": 0.43
+    },
+    "online_store": {
+      "f1": 0.05,
+      "balanced": 1.0
+    },
+    "web_store": {
+      "f1": 0.05,
+      "balanced": 1.0
+    },
+    "app_store": {
+      "f1": 0.05,
+      "balanced": 1.0
+    },
+    "web_app": {
+      "f1": 0.05,
+      "balanced": 1.0
+    },
+    "app_web": {
+      "f1": 0.05,
+      "balanced": 1.0
+    },
+    "store_online": {
+      "f1": 0.05,
+      "balanced": 1.0
+    }
+  }
+}

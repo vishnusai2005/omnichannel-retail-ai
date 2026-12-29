@@ -1,0 +1,180 @@
+{
+  "nov": {
+    "prior": {
+      "rows": 42448764,
+      "start": 1569888000,
+      "exclusive_end": 1572566400
+    },
+    "fields": [
+      "Seen last month",
+      "Prior month days",
+      "Prior month views",
+      "Prior month carts",
+      "Prior month purchases",
+      "Gap to previous month visit",
+      "Last month cart fraction",
+      "Last month purchase fraction",
+      "Last month short visits",
+      "Prior month item views",
+      "Prior month item carts",
+      "Prior month item purchases",
+      "Prior month category events",
+      "Prior month category buys",
+      "Prior month same stage",
+      "Prior month next cart within hour",
+      "Prior month next purchase within hour",
+      "Prior month gap over hour",
+      "Active days in last week",
+      "Events in last week",
+      "Carts in last week",
+      "Buys in last week",
+      "Earlier item views in last day",
+      "Earlier item carts in last day",
+      "Earlier category in last day",
+      "Earlier views in last minute",
+      "Earlier views in last hour",
+      "Earlier carts in last hour",
+      "Other items in last minute",
+      "Seconds from last matching view",
+      "Last matching view within 5s",
+      "Last matching view within 30s",
+      "Prior price change on item",
+      "Most recent gap at most 2s",
+      "Most recent gap at most 5s",
+      "Most recent gap over a day",
+      "Same visit and same item",
+      "Most recent view of different item",
+      "Same session after 30 minutes",
+      "Previous cart for this item"
+    ],
+    "coverage": {
+      "val": [
+        727175,
+        405592,
+        71034
+      ],
+      "test": [
+        595747,
+        281143,
+        34543
+      ]
+    }
+  },
+  "dec": {
+    "prior": {
+      "rows": 67501979,
+      "start": 1572566400,
+      "exclusive_end": 1575158400
+    },
+    "fields": [
+      "Seen last month",
+      "Prior month days",
+      "Prior month views",
+      "Prior month carts",
+      "Prior month purchases",
+      "Gap to previous month visit",
+      "Last month cart fraction",
+      "Last month purchase fraction",
+      "Last month short visits",
+      "Prior month item views",
+      "Prior month item carts",
+      "Prior month item purchases",
+      "Prior month category events",
+      "Prior month category buys",
+      "Prior month same stage",
+      "Prior month next cart within hour",
+      "Prior month next purchase within hour",
+      "Prior month gap over hour",
+      "Active days in last week",
+      "Events in last week",
+      "Carts in last week",
+      "Buys in last week",
+      "Earlier item views in last day",
+      "Earlier item carts in last day",
+      "Earlier category in last day",
+      "Earlier views in last minute",
+      "Earlier views in last hour",
+      "Earlier carts in last hour",
+      "Other items in last minute",
+      "Seconds from last matching view",
+      "Last matching view within 5s",
+      "Last matching view within 30s",
+      "Prior price change on item",
+      "Most recent gap at most 2s",
+      "Most recent gap at most 5s",
+      "Most recent gap over a day",
+      "Same visit and same item",
+      "Most recent view of different item",
+      "Same session after 30 minutes",
+      "Previous cart for this item"
+    ],
+    "coverage": {
+      "val": [
+        682041,
+        388971,
+        70613
+      ],
+      "test": [
+        951223,
+        481334,
+        66070
+      ]
+    }
+  },
+  "jan": {
+    "prior": {
+      "rows": 67542878,
+      "start": 1575158400,
+      "exclusive_end": 1577836800
+    },
+    "fields": [
+      "Seen last month",
+      "Prior month days",
+      "Prior month views",
+      "Prior month carts",
+      "Prior month purchases",
+      "Gap to previous month visit",
+      "Last month cart fraction",
+      "Last month purchase fraction",
+      "Last month short visits",
+      "Prior month item views",
+      "Prior month item carts",
+      "Prior month item purchases",
+      "Prior month category events",
+      "Prior month category buys",
+      "Prior month same stage",
+      "Prior month next cart within hour",
+      "Prior month next purchase within hour",
+      "Prior month gap over hour",
+      "Active days in last week",
+      "Events in last week",
+      "Carts in last week",
+      "Buys in last week",
+      "Earlier item views in last day",
+      "Earlier item carts in last day",
+      "Earlier category in last day",
+      "Earlier views in last minute",
+      "Earlier views in last hour",
+      "Earlier carts in last hour",
+      "Other items in last minute",
+      "Seconds from last matching view",
+      "Last matching view within 5s",
+      "Last matching view within 30s",
+      "Prior price change on item",
+      "Most recent gap at most 2s",
+      "Most recent gap at most 5s",
+      "Most recent gap over a day",
+      "Same visit and same item",
+      "Most recent view of different item",
+      "Same session after 30 minutes",
+      "Previous cart for this item"
+    ],
+    "coverage": {
+      "test": [
+        685827,
+        373750,
+        57920
+      ]
+    }
+  }
+}

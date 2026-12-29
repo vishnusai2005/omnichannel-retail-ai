@@ -1,0 +1,53 @@
+{
+  "name": "B-majority",
+  "sha256": "cdc45ff4148e5711aade050d537f50af15569760559ff3f29c17c98cb1d862de",
+  "n": 727175,
+  "policy": {
+    "offset": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "validation_argmax": 0.2211358811366021,
+    "validation_policy": 0.2211358811366021
+  },
+  "action": {
+    "temperature": 1.0,
+    "threshold": 0.55
+  },
+  "channel": {
+    "temperature": 1.0,
+    "threshold": 1.01
+  },
+  "switch": {
+    "all": {
+      "f1": 0.05,
+      "balanced": 0.84
+    },
+    "online_store": {
+      "f1": 0.05,
+      "balanced": 1.0
+    },
+    "web_store": {
+      "f1": 0.05,
+      "balanced": 1.0
+    },
+    "app_store": {
+      "f1": 0.05,
+      "balanced": 1.0
+    },
+    "web_app": {
+      "f1": 0.05,
+      "balanced": 1.0
+    },
+    "app_web": {
+      "f1": 0.05,
+      "balanced": 1.0
+    },
+    "store_online": {
+      "f1": 0.05,
+      "balanced": 1.0
+    }
+  }
+}

@@ -1,0 +1,3842 @@
+{
+  "d260edb7b1cf": {
+    "action": "View",
+    "seconds": 51,
+    "simulated_channel": "Store"
+  },
+  "d5e0c9def32a": {
+    "action": "View",
+    "seconds": 4243,
+    "simulated_channel": "App"
+  },
+  "e1937ba83d5a": {
+    "action": "View",
+    "seconds": 239464,
+    "simulated_channel": "Website"
+  },
+  "7d017af3ca38": {
+    "action": "View",
+    "seconds": 174,
+    "simulated_channel": "App"
+  },
+  "4391c3651a2e": {
+    "action": "View",
+    "seconds": 24206,
+    "simulated_channel": "Store"
+  },
+  "505abe684a69": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "daf5d2d7753c": {
+    "action": "View",
+    "seconds": 32,
+    "simulated_channel": "Website"
+  },
+  "94d38bc96c1f": {
+    "action": "View",
+    "seconds": 163,
+    "simulated_channel": "Store"
+  },
+  "e493db0d9847": {
+    "action": "View",
+    "seconds": 67,
+    "simulated_channel": "Website"
+  },
+  "ed55cd0abb31": {
+    "action": "View",
+    "seconds": 20,
+    "simulated_channel": "Store"
+  },
+  "9cc4df7bda8a": {
+    "action": "View",
+    "seconds": 271341,
+    "simulated_channel": "Website"
+  },
+  "1db0d337fcfa": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "5d0ae8197aa5": {
+    "action": "View",
+    "seconds": 24,
+    "simulated_channel": "Website"
+  },
+  "81037435bbbf": {
+    "action": "View",
+    "seconds": 114,
+    "simulated_channel": "App"
+  },
+  "224f52fbddc0": {
+    "action": "View",
+    "seconds": 118,
+    "simulated_channel": "App"
+  },
+  "14eb4c89bf16": {
+    "action": "View",
+    "seconds": 119,
+    "simulated_channel": "Store"
+  },
+  "d66dc71555e3": {
+    "action": "View",
+    "seconds": 41868,
+    "simulated_channel": "Website"
+  },
+  "ac03c9e5a1f7": {
+    "action": "View",
+    "seconds": 98312,
+    "simulated_channel": "Website"
+  },
+  "7176aa1833cb": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "8cbba5fa4d88": {
+    "action": "View",
+    "seconds": 107,
+    "simulated_channel": "Website"
+  },
+  "3b2acddb7b48": {
+    "action": "View",
+    "seconds": 263672,
+    "simulated_channel": "App"
+  },
+  "a635d8b11311": {
+    "action": "View",
+    "seconds": 80,
+    "simulated_channel": "Website"
+  },
+  "8e2662a6ca87": {
+    "action": "View",
+    "seconds": 132,
+    "simulated_channel": "Website"
+  },
+  "bfddfa4b12d0": {
+    "action": "View",
+    "seconds": 107,
+    "simulated_channel": "Website"
+  },
+  "af6a2e4ae253": {
+    "action": "View",
+    "seconds": 27,
+    "simulated_channel": "App"
+  },
+  "cf1321463a8d": {
+    "action": "View",
+    "seconds": 43,
+    "simulated_channel": "Website"
+  },
+  "52e0e7231616": {
+    "action": "View",
+    "seconds": 45,
+    "simulated_channel": "Website"
+  },
+  "da18fd79523e": {
+    "action": "View",
+    "seconds": 132,
+    "simulated_channel": "App"
+  },
+  "7a2ab46b340a": {
+    "action": "View",
+    "seconds": 35,
+    "simulated_channel": "App"
+  },
+  "e40e37c35bf3": {
+    "action": "View",
+    "seconds": 12366,
+    "simulated_channel": "Website"
+  },
+  "d3d6708869df": {
+    "action": "Cart",
+    "seconds": 9,
+    "simulated_channel": "Website"
+  },
+  "e261fd640e41": {
+    "action": "View",
+    "seconds": 42,
+    "simulated_channel": "Store"
+  },
+  "7a0d9edcf741": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "9bef5d4e3dbd": {
+    "action": "View",
+    "seconds": 14677,
+    "simulated_channel": "Website"
+  },
+  "5a88d1549dfa": {
+    "action": "View",
+    "seconds": 312617,
+    "simulated_channel": "Website"
+  },
+  "267b491d708d": {
+    "action": "View",
+    "seconds": 33,
+    "simulated_channel": "Store"
+  },
+  "86f939264271": {
+    "action": "View",
+    "seconds": 22,
+    "simulated_channel": "Website"
+  },
+  "fbfc38f99d99": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "0924f16f6efc": {
+    "action": "View",
+    "seconds": 172601,
+    "simulated_channel": "App"
+  },
+  "95ebcacaa0af": {
+    "action": "View",
+    "seconds": 15,
+    "simulated_channel": "App"
+  },
+  "ecda8a2bf1d9": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "b779cb3f6842": {
+    "action": "View",
+    "seconds": 130,
+    "simulated_channel": "Store"
+  },
+  "2b8fc89b35d7": {
+    "action": "View",
+    "seconds": 52,
+    "simulated_channel": "Website"
+  },
+  "6187fd018d90": {
+    "action": "View",
+    "seconds": 98728,
+    "simulated_channel": "Store"
+  },
+  "604a5a852508": {
+    "action": "View",
+    "seconds": 524103,
+    "simulated_channel": "App"
+  },
+  "981082483f5d": {
+    "action": "View",
+    "seconds": 56,
+    "simulated_channel": "Website"
+  },
+  "709ef3bdaeae": {
+    "action": "View",
+    "seconds": 480,
+    "simulated_channel": "Website"
+  },
+  "c4f9702b3a0a": {
+    "action": "View",
+    "seconds": 41,
+    "simulated_channel": "App"
+  },
+  "ce0cacb737ae": {
+    "action": "View",
+    "seconds": 21346,
+    "simulated_channel": "App"
+  },
+  "b4117d59d263": {
+    "action": "View",
+    "seconds": 28,
+    "simulated_channel": "Website"
+  },
+  "57a81e6d4e5e": {
+    "action": "View",
+    "seconds": 11472,
+    "simulated_channel": "App"
+  },
+  "cc5ccd8c4691": {
+    "action": "View",
+    "seconds": 259873,
+    "simulated_channel": "App"
+  },
+  "4199a6d75d47": {
+    "action": "View",
+    "seconds": 78,
+    "simulated_channel": "Website"
+  },
+  "80e58b8d6ddf": {
+    "action": "View",
+    "seconds": 47,
+    "simulated_channel": "Website"
+  },
+  "c1deb8a720dd": {
+    "action": "View",
+    "seconds": 88,
+    "simulated_channel": "Website"
+  },
+  "17a17cd744aa": {
+    "action": "Cart",
+    "seconds": 12,
+    "simulated_channel": "Website"
+  },
+  "7d5108c8427e": {
+    "action": "View",
+    "seconds": 4589,
+    "simulated_channel": "Store"
+  },
+  "3740f90ed55f": {
+    "action": "View",
+    "seconds": 164866,
+    "simulated_channel": "Store"
+  },
+  "a66ef0c61b34": {
+    "action": "View",
+    "seconds": 106,
+    "simulated_channel": "App"
+  },
+  "24cb6e1556a6": {
+    "action": "Cart",
+    "seconds": 111,
+    "simulated_channel": "Website"
+  },
+  "da3feacf7662": {
+    "action": "Cart",
+    "seconds": 21,
+    "simulated_channel": "App"
+  },
+  "db3ddc785385": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "c14f0e2126b0": {
+    "action": "View",
+    "seconds": 1850,
+    "simulated_channel": "Store"
+  },
+  "b440c1dd4a04": {
+    "action": "View",
+    "seconds": 630,
+    "simulated_channel": "Website"
+  },
+  "a671c74d3b6e": {
+    "action": "View",
+    "seconds": 303,
+    "simulated_channel": "Store"
+  },
+  "c2e17b741769": {
+    "action": "View",
+    "seconds": 6,
+    "simulated_channel": "Website"
+  },
+  "ee0324c2e8f2": {
+    "action": "View",
+    "seconds": 10,
+    "simulated_channel": "Website"
+  },
+  "537efbd799c1": {
+    "action": "View",
+    "seconds": 10,
+    "simulated_channel": "Store"
+  },
+  "15c972a26400": {
+    "action": "View",
+    "seconds": 50,
+    "simulated_channel": "Website"
+  },
+  "d5b6683fa095": {
+    "action": "View",
+    "seconds": 3,
+    "simulated_channel": "App"
+  },
+  "9afb1eeac9f8": {
+    "action": "View",
+    "seconds": 349262,
+    "simulated_channel": "App"
+  },
+  "8609bd557a90": {
+    "action": "View",
+    "seconds": 60,
+    "simulated_channel": "App"
+  },
+  "3932389b0db7": {
+    "action": "View",
+    "seconds": 1239,
+    "simulated_channel": "App"
+  },
+  "be3ccbdb3214": {
+    "action": "Cart",
+    "seconds": 3,
+    "simulated_channel": "Website"
+  },
+  "4c2b0ea990df": {
+    "action": "View",
+    "seconds": 7,
+    "simulated_channel": "Website"
+  },
+  "ce0a1cc7c449": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "e8a4cee6b604": {
+    "action": "View",
+    "seconds": 29,
+    "simulated_channel": "Website"
+  },
+  "e1fd1d703c1b": {
+    "action": "View",
+    "seconds": 438401,
+    "simulated_channel": "Store"
+  },
+  "c289a87fb882": {
+    "action": "View",
+    "seconds": 156764,
+    "simulated_channel": "Website"
+  },
+  "9ec283f9884a": {
+    "action": "View",
+    "seconds": 170714,
+    "simulated_channel": "Website"
+  },
+  "736b4848ddb8": {
+    "action": "View",
+    "seconds": 588330,
+    "simulated_channel": "Website"
+  },
+  "a564ccfc0171": {
+    "action": "View",
+    "seconds": 4706,
+    "simulated_channel": "Store"
+  },
+  "5a7df4b65339": {
+    "action": "View",
+    "seconds": 223395,
+    "simulated_channel": "Website"
+  },
+  "93ba2e7b4664": {
+    "action": "View",
+    "seconds": 16,
+    "simulated_channel": "Website"
+  },
+  "bd316dd44609": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "c1dc42abd7fc": {
+    "action": "View",
+    "seconds": 2,
+    "simulated_channel": "App"
+  },
+  "17038f4d6c7e": {
+    "action": "Cart",
+    "seconds": 47,
+    "simulated_channel": "App"
+  },
+  "da8963176362": {
+    "action": "View",
+    "seconds": 13,
+    "simulated_channel": "Store"
+  },
+  "433855318eed": {
+    "action": "View",
+    "seconds": 79,
+    "simulated_channel": "Store"
+  },
+  "af2761be9b10": {
+    "action": "View",
+    "seconds": 165429,
+    "simulated_channel": "Store"
+  },
+  "f8d9caef6fde": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "3da3a4c7273e": {
+    "action": "View",
+    "seconds": 36,
+    "simulated_channel": "Website"
+  },
+  "b6fe4a336d57": {
+    "action": "View",
+    "seconds": 264341,
+    "simulated_channel": "Website"
+  },
+  "5d00c2e3c61f": {
+    "action": "View",
+    "seconds": 176218,
+    "simulated_channel": "Store"
+  },
+  "38d084c46d25": {
+    "action": "View",
+    "seconds": 170958,
+    "simulated_channel": "Website"
+  },
+  "16fc91ae01d1": {
+    "action": "View",
+    "seconds": 34,
+    "simulated_channel": "Website"
+  },
+  "11664f1f0578": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "c1b5a6a4ee19": {
+    "action": "View",
+    "seconds": 294,
+    "simulated_channel": "Website"
+  },
+  "375b522af2dc": {
+    "action": "View",
+    "seconds": 1,
+    "simulated_channel": "App"
+  },
+  "b70fc017d61f": {
+    "action": "View",
+    "seconds": 75,
+    "simulated_channel": "Website"
+  },
+  "9e96ef464ff1": {
+    "action": "View",
+    "seconds": 35,
+    "simulated_channel": "App"
+  },
+  "d1e839410bc9": {
+    "action": "View",
+    "seconds": 384,
+    "simulated_channel": "Website"
+  },
+  "38ad49d5d275": {
+    "action": "Cart",
+    "seconds": 16,
+    "simulated_channel": "Store"
+  },
+  "b699b21a72b6": {
+    "action": "View",
+    "seconds": 55,
+    "simulated_channel": "App"
+  },
+  "c154c5a60859": {
+    "action": "View",
+    "seconds": 27,
+    "simulated_channel": "Website"
+  },
+  "a03876dbe203": {
+    "action": "View",
+    "seconds": 18,
+    "simulated_channel": "Website"
+  },
+  "bdb597b3ada6": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "c9590fea0488": {
+    "action": "View",
+    "seconds": 134,
+    "simulated_channel": "Website"
+  },
+  "0b2c619f63ad": {
+    "action": "View",
+    "seconds": 181,
+    "simulated_channel": "Website"
+  },
+  "f07653a04f1f": {
+    "action": "View",
+    "seconds": 147,
+    "simulated_channel": "App"
+  },
+  "de81a352fa1c": {
+    "action": "View",
+    "seconds": 36743,
+    "simulated_channel": "App"
+  },
+  "c022d3779044": {
+    "action": "View",
+    "seconds": 16,
+    "simulated_channel": "Website"
+  },
+  "391ed592e557": {
+    "action": "View",
+    "seconds": 35,
+    "simulated_channel": "App"
+  },
+  "caaa2f63c8c4": {
+    "action": "View",
+    "seconds": 17,
+    "simulated_channel": "App"
+  },
+  "dc20aa177775": {
+    "action": "View",
+    "seconds": 11,
+    "simulated_channel": "App"
+  },
+  "2658f8a044a2": {
+    "action": "View",
+    "seconds": 78,
+    "simulated_channel": "Website"
+  },
+  "681d2b45f6b2": {
+    "action": "View",
+    "seconds": 5,
+    "simulated_channel": "Website"
+  },
+  "94a6776ce341": {
+    "action": "View",
+    "seconds": 259299,
+    "simulated_channel": "Store"
+  },
+  "04e37f37a021": {
+    "action": "View",
+    "seconds": 436468,
+    "simulated_channel": "Store"
+  },
+  "463bb8b01d9c": {
+    "action": "View",
+    "seconds": 8,
+    "simulated_channel": "Store"
+  },
+  "d6849cb523c6": {
+    "action": "View",
+    "seconds": 252675,
+    "simulated_channel": "App"
+  },
+  "b8d1511c23e0": {
+    "action": "View",
+    "seconds": 279,
+    "simulated_channel": "App"
+  },
+  "d195bfbfb323": {
+    "action": "View",
+    "seconds": 102,
+    "simulated_channel": "Website"
+  },
+  "49a04e7cabfc": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "f77fb48e6f11": {
+    "action": "View",
+    "seconds": 257563,
+    "simulated_channel": "Store"
+  },
+  "858c7f5b246b": {
+    "action": "View",
+    "seconds": 241601,
+    "simulated_channel": "Store"
+  },
+  "c0e1fff69e99": {
+    "action": "View",
+    "seconds": 13,
+    "simulated_channel": "App"
+  },
+  "733c0fa72bec": {
+    "action": "View",
+    "seconds": 233,
+    "simulated_channel": "Store"
+  },
+  "1655939ae684": {
+    "action": "View",
+    "seconds": 184,
+    "simulated_channel": "Store"
+  },
+  "c97e99836ad6": {
+    "action": "View",
+    "seconds": 57,
+    "simulated_channel": "Store"
+  },
+  "1d7cb65a4cf9": {
+    "action": "View",
+    "seconds": 66281,
+    "simulated_channel": "Store"
+  },
+  "6cff61739341": {
+    "action": "View",
+    "seconds": 78,
+    "simulated_channel": "Website"
+  },
+  "301a2c3d1a3a": {
+    "action": "View",
+    "seconds": 36,
+    "simulated_channel": "Store"
+  },
+  "287dfc460ce2": {
+    "action": "View",
+    "seconds": 43,
+    "simulated_channel": "App"
+  },
+  "fffeed3a65a3": {
+    "action": "View",
+    "seconds": 290,
+    "simulated_channel": "Store"
+  },
+  "43ccf7d4a86d": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "271d64bd24e1": {
+    "action": "View",
+    "seconds": 220,
+    "simulated_channel": "Store"
+  },
+  "4366b86aa1c3": {
+    "action": "View",
+    "seconds": 51845,
+    "simulated_channel": "App"
+  },
+  "e5905a086540": {
+    "action": "View",
+    "seconds": 13734,
+    "simulated_channel": "Store"
+  },
+  "85fc8a6f325d": {
+    "action": "View",
+    "seconds": 20,
+    "simulated_channel": "Store"
+  },
+  "c28f10deb8b2": {
+    "action": "View",
+    "seconds": 1750,
+    "simulated_channel": "Website"
+  },
+  "36398512c143": {
+    "action": "View",
+    "seconds": 25,
+    "simulated_channel": "Website"
+  },
+  "cbc65fda622b": {
+    "action": "View",
+    "seconds": 72,
+    "simulated_channel": "Store"
+  },
+  "8dd89c3dfff4": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "65a9f9ae1f9a": {
+    "action": "View",
+    "seconds": 277185,
+    "simulated_channel": "App"
+  },
+  "99efa085db26": {
+    "action": "View",
+    "seconds": 171943,
+    "simulated_channel": "Store"
+  },
+  "3c3b487d4f70": {
+    "action": "View",
+    "seconds": 3,
+    "simulated_channel": "App"
+  },
+  "81bbb2845cf4": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "e9c38ae970fe": {
+    "action": "View",
+    "seconds": 160,
+    "simulated_channel": "Website"
+  },
+  "bc3584073fe4": {
+    "action": "View",
+    "seconds": 80,
+    "simulated_channel": "App"
+  },
+  "3a4eedf40b12": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "acce7cd4e029": {
+    "action": "View",
+    "seconds": 27,
+    "simulated_channel": "App"
+  },
+  "d96131c8f09a": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "f7f409f86e72": {
+    "action": "View",
+    "seconds": 536101,
+    "simulated_channel": "Website"
+  },
+  "0be8493c522e": {
+    "action": "View",
+    "seconds": 184,
+    "simulated_channel": "Store"
+  },
+  "fddb5ce66332": {
+    "action": "View",
+    "seconds": 3225,
+    "simulated_channel": "App"
+  },
+  "c8791af4e6eb": {
+    "action": "View",
+    "seconds": 294,
+    "simulated_channel": "Store"
+  },
+  "910e0782411d": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "9cf3d3125891": {
+    "action": "View",
+    "seconds": 132,
+    "simulated_channel": "Website"
+  },
+  "0a64bfb5b24d": {
+    "action": "View",
+    "seconds": 620,
+    "simulated_channel": "Store"
+  },
+  "78ebdc206164": {
+    "action": "View",
+    "seconds": 15,
+    "simulated_channel": "App"
+  },
+  "1d11a309be27": {
+    "action": "View",
+    "seconds": 1587,
+    "simulated_channel": "Website"
+  },
+  "321c08e63517": {
+    "action": "View",
+    "seconds": 421,
+    "simulated_channel": "Website"
+  },
+  "1bef798cd682": {
+    "action": "View",
+    "seconds": 376983,
+    "simulated_channel": "Website"
+  },
+  "219923733d8d": {
+    "action": "View",
+    "seconds": 103,
+    "simulated_channel": "Website"
+  },
+  "868de85706fa": {
+    "action": "View",
+    "seconds": 130,
+    "simulated_channel": "App"
+  },
+  "6b5f1286633e": {
+    "action": "View",
+    "seconds": 64,
+    "simulated_channel": "Website"
+  },
+  "aecf4908d582": {
+    "action": "View",
+    "seconds": 45,
+    "simulated_channel": "Website"
+  },
+  "2e4c14c29b72": {
+    "action": "View",
+    "seconds": 529673,
+    "simulated_channel": "Store"
+  },
+  "675059202239": {
+    "action": "View",
+    "seconds": 25,
+    "simulated_channel": "Website"
+  },
+  "d933e08ba7a7": {
+    "action": "View",
+    "seconds": 13593,
+    "simulated_channel": "App"
+  },
+  "3708dff93208": {
+    "action": "View",
+    "seconds": 268285,
+    "simulated_channel": "Website"
+  },
+  "d193c5deba00": {
+    "action": "View",
+    "seconds": 122,
+    "simulated_channel": "App"
+  },
+  "1409efbe7ec5": {
+    "action": "View",
+    "seconds": 24,
+    "simulated_channel": "App"
+  },
+  "b9cfe840ff4f": {
+    "action": "View",
+    "seconds": 499956,
+    "simulated_channel": "Website"
+  },
+  "acf05852911f": {
+    "action": "View",
+    "seconds": 209476,
+    "simulated_channel": "App"
+  },
+  "d28cdce1449c": {
+    "action": "View",
+    "seconds": 10,
+    "simulated_channel": "Website"
+  },
+  "28317d3140a2": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "af3900335cd5": {
+    "action": "View",
+    "seconds": 170352,
+    "simulated_channel": "Store"
+  },
+  "512e83c78b7b": {
+    "action": "View",
+    "seconds": 218,
+    "simulated_channel": "Website"
+  },
+  "1ecc9d232155": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "97b65c770e28": {
+    "action": "View",
+    "seconds": 39,
+    "simulated_channel": "Website"
+  },
+  "c66132ef8c92": {
+    "action": "View",
+    "seconds": 13,
+    "simulated_channel": "App"
+  },
+  "ad87dc12b3ef": {
+    "action": "View",
+    "seconds": 241503,
+    "simulated_channel": "App"
+  },
+  "52d3395b75ff": {
+    "action": "View",
+    "seconds": 191,
+    "simulated_channel": "App"
+  },
+  "c66bfe315e9b": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "22a6efbe72f1": {
+    "action": "View",
+    "seconds": 432239,
+    "simulated_channel": "Website"
+  },
+  "8b0fe69c9be8": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "cab5e5c3ca12": {
+    "action": "View",
+    "seconds": 3823,
+    "simulated_channel": "App"
+  },
+  "2143fb209ef8": {
+    "action": "View",
+    "seconds": 118,
+    "simulated_channel": "Website"
+  },
+  "370894cc566a": {
+    "action": "View",
+    "seconds": 10405,
+    "simulated_channel": "App"
+  },
+  "79bfaefa09fe": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "818103628efa": {
+    "action": "View",
+    "seconds": 39,
+    "simulated_channel": "Store"
+  },
+  "c7dc8126f6f5": {
+    "action": "View",
+    "seconds": 903,
+    "simulated_channel": "Store"
+  },
+  "b39ced090849": {
+    "action": "View",
+    "seconds": 151,
+    "simulated_channel": "Website"
+  },
+  "2ec609654e1b": {
+    "action": "View",
+    "seconds": 42,
+    "simulated_channel": "Website"
+  },
+  "8f64c1efa4db": {
+    "action": "View",
+    "seconds": 14596,
+    "simulated_channel": "App"
+  },
+  "4776c7eee977": {
+    "action": "View",
+    "seconds": 368,
+    "simulated_channel": "Store"
+  },
+  "ad2ffef66f2c": {
+    "action": "View",
+    "seconds": 129,
+    "simulated_channel": "App"
+  },
+  "4c898841a209": {
+    "action": "View",
+    "seconds": 84,
+    "simulated_channel": "Website"
+  },
+  "07f4b300c4ef": {
+    "action": "View",
+    "seconds": 40,
+    "simulated_channel": "Store"
+  },
+  "67442bc6fd10": {
+    "action": "View",
+    "seconds": 38,
+    "simulated_channel": "App"
+  },
+  "784e33d14646": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "aee247125ed5": {
+    "action": "View",
+    "seconds": 5604,
+    "simulated_channel": "Website"
+  },
+  "85c4ca685049": {
+    "action": "View",
+    "seconds": 35,
+    "simulated_channel": "Store"
+  },
+  "dad4e1cd8137": {
+    "action": "View",
+    "seconds": 420,
+    "simulated_channel": "Website"
+  },
+  "9fd1683c60eb": {
+    "action": "View",
+    "seconds": 9,
+    "simulated_channel": "Website"
+  },
+  "e87ce42cbd5c": {
+    "action": "View",
+    "seconds": 494034,
+    "simulated_channel": "Website"
+  },
+  "cc4138900e7e": {
+    "action": "View",
+    "seconds": 2609,
+    "simulated_channel": "Store"
+  },
+  "7a8fe8219bba": {
+    "action": "View",
+    "seconds": 257194,
+    "simulated_channel": "App"
+  },
+  "63eb90b75133": {
+    "action": "View",
+    "seconds": 5,
+    "simulated_channel": "App"
+  },
+  "0d04d43a880f": {
+    "action": "View",
+    "seconds": 117,
+    "simulated_channel": "App"
+  },
+  "0216e23b787e": {
+    "action": "View",
+    "seconds": 198995,
+    "simulated_channel": "Store"
+  },
+  "2a615df87c90": {
+    "action": "View",
+    "seconds": 119,
+    "simulated_channel": "Store"
+  },
+  "b9ce9c5b1996": {
+    "action": "View",
+    "seconds": 67,
+    "simulated_channel": "App"
+  },
+  "12998d60ec85": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "5bcf3e7e8051": {
+    "action": "View",
+    "seconds": 269031,
+    "simulated_channel": "App"
+  },
+  "17b75a14d86f": {
+    "action": "View",
+    "seconds": 111,
+    "simulated_channel": "Website"
+  },
+  "54c5d5153e26": {
+    "action": "View",
+    "seconds": 77,
+    "simulated_channel": "Website"
+  },
+  "c62a4af63e1e": {
+    "action": "View",
+    "seconds": 278303,
+    "simulated_channel": "Website"
+  },
+  "e37c82682628": {
+    "action": "View",
+    "seconds": 40,
+    "simulated_channel": "App"
+  },
+  "bd9918347f40": {
+    "action": "View",
+    "seconds": 149170,
+    "simulated_channel": "App"
+  },
+  "b8d0561a8b3c": {
+    "action": "View",
+    "seconds": 73,
+    "simulated_channel": "Website"
+  },
+  "eeed77b764ef": {
+    "action": "View",
+    "seconds": 3644,
+    "simulated_channel": "Store"
+  },
+  "af320449d8cf": {
+    "action": "View",
+    "seconds": 109,
+    "simulated_channel": "App"
+  },
+  "3af99d87a4a0": {
+    "action": "Cart",
+    "seconds": 34,
+    "simulated_channel": "Store"
+  },
+  "dba7d64e46b3": {
+    "action": "View",
+    "seconds": 110,
+    "simulated_channel": "Website"
+  },
+  "e00230eccbe1": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "c2e9937fb1d2": {
+    "action": "View",
+    "seconds": 242210,
+    "simulated_channel": "App"
+  },
+  "66dcf6eeddcb": {
+    "action": "View",
+    "seconds": 116,
+    "simulated_channel": "Store"
+  },
+  "f2c669ddca34": {
+    "action": "View",
+    "seconds": 109,
+    "simulated_channel": "Store"
+  },
+  "493817c373fd": {
+    "action": "View",
+    "seconds": 31,
+    "simulated_channel": "Website"
+  },
+  "dfc6a7b103fc": {
+    "action": "View",
+    "seconds": 174394,
+    "simulated_channel": "App"
+  },
+  "68524487fa74": {
+    "action": "View",
+    "seconds": 63,
+    "simulated_channel": "Website"
+  },
+  "783d3880b0e1": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "a23777564e66": {
+    "action": "View",
+    "seconds": 271752,
+    "simulated_channel": "App"
+  },
+  "88c878c1be64": {
+    "action": "View",
+    "seconds": 8839,
+    "simulated_channel": "App"
+  },
+  "29c28dcc7526": {
+    "action": "View",
+    "seconds": 11,
+    "simulated_channel": "App"
+  },
+  "98f80f8ecbb4": {
+    "action": "View",
+    "seconds": 45,
+    "simulated_channel": "App"
+  },
+  "6f760f4bff8b": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "5d3bbb445665": {
+    "action": "View",
+    "seconds": 112,
+    "simulated_channel": "App"
+  },
+  "b939809f1d7a": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "8c2298851466": {
+    "action": "View",
+    "seconds": 73,
+    "simulated_channel": "App"
+  },
+  "c28c65102444": {
+    "action": "View",
+    "seconds": 235701,
+    "simulated_channel": "Website"
+  },
+  "60a383e734e2": {
+    "action": "View",
+    "seconds": 231763,
+    "simulated_channel": "Store"
+  },
+  "86cabbbbf47d": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "25d6ca49d3ab": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "a8e0dd4144bc": {
+    "action": "View",
+    "seconds": 18,
+    "simulated_channel": "Website"
+  },
+  "b136b259ee18": {
+    "action": "View",
+    "seconds": 81959,
+    "simulated_channel": "Website"
+  },
+  "a6c66bd750d2": {
+    "action": "View",
+    "seconds": 167354,
+    "simulated_channel": "App"
+  },
+  "f84d0b5901a7": {
+    "action": "View",
+    "seconds": 183,
+    "simulated_channel": "Website"
+  },
+  "7e58ca8454a0": {
+    "action": "View",
+    "seconds": 13636,
+    "simulated_channel": "App"
+  },
+  "be83c70672c9": {
+    "action": "View",
+    "seconds": 50,
+    "simulated_channel": "Website"
+  },
+  "bc8359bb37a5": {
+    "action": "View",
+    "seconds": 416051,
+    "simulated_channel": "App"
+  },
+  "8989c12294ee": {
+    "action": "View",
+    "seconds": 49,
+    "simulated_channel": "App"
+  },
+  "4de06c5d8f9e": {
+    "action": "View",
+    "seconds": 38,
+    "simulated_channel": "Store"
+  },
+  "fc962a03a352": {
+    "action": "View",
+    "seconds": 208608,
+    "simulated_channel": "Website"
+  },
+  "8a2b3766c20f": {
+    "action": "View",
+    "seconds": 46,
+    "simulated_channel": "Website"
+  },
+  "71f4a32b6433": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "096f42bf505f": {
+    "action": "View",
+    "seconds": 1,
+    "simulated_channel": "Website"
+  },
+  "38e7d2e41a4d": {
+    "action": "View",
+    "seconds": 37,
+    "simulated_channel": "Website"
+  },
+  "c3e3abada53e": {
+    "action": "View",
+    "seconds": 46,
+    "simulated_channel": "Website"
+  },
+  "f5cc15c2eeca": {
+    "action": "View",
+    "seconds": 22,
+    "simulated_channel": "Store"
+  },
+  "fdab91db1f6e": {
+    "action": "Cart",
+    "seconds": 3,
+    "simulated_channel": "App"
+  },
+  "2d2b4b792cb5": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "fe515eaebf17": {
+    "action": "View",
+    "seconds": 145,
+    "simulated_channel": "Store"
+  },
+  "5ded8f1a2a11": {
+    "action": "View",
+    "seconds": 128,
+    "simulated_channel": "App"
+  },
+  "5a4bbaf45437": {
+    "action": "Cart",
+    "seconds": 36,
+    "simulated_channel": "Website"
+  },
+  "e5b09a0c4a2d": {
+    "action": "View",
+    "seconds": 56941,
+    "simulated_channel": "Website"
+  },
+  "55e70095f882": {
+    "action": "View",
+    "seconds": 451,
+    "simulated_channel": "Website"
+  },
+  "53d4b15858e1": {
+    "action": "View",
+    "seconds": 7,
+    "simulated_channel": "Website"
+  },
+  "264b8c494f5c": {
+    "action": "View",
+    "seconds": 383,
+    "simulated_channel": "App"
+  },
+  "ee34c278cd7c": {
+    "action": "View",
+    "seconds": 109299,
+    "simulated_channel": "Store"
+  },
+  "ba4b488a5c54": {
+    "action": "View",
+    "seconds": 27,
+    "simulated_channel": "Store"
+  },
+  "9484f579fd34": {
+    "action": "View",
+    "seconds": 72857,
+    "simulated_channel": "App"
+  },
+  "a1ed91241f6c": {
+    "action": "View",
+    "seconds": 35,
+    "simulated_channel": "Website"
+  },
+  "82e0782f3b96": {
+    "action": "View",
+    "seconds": 58,
+    "simulated_channel": "Store"
+  },
+  "83664266abe3": {
+    "action": "View",
+    "seconds": 59,
+    "simulated_channel": "Website"
+  },
+  "5816bb5c12be": {
+    "action": "View",
+    "seconds": 51,
+    "simulated_channel": "Store"
+  },
+  "97bb0804c48c": {
+    "action": "View",
+    "seconds": 47,
+    "simulated_channel": "Store"
+  },
+  "becd57367765": {
+    "action": "View",
+    "seconds": 119824,
+    "simulated_channel": "Website"
+  },
+  "d7a276ecb144": {
+    "action": "View",
+    "seconds": 73,
+    "simulated_channel": "Website"
+  },
+  "be38d3469c70": {
+    "action": "View",
+    "seconds": 56,
+    "simulated_channel": "Website"
+  },
+  "de1e7b47caf3": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "6b6eb4440f8b": {
+    "action": "View",
+    "seconds": 422761,
+    "simulated_channel": "Website"
+  },
+  "dc3f7ac6c2cd": {
+    "action": "View",
+    "seconds": 70,
+    "simulated_channel": "App"
+  },
+  "a16d51cdfa1d": {
+    "action": "View",
+    "seconds": 96,
+    "simulated_channel": "App"
+  },
+  "502ae4e6d96f": {
+    "action": "View",
+    "seconds": 992,
+    "simulated_channel": "Store"
+  },
+  "c3abe0742ce7": {
+    "action": "View",
+    "seconds": 68,
+    "simulated_channel": "App"
+  },
+  "f3b4438ca3ff": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "f89a924c069a": {
+    "action": "View",
+    "seconds": 39,
+    "simulated_channel": "Store"
+  },
+  "fb96e6909c6c": {
+    "action": "View",
+    "seconds": 446104,
+    "simulated_channel": "Store"
+  },
+  "229c92d82df6": {
+    "action": "View",
+    "seconds": 249579,
+    "simulated_channel": "App"
+  },
+  "efa0c7bb0982": {
+    "action": "View",
+    "seconds": 212559,
+    "simulated_channel": "Website"
+  },
+  "a3c171fd98bc": {
+    "action": "View",
+    "seconds": 34,
+    "simulated_channel": "App"
+  },
+  "3a90018c83f2": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "77dfd7632b40": {
+    "action": "View",
+    "seconds": 522881,
+    "simulated_channel": "Website"
+  },
+  "b559e28c4b0e": {
+    "action": "View",
+    "seconds": 604010,
+    "simulated_channel": "App"
+  },
+  "000228eef7a8": {
+    "action": "View",
+    "seconds": 12,
+    "simulated_channel": "Website"
+  },
+  "cebff9637531": {
+    "action": "Cart",
+    "seconds": 580,
+    "simulated_channel": "Website"
+  },
+  "53eb9f134e45": {
+    "action": "View",
+    "seconds": 23,
+    "simulated_channel": "Website"
+  },
+  "10b06e0b664e": {
+    "action": "View",
+    "seconds": 9688,
+    "simulated_channel": "Website"
+  },
+  "e194479ea575": {
+    "action": "View",
+    "seconds": 16,
+    "simulated_channel": "Website"
+  },
+  "914d01bab5c5": {
+    "action": "View",
+    "seconds": 27,
+    "simulated_channel": "Store"
+  },
+  "77763eb46df2": {
+    "action": "View",
+    "seconds": 145,
+    "simulated_channel": "Store"
+  },
+  "04a6216e1e3f": {
+    "action": "View",
+    "seconds": 30654,
+    "simulated_channel": "Store"
+  },
+  "50246714d4e6": {
+    "action": "View",
+    "seconds": 112,
+    "simulated_channel": "App"
+  },
+  "dd4a3746f080": {
+    "action": "View",
+    "seconds": 13258,
+    "simulated_channel": "App"
+  },
+  "88d0f4b234ed": {
+    "action": "View",
+    "seconds": 43,
+    "simulated_channel": "Website"
+  },
+  "b0637681f422": {
+    "action": "View",
+    "seconds": 2968,
+    "simulated_channel": "App"
+  },
+  "023cc8ec6f83": {
+    "action": "View",
+    "seconds": 53,
+    "simulated_channel": "Website"
+  },
+  "5f319194eb9f": {
+    "action": "View",
+    "seconds": 50,
+    "simulated_channel": "App"
+  },
+  "43df64bef437": {
+    "action": "View",
+    "seconds": 73,
+    "simulated_channel": "Website"
+  },
+  "f323e9b7a57f": {
+    "action": "View",
+    "seconds": 276667,
+    "simulated_channel": "App"
+  },
+  "57195f98c0e3": {
+    "action": "View",
+    "seconds": 345286,
+    "simulated_channel": "App"
+  },
+  "63719776256e": {
+    "action": "View",
+    "seconds": 524352,
+    "simulated_channel": "Website"
+  },
+  "feee41a655d9": {
+    "action": "View",
+    "seconds": 43,
+    "simulated_channel": "App"
+  },
+  "a5e140f531c6": {
+    "action": "View",
+    "seconds": 149277,
+    "simulated_channel": "Website"
+  },
+  "5c270e346ea8": {
+    "action": "View",
+    "seconds": 57,
+    "simulated_channel": "Website"
+  },
+  "4065b94fb821": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "77cfcce28d73": {
+    "action": "Cart",
+    "seconds": 27,
+    "simulated_channel": "App"
+  },
+  "efa41888e410": {
+    "action": "View",
+    "seconds": 54,
+    "simulated_channel": "App"
+  },
+  "2eecf35c5ba9": {
+    "action": "View",
+    "seconds": 136,
+    "simulated_channel": "App"
+  },
+  "3b8258b8607a": {
+    "action": "View",
+    "seconds": 300,
+    "simulated_channel": "Store"
+  },
+  "8a5004536018": {
+    "action": "View",
+    "seconds": 138,
+    "simulated_channel": "App"
+  },
+  "71fd6e07dacc": {
+    "action": "View",
+    "seconds": 36,
+    "simulated_channel": "Store"
+  },
+  "8ae86932df31": {
+    "action": "View",
+    "seconds": 10,
+    "simulated_channel": "Store"
+  },
+  "38426342bd98": {
+    "action": "View",
+    "seconds": 4214,
+    "simulated_channel": "Website"
+  },
+  "03de477e80f2": {
+    "action": "View",
+    "seconds": 277,
+    "simulated_channel": "Website"
+  },
+  "422764b0ea30": {
+    "action": "View",
+    "seconds": 232,
+    "simulated_channel": "Store"
+  },
+  "e967f00cd28d": {
+    "action": "View",
+    "seconds": 150851,
+    "simulated_channel": "App"
+  },
+  "c166878e1a91": {
+    "action": "View",
+    "seconds": 247912,
+    "simulated_channel": "Store"
+  },
+  "285d7bfffafa": {
+    "action": "View",
+    "seconds": 71,
+    "simulated_channel": "App"
+  },
+  "2367fe305129": {
+    "action": "View",
+    "seconds": 17,
+    "simulated_channel": "App"
+  },
+  "6b0ef8857e2f": {
+    "action": "View",
+    "seconds": 121795,
+    "simulated_channel": "App"
+  },
+  "34ab7b1cb648": {
+    "action": "View",
+    "seconds": 28,
+    "simulated_channel": "App"
+  },
+  "0740411f94cc": {
+    "action": "View",
+    "seconds": 22,
+    "simulated_channel": "App"
+  },
+  "b90a3ca35688": {
+    "action": "View",
+    "seconds": 14,
+    "simulated_channel": "App"
+  },
+  "4e1f727d3317": {
+    "action": "View",
+    "seconds": 324699,
+    "simulated_channel": "App"
+  },
+  "e17a8d1c6651": {
+    "action": "View",
+    "seconds": 342,
+    "simulated_channel": "Website"
+  },
+  "6ef0c567454b": {
+    "action": "View",
+    "seconds": 23902,
+    "simulated_channel": "App"
+  },
+  "baa1f6564d3e": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "7b57c9052cf3": {
+    "action": "View",
+    "seconds": 109,
+    "simulated_channel": "Website"
+  },
+  "6e9c7d1795af": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "def7adce9b23": {
+    "action": "View",
+    "seconds": 54,
+    "simulated_channel": "Website"
+  },
+  "81ea2ccfcb7f": {
+    "action": "View",
+    "seconds": 48,
+    "simulated_channel": "Store"
+  },
+  "c275270727fa": {
+    "action": "View",
+    "seconds": 428306,
+    "simulated_channel": "Website"
+  },
+  "487beb877faf": {
+    "action": "View",
+    "seconds": 83,
+    "simulated_channel": "Website"
+  },
+  "bcc44742c1d5": {
+    "action": "Cart",
+    "seconds": 53,
+    "simulated_channel": "App"
+  },
+  "7c065eb2eeb8": {
+    "action": "View",
+    "seconds": 61,
+    "simulated_channel": "App"
+  },
+  "5cf84473ecc0": {
+    "action": "View",
+    "seconds": 66,
+    "simulated_channel": "Store"
+  },
+  "6d8020cefff5": {
+    "action": "View",
+    "seconds": 85313,
+    "simulated_channel": "Website"
+  },
+  "e3986604026c": {
+    "action": "View",
+    "seconds": 89779,
+    "simulated_channel": "App"
+  },
+  "af950b41cf90": {
+    "action": "View",
+    "seconds": 619,
+    "simulated_channel": "Website"
+  },
+  "f0711976e0a1": {
+    "action": "Cart",
+    "seconds": 15,
+    "simulated_channel": "Website"
+  },
+  "e3b0aeefbbda": {
+    "action": "View",
+    "seconds": 70,
+    "simulated_channel": "App"
+  },
+  "d57cdf9d59f7": {
+    "action": "View",
+    "seconds": 4,
+    "simulated_channel": "Website"
+  },
+  "5a207d38cffc": {
+    "action": "View",
+    "seconds": 42,
+    "simulated_channel": "App"
+  },
+  "72aaee9ab0fa": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "e111328f1bb4": {
+    "action": "Cart",
+    "seconds": 9,
+    "simulated_channel": "Website"
+  },
+  "a0fced232ab4": {
+    "action": "View",
+    "seconds": 73,
+    "simulated_channel": "Website"
+  },
+  "4b08ecc0785b": {
+    "action": "View",
+    "seconds": 49,
+    "simulated_channel": "Website"
+  },
+  "8ad9829e2ccc": {
+    "action": "View",
+    "seconds": 32116,
+    "simulated_channel": "Website"
+  },
+  "55cd65804666": {
+    "action": "View",
+    "seconds": 34,
+    "simulated_channel": "App"
+  },
+  "288ae8bb058a": {
+    "action": "View",
+    "seconds": 5077,
+    "simulated_channel": "App"
+  },
+  "9c9762681c5f": {
+    "action": "View",
+    "seconds": 87,
+    "simulated_channel": "Store"
+  },
+  "c357c4b8235d": {
+    "action": "View",
+    "seconds": 28,
+    "simulated_channel": "App"
+  },
+  "a52a7265ae68": {
+    "action": "View",
+    "seconds": 441555,
+    "simulated_channel": "App"
+  },
+  "d6fc9c75d09d": {
+    "action": "View",
+    "seconds": 24,
+    "simulated_channel": "App"
+  },
+  "a14e350a988a": {
+    "action": "View",
+    "seconds": 54,
+    "simulated_channel": "Website"
+  },
+  "b922ab3e24a1": {
+    "action": "View",
+    "seconds": 69553,
+    "simulated_channel": "Store"
+  },
+  "66333776cf08": {
+    "action": "View",
+    "seconds": 5,
+    "simulated_channel": "Website"
+  },
+  "57370c774fa6": {
+    "action": "View",
+    "seconds": 22,
+    "simulated_channel": "App"
+  },
+  "1f04863b18ed": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "e40e1a744524": {
+    "action": "View",
+    "seconds": 1270,
+    "simulated_channel": "Website"
+  },
+  "e2c244cd26c2": {
+    "action": "View",
+    "seconds": 285745,
+    "simulated_channel": "App"
+  },
+  "a7557349cb9f": {
+    "action": "View",
+    "seconds": 39,
+    "simulated_channel": "Website"
+  },
+  "7d9b40caba50": {
+    "action": "View",
+    "seconds": 774,
+    "simulated_channel": "App"
+  },
+  "1005a874f2bf": {
+    "action": "View",
+    "seconds": 22865,
+    "simulated_channel": "App"
+  },
+  "c517590c73f1": {
+    "action": "View",
+    "seconds": 18,
+    "simulated_channel": "App"
+  },
+  "71e81ae12f33": {
+    "action": "View",
+    "seconds": 401884,
+    "simulated_channel": "Store"
+  },
+  "8667a9d7c942": {
+    "action": "View",
+    "seconds": 40,
+    "simulated_channel": "App"
+  },
+  "2225bd68c514": {
+    "action": "View",
+    "seconds": 267,
+    "simulated_channel": "Store"
+  },
+  "c98797b46fd5": {
+    "action": "View",
+    "seconds": 284247,
+    "simulated_channel": "App"
+  },
+  "ce2d0f56742d": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "900b7b336c70": {
+    "action": "View",
+    "seconds": 439464,
+    "simulated_channel": "App"
+  },
+  "18d612ca1ce9": {
+    "action": "View",
+    "seconds": 75,
+    "simulated_channel": "Website"
+  },
+  "44add4bcce55": {
+    "action": "View",
+    "seconds": 72305,
+    "simulated_channel": "Website"
+  },
+  "4bb1ef9597db": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "3f5d3b08e537": {
+    "action": "View",
+    "seconds": 7003,
+    "simulated_channel": "App"
+  },
+  "a09ffe616850": {
+    "action": "View",
+    "seconds": 40,
+    "simulated_channel": "Store"
+  },
+  "75dd1cefcddb": {
+    "action": "View",
+    "seconds": 204159,
+    "simulated_channel": "App"
+  },
+  "caa0abe5a560": {
+    "action": "View",
+    "seconds": 3266,
+    "simulated_channel": "Website"
+  },
+  "9d1ad52f781b": {
+    "action": "View",
+    "seconds": 199,
+    "simulated_channel": "App"
+  },
+  "1bdb30e6dc6f": {
+    "action": "View",
+    "seconds": 71,
+    "simulated_channel": "App"
+  },
+  "ce220ec21204": {
+    "action": "View",
+    "seconds": 87830,
+    "simulated_channel": "Store"
+  },
+  "a55ea105aacf": {
+    "action": "View",
+    "seconds": 348080,
+    "simulated_channel": "Website"
+  },
+  "c59a25612ac4": {
+    "action": "View",
+    "seconds": 5068,
+    "simulated_channel": "Website"
+  },
+  "416a02df979b": {
+    "action": "View",
+    "seconds": 342115,
+    "simulated_channel": "App"
+  },
+  "981eeb232fb3": {
+    "action": "View",
+    "seconds": 158976,
+    "simulated_channel": "Website"
+  },
+  "bc2f2595627d": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "8fe0155e58e2": {
+    "action": "View",
+    "seconds": 30,
+    "simulated_channel": "App"
+  },
+  "afa3c8909074": {
+    "action": "View",
+    "seconds": 11,
+    "simulated_channel": "App"
+  },
+  "3348fc48d29d": {
+    "action": "View",
+    "seconds": 90,
+    "simulated_channel": "Website"
+  },
+  "6254069b9dff": {
+    "action": "View",
+    "seconds": 54,
+    "simulated_channel": "Store"
+  },
+  "15c4bd357282": {
+    "action": "View",
+    "seconds": 29,
+    "simulated_channel": "Website"
+  },
+  "83aa9f92b084": {
+    "action": "View",
+    "seconds": 210575,
+    "simulated_channel": "Website"
+  },
+  "3bdb18ee1624": {
+    "action": "View",
+    "seconds": 175,
+    "simulated_channel": "App"
+  },
+  "a641be8ea63e": {
+    "action": "View",
+    "seconds": 29861,
+    "simulated_channel": "App"
+  },
+  "fffa9ade6ee4": {
+    "action": "View",
+    "seconds": 244342,
+    "simulated_channel": "App"
+  },
+  "f4056d8d21d6": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "a3e8cead43ea": {
+    "action": "View",
+    "seconds": 32,
+    "simulated_channel": "Website"
+  },
+  "3f8bc75e8907": {
+    "action": "View",
+    "seconds": 34,
+    "simulated_channel": "Website"
+  },
+  "6b776333b12b": {
+    "action": "View",
+    "seconds": 57,
+    "simulated_channel": "Website"
+  },
+  "f9681ec87eb5": {
+    "action": "View",
+    "seconds": 113,
+    "simulated_channel": "App"
+  },
+  "70f3d3cefca3": {
+    "action": "View",
+    "seconds": 0,
+    "simulated_channel": "Website"
+  },
+  "0ab871868934": {
+    "action": "View",
+    "seconds": 87,
+    "simulated_channel": "App"
+  },
+  "cff57c410924": {
+    "action": "View",
+    "seconds": 36,
+    "simulated_channel": "Store"
+  },
+  "20653fa6c2de": {
+    "action": "View",
+    "seconds": 13,
+    "simulated_channel": "App"
+  },
+  "f27a07aba399": {
+    "action": "View",
+    "seconds": 390744,
+    "simulated_channel": "App"
+  },
+  "7b11f148f017": {
+    "action": "View",
+    "seconds": 181,
+    "simulated_channel": "App"
+  },
+  "8adc0a1f04c2": {
+    "action": "View",
+    "seconds": 46,
+    "simulated_channel": "Website"
+  },
+  "a98a5ac99c5e": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "5059cd41ee72": {
+    "action": "View",
+    "seconds": 81,
+    "simulated_channel": "App"
+  },
+  "34c498c6bc36": {
+    "action": "View",
+    "seconds": 32,
+    "simulated_channel": "Website"
+  },
+  "cfd16443652b": {
+    "action": "View",
+    "seconds": 16,
+    "simulated_channel": "App"
+  },
+  "96169c5a0914": {
+    "action": "View",
+    "seconds": 218,
+    "simulated_channel": "Website"
+  },
+  "1dce6f7f3e6a": {
+    "action": "View",
+    "seconds": 75719,
+    "simulated_channel": "App"
+  },
+  "de6372e49b8f": {
+    "action": "View",
+    "seconds": 10,
+    "simulated_channel": "App"
+  },
+  "59417a82af20": {
+    "action": "View",
+    "seconds": 479946,
+    "simulated_channel": "App"
+  },
+  "8dca176a48b2": {
+    "action": "Cart",
+    "seconds": 21,
+    "simulated_channel": "Website"
+  },
+  "b21f6f521d23": {
+    "action": "View",
+    "seconds": 234102,
+    "simulated_channel": "Website"
+  },
+  "76e91eda4ba6": {
+    "action": "View",
+    "seconds": 304,
+    "simulated_channel": "App"
+  },
+  "af3b179dd3d2": {
+    "action": "View",
+    "seconds": 49,
+    "simulated_channel": "Website"
+  },
+  "f28721d0a9eb": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "391bca88a551": {
+    "action": "View",
+    "seconds": 146,
+    "simulated_channel": "App"
+  },
+  "5478c4e9a543": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "ee3dfd300895": {
+    "action": "View",
+    "seconds": 106,
+    "simulated_channel": "Website"
+  },
+  "c2cb09691b0a": {
+    "action": "View",
+    "seconds": 353910,
+    "simulated_channel": "Store"
+  },
+  "286459072571": {
+    "action": "View",
+    "seconds": 427,
+    "simulated_channel": "Website"
+  },
+  "79b211ad4888": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "8496862de9a1": {
+    "action": "View",
+    "seconds": 151056,
+    "simulated_channel": "App"
+  },
+  "cd711f66534a": {
+    "action": "View",
+    "seconds": 112,
+    "simulated_channel": "Store"
+  },
+  "d37530554065": {
+    "action": "View",
+    "seconds": 43634,
+    "simulated_channel": "Store"
+  },
+  "87652ec1877e": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "46a9e5df953a": {
+    "action": "View",
+    "seconds": 12,
+    "simulated_channel": "App"
+  },
+  "3bda75a8e630": {
+    "action": "View",
+    "seconds": 304,
+    "simulated_channel": "Website"
+  },
+  "6dccb9452ecc": {
+    "action": "View",
+    "seconds": 18214,
+    "simulated_channel": "Website"
+  },
+  "454a2a7a3654": {
+    "action": "View",
+    "seconds": 215,
+    "simulated_channel": "App"
+  },
+  "f072c5333bb8": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "569100409689": {
+    "action": "View",
+    "seconds": 85590,
+    "simulated_channel": "Website"
+  },
+  "38e7dac6892e": {
+    "action": "Cart",
+    "seconds": 209,
+    "simulated_channel": "App"
+  },
+  "d320b2823e0b": {
+    "action": "View",
+    "seconds": 157970,
+    "simulated_channel": "Website"
+  },
+  "5993279f8b2e": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "8152a4551a3b": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "1c268ad1940f": {
+    "action": "View",
+    "seconds": 36,
+    "simulated_channel": "App"
+  },
+  "8ff00ef2ccd8": {
+    "action": "View",
+    "seconds": 888,
+    "simulated_channel": "Website"
+  },
+  "2dbcddb3ca4a": {
+    "action": "View",
+    "seconds": 96518,
+    "simulated_channel": "Website"
+  },
+  "3ca2d5c0ce71": {
+    "action": "View",
+    "seconds": 36,
+    "simulated_channel": "Store"
+  },
+  "caadae42c190": {
+    "action": "View",
+    "seconds": 53,
+    "simulated_channel": "Store"
+  },
+  "18a5e7210ddc": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "48f49a563dfa": {
+    "action": "View",
+    "seconds": 160489,
+    "simulated_channel": "App"
+  },
+  "b2ab496f69c4": {
+    "action": "View",
+    "seconds": 18,
+    "simulated_channel": "Website"
+  },
+  "84c90be7ee7f": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "1a7c36201ead": {
+    "action": "View",
+    "seconds": 15,
+    "simulated_channel": "App"
+  },
+  "49c4ceb6c987": {
+    "action": "View",
+    "seconds": 600335,
+    "simulated_channel": "Website"
+  },
+  "f60d7480ceb9": {
+    "action": "View",
+    "seconds": 261691,
+    "simulated_channel": "App"
+  },
+  "73567b8fdbc5": {
+    "action": "View",
+    "seconds": 67188,
+    "simulated_channel": "Website"
+  },
+  "892fc41f7176": {
+    "action": "View",
+    "seconds": 35,
+    "simulated_channel": "App"
+  },
+  "bb9516877967": {
+    "action": "View",
+    "seconds": 94108,
+    "simulated_channel": "App"
+  },
+  "a522317f8825": {
+    "action": "View",
+    "seconds": 260507,
+    "simulated_channel": "App"
+  },
+  "3c376da774ce": {
+    "action": "View",
+    "seconds": 11,
+    "simulated_channel": "App"
+  },
+  "18ea7e6834ac": {
+    "action": "View",
+    "seconds": 93,
+    "simulated_channel": "Website"
+  },
+  "3617c644b127": {
+    "action": "View",
+    "seconds": 13,
+    "simulated_channel": "Website"
+  },
+  "87659c8bfbcc": {
+    "action": "View",
+    "seconds": 269532,
+    "simulated_channel": "Website"
+  },
+  "6e9a987a6bf3": {
+    "action": "View",
+    "seconds": 263091,
+    "simulated_channel": "Store"
+  },
+  "ceea0b83da13": {
+    "action": "View",
+    "seconds": 20,
+    "simulated_channel": "Website"
+  },
+  "1efca5867260": {
+    "action": "View",
+    "seconds": 128,
+    "simulated_channel": "App"
+  },
+  "f82f4ca27882": {
+    "action": "View",
+    "seconds": 4,
+    "simulated_channel": "App"
+  },
+  "81e2d69f5cf4": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "dec37a7bb6e6": {
+    "action": "View",
+    "seconds": 151,
+    "simulated_channel": "App"
+  },
+  "dc04701f0f00": {
+    "action": "View",
+    "seconds": 65,
+    "simulated_channel": "Website"
+  },
+  "640d61765311": {
+    "action": "View",
+    "seconds": 66,
+    "simulated_channel": "Store"
+  },
+  "8a6c2ffa26f9": {
+    "action": "View",
+    "seconds": 13,
+    "simulated_channel": "App"
+  },
+  "11827f71355f": {
+    "action": "View",
+    "seconds": 279,
+    "simulated_channel": "App"
+  },
+  "3457abeb196c": {
+    "action": "View",
+    "seconds": 12,
+    "simulated_channel": "Store"
+  },
+  "e7a5d798065d": {
+    "action": "View",
+    "seconds": 73,
+    "simulated_channel": "Website"
+  },
+  "823768429891": {
+    "action": "View",
+    "seconds": 31,
+    "simulated_channel": "App"
+  },
+  "ea5cb2832ce9": {
+    "action": "View",
+    "seconds": 19,
+    "simulated_channel": "Store"
+  },
+  "d19b5b6e0abb": {
+    "action": "View",
+    "seconds": 298431,
+    "simulated_channel": "Website"
+  },
+  "04f24f14115b": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "ce0f070cb746": {
+    "action": "View",
+    "seconds": 14,
+    "simulated_channel": "Website"
+  },
+  "9b281a381947": {
+    "action": "View",
+    "seconds": 565800,
+    "simulated_channel": "Website"
+  },
+  "2b3f88cdb042": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "56f898a9f96d": {
+    "action": "View",
+    "seconds": 7,
+    "simulated_channel": "App"
+  },
+  "ba85cbf2f83f": {
+    "action": "View",
+    "seconds": 32,
+    "simulated_channel": "Website"
+  },
+  "9767ac9e9bce": {
+    "action": "View",
+    "seconds": 455650,
+    "simulated_channel": "App"
+  },
+  "7ba7808cf2d3": {
+    "action": "View",
+    "seconds": 21,
+    "simulated_channel": "App"
+  },
+  "fc0e7ccacc69": {
+    "action": "View",
+    "seconds": 237,
+    "simulated_channel": "Store"
+  },
+  "a1d0ceec641f": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "93cc574a75e9": {
+    "action": "View",
+    "seconds": 28,
+    "simulated_channel": "App"
+  },
+  "89cfa06d8e3f": {
+    "action": "View",
+    "seconds": 26,
+    "simulated_channel": "Website"
+  },
+  "76b58a528a1d": {
+    "action": "View",
+    "seconds": 38,
+    "simulated_channel": "App"
+  },
+  "db7ba162e82d": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "b8dd4d928313": {
+    "action": "View",
+    "seconds": 49,
+    "simulated_channel": "Store"
+  },
+  "7c1ee1d25125": {
+    "action": "View",
+    "seconds": 113,
+    "simulated_channel": "Website"
+  },
+  "d35011b2db2c": {
+    "action": "View",
+    "seconds": 50,
+    "simulated_channel": "Website"
+  },
+  "93bb15de3e86": {
+    "action": "View",
+    "seconds": 21449,
+    "simulated_channel": "App"
+  },
+  "a97788b5c3b8": {
+    "action": "View",
+    "seconds": 189,
+    "simulated_channel": "App"
+  },
+  "62b834d6cd74": {
+    "action": "View",
+    "seconds": 74364,
+    "simulated_channel": "Store"
+  },
+  "e1e7570e2fd5": {
+    "action": "View",
+    "seconds": 45,
+    "simulated_channel": "Website"
+  },
+  "3cfb2a6ae435": {
+    "action": "View",
+    "seconds": 21,
+    "simulated_channel": "App"
+  },
+  "748e889454d9": {
+    "action": "View",
+    "seconds": 96619,
+    "simulated_channel": "Website"
+  },
+  "6e7501db85ef": {
+    "action": "View",
+    "seconds": 253,
+    "simulated_channel": "Website"
+  },
+  "6bee093bb23f": {
+    "action": "View",
+    "seconds": 2494,
+    "simulated_channel": "Website"
+  },
+  "961a92a07284": {
+    "action": "View",
+    "seconds": 101,
+    "simulated_channel": "Website"
+  },
+  "91a01a15c509": {
+    "action": "View",
+    "seconds": 456,
+    "simulated_channel": "Website"
+  },
+  "06e213bb44d8": {
+    "action": "View",
+    "seconds": 516927,
+    "simulated_channel": "App"
+  },
+  "8f86b4f27055": {
+    "action": "View",
+    "seconds": 371,
+    "simulated_channel": "App"
+  },
+  "469a6a0c8195": {
+    "action": "View",
+    "seconds": 39,
+    "simulated_channel": "App"
+  },
+  "31a24a6245be": {
+    "action": "View",
+    "seconds": 19,
+    "simulated_channel": "Website"
+  },
+  "b649f1c3c0db": {
+    "action": "View",
+    "seconds": 224375,
+    "simulated_channel": "Store"
+  },
+  "a28e1ab8377b": {
+    "action": "View",
+    "seconds": 160201,
+    "simulated_channel": "App"
+  },
+  "049795d8100a": {
+    "action": "View",
+    "seconds": 32,
+    "simulated_channel": "App"
+  },
+  "00b935cd5c5f": {
+    "action": "View",
+    "seconds": 17,
+    "simulated_channel": "Website"
+  },
+  "49df884a8edc": {
+    "action": "View",
+    "seconds": 10,
+    "simulated_channel": "Website"
+  },
+  "aa405a204bba": {
+    "action": "View",
+    "seconds": 26,
+    "simulated_channel": "App"
+  },
+  "bec92d97bb3f": {
+    "action": "View",
+    "seconds": 3300,
+    "simulated_channel": "App"
+  },
+  "005cd196fc10": {
+    "action": "View",
+    "seconds": 33,
+    "simulated_channel": "App"
+  },
+  "bad22268745a": {
+    "action": "View",
+    "seconds": 189,
+    "simulated_channel": "Website"
+  },
+  "082503de605a": {
+    "action": "View",
+    "seconds": 139,
+    "simulated_channel": "Website"
+  },
+  "97638dd1845f": {
+    "action": "View",
+    "seconds": 50,
+    "simulated_channel": "Website"
+  },
+  "62f05c2ceaeb": {
+    "action": "View",
+    "seconds": 21,
+    "simulated_channel": "Website"
+  },
+  "7d1e6a1f72f3": {
+    "action": "View",
+    "seconds": 12,
+    "simulated_channel": "Website"
+  },
+  "17c6c8b2182c": {
+    "action": "View",
+    "seconds": 18096,
+    "simulated_channel": "App"
+  },
+  "41b64e82ef2e": {
+    "action": "View",
+    "seconds": 554969,
+    "simulated_channel": "Website"
+  },
+  "15dfe997cd7a": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "64eef69ec1f9": {
+    "action": "View",
+    "seconds": 22,
+    "simulated_channel": "App"
+  },
+  "152beb6ad9ca": {
+    "action": "View",
+    "seconds": 59,
+    "simulated_channel": "App"
+  },
+  "6a75b634b560": {
+    "action": "View",
+    "seconds": 78,
+    "simulated_channel": "Store"
+  },
+  "1068a89130d3": {
+    "action": "View",
+    "seconds": 34,
+    "simulated_channel": "Website"
+  },
+  "510ea78f09b2": {
+    "action": "View",
+    "seconds": 56,
+    "simulated_channel": "Store"
+  },
+  "e5cfa504a314": {
+    "action": "View",
+    "seconds": 7,
+    "simulated_channel": "Website"
+  },
+  "c94b4ed6f5e8": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "c444cff2b74e": {
+    "action": "View",
+    "seconds": 23,
+    "simulated_channel": "App"
+  },
+  "7be590e147df": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "50e565aae6a0": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "38f277a14a44": {
+    "action": "View",
+    "seconds": 434482,
+    "simulated_channel": "App"
+  },
+  "6cbb245b2da3": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "9147b30b6bf8": {
+    "action": "View",
+    "seconds": 166055,
+    "simulated_channel": "App"
+  },
+  "2c23f0c56c6d": {
+    "action": "View",
+    "seconds": 177036,
+    "simulated_channel": "App"
+  },
+  "f57a3f3c3815": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "0916b9c8a99a": {
+    "action": "View",
+    "seconds": 330441,
+    "simulated_channel": "Website"
+  },
+  "14779f715db4": {
+    "action": "View",
+    "seconds": 23667,
+    "simulated_channel": "Website"
+  },
+  "db2661b1e2cb": {
+    "action": "View",
+    "seconds": 250,
+    "simulated_channel": "App"
+  },
+  "00e7c7f49a78": {
+    "action": "View",
+    "seconds": 254836,
+    "simulated_channel": "Store"
+  },
+  "b28aff671008": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "6d2c5bc77b63": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "2f08df013622": {
+    "action": "View",
+    "seconds": 50,
+    "simulated_channel": "App"
+  },
+  "58e7084e6f94": {
+    "action": "View",
+    "seconds": 144,
+    "simulated_channel": "App"
+  },
+  "6579e595d5b9": {
+    "action": "View",
+    "seconds": 804,
+    "simulated_channel": "App"
+  },
+  "4515a2967f75": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "f3312be3e245": {
+    "action": "View",
+    "seconds": 19,
+    "simulated_channel": "Website"
+  },
+  "9ab74b3e1d81": {
+    "action": "View",
+    "seconds": 46,
+    "simulated_channel": "Website"
+  },
+  "eae7a89a5c30": {
+    "action": "View",
+    "seconds": 50,
+    "simulated_channel": "App"
+  },
+  "f1d183cf802f": {
+    "action": "View",
+    "seconds": 32,
+    "simulated_channel": "App"
+  },
+  "d10dbdc9cf38": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "68c0538f8ffb": {
+    "action": "View",
+    "seconds": 73,
+    "simulated_channel": "App"
+  },
+  "01a71e5df174": {
+    "action": "View",
+    "seconds": 493,
+    "simulated_channel": "Website"
+  },
+  "6568b68d46d5": {
+    "action": "View",
+    "seconds": 3286,
+    "simulated_channel": "Website"
+  },
+  "d94c6df3e86b": {
+    "action": "View",
+    "seconds": 168166,
+    "simulated_channel": "Website"
+  },
+  "27d7afb1abbf": {
+    "action": "View",
+    "seconds": 119,
+    "simulated_channel": "Website"
+  },
+  "2937b5bf6b56": {
+    "action": "View",
+    "seconds": 255,
+    "simulated_channel": "Website"
+  },
+  "a2b3673eca79": {
+    "action": "View",
+    "seconds": 102,
+    "simulated_channel": "Website"
+  },
+  "297c66bff863": {
+    "action": "View",
+    "seconds": 76,
+    "simulated_channel": "Store"
+  },
+  "5f434445daf9": {
+    "action": "View",
+    "seconds": 5414,
+    "simulated_channel": "Store"
+  },
+  "80b5add80f5d": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "128334393196": {
+    "action": "View",
+    "seconds": 7960,
+    "simulated_channel": "Website"
+  },
+  "f62f74b06a40": {
+    "action": "View",
+    "seconds": 31,
+    "simulated_channel": "App"
+  },
+  "dbb3c393e4b0": {
+    "action": "View",
+    "seconds": 2492,
+    "simulated_channel": "Website"
+  },
+  "c8574f94a014": {
+    "action": "View",
+    "seconds": 15,
+    "simulated_channel": "App"
+  },
+  "0e6817cb7f0c": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "ae277d09b966": {
+    "action": "View",
+    "seconds": 20,
+    "simulated_channel": "App"
+  },
+  "5c3314512f2b": {
+    "action": "View",
+    "seconds": 572794,
+    "simulated_channel": "Website"
+  },
+  "eb89603a3bf2": {
+    "action": "View",
+    "seconds": 91719,
+    "simulated_channel": "Store"
+  },
+  "5b6c24ae238b": {
+    "action": "View",
+    "seconds": 34,
+    "simulated_channel": "Store"
+  },
+  "11022cd6cf14": {
+    "action": "Cart",
+    "seconds": 3,
+    "simulated_channel": "App"
+  },
+  "f246d1dfbc70": {
+    "action": "View",
+    "seconds": 18,
+    "simulated_channel": "App"
+  },
+  "41e81ffc06b4": {
+    "action": "View",
+    "seconds": 14,
+    "simulated_channel": "Store"
+  },
+  "9071e9a03ab0": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "815161085cd8": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "49f739a699bd": {
+    "action": "View",
+    "seconds": 264985,
+    "simulated_channel": "Store"
+  },
+  "cd6f3ab2504a": {
+    "action": "View",
+    "seconds": 14,
+    "simulated_channel": "App"
+  },
+  "b6967a6b36b8": {
+    "action": "View",
+    "seconds": 102972,
+    "simulated_channel": "Store"
+  },
+  "dee8efc14ab7": {
+    "action": "View",
+    "seconds": 18,
+    "simulated_channel": "Website"
+  },
+  "4856d2850407": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "3fd4a266abb6": {
+    "action": "View",
+    "seconds": 14,
+    "simulated_channel": "Store"
+  },
+  "86cd2903aa62": {
+    "action": "View",
+    "seconds": 501758,
+    "simulated_channel": "Store"
+  },
+  "dbaa85974d39": {
+    "action": "View",
+    "seconds": 202,
+    "simulated_channel": "Website"
+  },
+  "d468e1b74ced": {
+    "action": "View",
+    "seconds": 99,
+    "simulated_channel": "Website"
+  },
+  "c61881123e04": {
+    "action": "View",
+    "seconds": 249512,
+    "simulated_channel": "Store"
+  },
+  "e69f53dfdc38": {
+    "action": "View",
+    "seconds": 3792,
+    "simulated_channel": "Website"
+  },
+  "ed148b26aa03": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "684cc1ab82d0": {
+    "action": "View",
+    "seconds": 24,
+    "simulated_channel": "Website"
+  },
+  "1627667082ed": {
+    "action": "View",
+    "seconds": 140542,
+    "simulated_channel": "App"
+  },
+  "43302730fb5d": {
+    "action": "View",
+    "seconds": 242,
+    "simulated_channel": "App"
+  },
+  "b2eb6615ecbd": {
+    "action": "View",
+    "seconds": 66996,
+    "simulated_channel": "Store"
+  },
+  "aa715c9feb69": {
+    "action": "View",
+    "seconds": 5510,
+    "simulated_channel": "Store"
+  },
+  "f8e36087b8c4": {
+    "action": "View",
+    "seconds": 18735,
+    "simulated_channel": "Store"
+  },
+  "1b9d0e7d0f5d": {
+    "action": "View",
+    "seconds": 4193,
+    "simulated_channel": "App"
+  },
+  "81576e9ad37d": {
+    "action": "View",
+    "seconds": 0,
+    "simulated_channel": "Website"
+  },
+  "e3a41bea05db": {
+    "action": "View",
+    "seconds": 7,
+    "simulated_channel": "Store"
+  },
+  "2aec5b75b349": {
+    "action": "View",
+    "seconds": 95,
+    "simulated_channel": "Website"
+  },
+  "3879dee1c9bd": {
+    "action": "View",
+    "seconds": 86,
+    "simulated_channel": "Website"
+  },
+  "7bef54ccf25d": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "f7185ed53e83": {
+    "action": "View",
+    "seconds": 36,
+    "simulated_channel": "Store"
+  },
+  "15fa9f3bab39": {
+    "action": "View",
+    "seconds": 1620,
+    "simulated_channel": "Website"
+  },
+  "a467bbc9c44c": {
+    "action": "View",
+    "seconds": 45,
+    "simulated_channel": "Website"
+  },
+  "6b6aa9bb6388": {
+    "action": "View",
+    "seconds": 87148,
+    "simulated_channel": "App"
+  },
+  "62239315a59a": {
+    "action": "View",
+    "seconds": 178,
+    "simulated_channel": "Website"
+  },
+  "b3baacea936e": {
+    "action": "View",
+    "seconds": 17,
+    "simulated_channel": "App"
+  },
+  "2a3ef6be7022": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "095c0b5a48f6": {
+    "action": "View",
+    "seconds": 44,
+    "simulated_channel": "Website"
+  },
+  "16974a65c3e2": {
+    "action": "View",
+    "seconds": 26,
+    "simulated_channel": "Store"
+  },
+  "4f4398a63fc1": {
+    "action": "View",
+    "seconds": 422920,
+    "simulated_channel": "Store"
+  },
+  "73e7fd4a0920": {
+    "action": "View",
+    "seconds": 79,
+    "simulated_channel": "Website"
+  },
+  "a937fca674ba": {
+    "action": "View",
+    "seconds": 34,
+    "simulated_channel": "Website"
+  },
+  "43d660b76e84": {
+    "action": "View",
+    "seconds": 187,
+    "simulated_channel": "App"
+  },
+  "496732863d7a": {
+    "action": "View",
+    "seconds": 241339,
+    "simulated_channel": "App"
+  },
+  "55dc2dff010a": {
+    "action": "View",
+    "seconds": 25,
+    "simulated_channel": "Website"
+  },
+  "d3a01099f08f": {
+    "action": "View",
+    "seconds": 11,
+    "simulated_channel": "Website"
+  },
+  "342cf593afa2": {
+    "action": "View",
+    "seconds": 17,
+    "simulated_channel": "App"
+  },
+  "1d45c9d2fc84": {
+    "action": "View",
+    "seconds": 108028,
+    "simulated_channel": "App"
+  },
+  "d3cbaf63594f": {
+    "action": "View",
+    "seconds": 324824,
+    "simulated_channel": "Website"
+  },
+  "046d7fa9e25c": {
+    "action": "View",
+    "seconds": 229328,
+    "simulated_channel": "Website"
+  },
+  "3f68ce4dcf5d": {
+    "action": "View",
+    "seconds": 46,
+    "simulated_channel": "App"
+  },
+  "7b8bd7626a0a": {
+    "action": "View",
+    "seconds": 44277,
+    "simulated_channel": "Store"
+  },
+  "b603f231d83f": {
+    "action": "View",
+    "seconds": 2285,
+    "simulated_channel": "Website"
+  },
+  "3cb145e66066": {
+    "action": "View",
+    "seconds": 23,
+    "simulated_channel": "Website"
+  },
+  "c737b881d763": {
+    "action": "View",
+    "seconds": 140258,
+    "simulated_channel": "App"
+  },
+  "0edd38d0c055": {
+    "action": "View",
+    "seconds": 295,
+    "simulated_channel": "Website"
+  },
+  "143f15a96d59": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "e0bb6f568633": {
+    "action": "View",
+    "seconds": 27060,
+    "simulated_channel": "Website"
+  },
+  "863fd9f5ef60": {
+    "action": "View",
+    "seconds": 22058,
+    "simulated_channel": "App"
+  },
+  "387f2799eee3": {
+    "action": "View",
+    "seconds": 177630,
+    "simulated_channel": "Website"
+  },
+  "3ec726c2eb45": {
+    "action": "View",
+    "seconds": 500496,
+    "simulated_channel": "App"
+  },
+  "e18b440e5113": {
+    "action": "View",
+    "seconds": 312945,
+    "simulated_channel": "Website"
+  },
+  "eff34157b495": {
+    "action": "View",
+    "seconds": 20,
+    "simulated_channel": "Website"
+  },
+  "a2123019cac6": {
+    "action": "View",
+    "seconds": 23,
+    "simulated_channel": "Website"
+  },
+  "49e773fa0176": {
+    "action": "View",
+    "seconds": 37,
+    "simulated_channel": "App"
+  },
+  "a6d582a95cc7": {
+    "action": "View",
+    "seconds": 72345,
+    "simulated_channel": "Website"
+  },
+  "cae194e5c355": {
+    "action": "View",
+    "seconds": 20,
+    "simulated_channel": "Store"
+  },
+  "c6b7264d6d16": {
+    "action": "View",
+    "seconds": 2164,
+    "simulated_channel": "Website"
+  },
+  "0c833f330ab5": {
+    "action": "View",
+    "seconds": 561,
+    "simulated_channel": "Website"
+  },
+  "f9d3ba914c5f": {
+    "action": "View",
+    "seconds": 92127,
+    "simulated_channel": "App"
+  },
+  "28cb698c8027": {
+    "action": "View",
+    "seconds": 40,
+    "simulated_channel": "Website"
+  },
+  "a65edb7dfd34": {
+    "action": "View",
+    "seconds": 11,
+    "simulated_channel": "Website"
+  },
+  "a78eee6875c2": {
+    "action": "View",
+    "seconds": 23,
+    "simulated_channel": "App"
+  },
+  "75a963042295": {
+    "action": "View",
+    "seconds": 7,
+    "simulated_channel": "Website"
+  },
+  "f373e83bb77f": {
+    "action": "View",
+    "seconds": 1077,
+    "simulated_channel": "Store"
+  },
+  "75add4fb408f": {
+    "action": "View",
+    "seconds": 762,
+    "simulated_channel": "App"
+  },
+  "0dbc48721397": {
+    "action": "View",
+    "seconds": 139,
+    "simulated_channel": "Website"
+  },
+  "df81265c1770": {
+    "action": "View",
+    "seconds": 22,
+    "simulated_channel": "Store"
+  },
+  "2672dd5e5ab5": {
+    "action": "View",
+    "seconds": 45,
+    "simulated_channel": "Store"
+  },
+  "2356daf7cca8": {
+    "action": "View",
+    "seconds": 59,
+    "simulated_channel": "Website"
+  },
+  "c26125f37736": {
+    "action": "View",
+    "seconds": 74914,
+    "simulated_channel": "Website"
+  },
+  "83634e734060": {
+    "action": "View",
+    "seconds": 6,
+    "simulated_channel": "Website"
+  },
+  "56c28c26adb1": {
+    "action": "View",
+    "seconds": 44,
+    "simulated_channel": "App"
+  },
+  "0b014e53f9b3": {
+    "action": "View",
+    "seconds": 122213,
+    "simulated_channel": "Website"
+  },
+  "f82d2c08871f": {
+    "action": "View",
+    "seconds": 273460,
+    "simulated_channel": "App"
+  },
+  "a2f84214399a": {
+    "action": "View",
+    "seconds": 7585,
+    "simulated_channel": "Website"
+  },
+  "d22bb390b5d9": {
+    "action": "View",
+    "seconds": 50564,
+    "simulated_channel": "Website"
+  },
+  "da2693e1b0db": {
+    "action": "View",
+    "seconds": 540266,
+    "simulated_channel": "Website"
+  },
+  "02f352910efd": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "01990522425c": {
+    "action": "View",
+    "seconds": 111,
+    "simulated_channel": "App"
+  },
+  "90cf9dfe55b1": {
+    "action": "View",
+    "seconds": 451172,
+    "simulated_channel": "Website"
+  },
+  "626168a8cab9": {
+    "action": "View",
+    "seconds": 116,
+    "simulated_channel": "App"
+  },
+  "9dfb61cf6ce9": {
+    "action": "View",
+    "seconds": 142523,
+    "simulated_channel": "App"
+  },
+  "5138234deb98": {
+    "action": "View",
+    "seconds": 37,
+    "simulated_channel": "App"
+  },
+  "8170630d1a7f": {
+    "action": "View",
+    "seconds": 18,
+    "simulated_channel": "Store"
+  },
+  "6ee832075e83": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "832994f0b7b8": {
+    "action": "View",
+    "seconds": 94715,
+    "simulated_channel": "App"
+  },
+  "8e67f93f6131": {
+    "action": "View",
+    "seconds": 34,
+    "simulated_channel": "App"
+  },
+  "e0b537e2b73c": {
+    "action": "View",
+    "seconds": 135,
+    "simulated_channel": "App"
+  },
+  "afd53cb630fd": {
+    "action": "Cart",
+    "seconds": 6,
+    "simulated_channel": "Website"
+  },
+  "970b7467cc3e": {
+    "action": "View",
+    "seconds": 432,
+    "simulated_channel": "App"
+  },
+  "a88fef6c3db1": {
+    "action": "View",
+    "seconds": 15,
+    "simulated_channel": "App"
+  },
+  "0aca0e6a6046": {
+    "action": "View",
+    "seconds": 43,
+    "simulated_channel": "App"
+  },
+  "46043ba551a4": {
+    "action": "View",
+    "seconds": 102,
+    "simulated_channel": "App"
+  },
+  "bf657ceb96b6": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "2800acff0256": {
+    "action": "View",
+    "seconds": 3,
+    "simulated_channel": "App"
+  },
+  "cb91d3d47517": {
+    "action": "View",
+    "seconds": 64,
+    "simulated_channel": "App"
+  },
+  "b4e99a1b6ede": {
+    "action": "View",
+    "seconds": 54,
+    "simulated_channel": "App"
+  },
+  "219f7814583c": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "0e3b3848b0c5": {
+    "action": "View",
+    "seconds": 23981,
+    "simulated_channel": "Website"
+  },
+  "224a53bd3b4e": {
+    "action": "View",
+    "seconds": 310688,
+    "simulated_channel": "Store"
+  },
+  "0cafa092e54b": {
+    "action": "View",
+    "seconds": 6,
+    "simulated_channel": "Website"
+  },
+  "c9a44f84e8d9": {
+    "action": "View",
+    "seconds": 591,
+    "simulated_channel": "Store"
+  },
+  "5e7fe1cf7bfd": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "0686aec2f972": {
+    "action": "View",
+    "seconds": 124,
+    "simulated_channel": "Website"
+  },
+  "3db24e154554": {
+    "action": "View",
+    "seconds": 192,
+    "simulated_channel": "Website"
+  },
+  "037a26c2526b": {
+    "action": "View",
+    "seconds": 24,
+    "simulated_channel": "Store"
+  },
+  "6271c0b832b8": {
+    "action": "View",
+    "seconds": 55,
+    "simulated_channel": "Website"
+  },
+  "4262f29c7434": {
+    "action": "View",
+    "seconds": 481,
+    "simulated_channel": "App"
+  },
+  "fda84e3b8a6c": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "6b38f684a91e": {
+    "action": "View",
+    "seconds": 54,
+    "simulated_channel": "Store"
+  },
+  "fbe6fe5f4e62": {
+    "action": "View",
+    "seconds": 5608,
+    "simulated_channel": "Website"
+  },
+  "f6767fe586a7": {
+    "action": "View",
+    "seconds": 110,
+    "simulated_channel": "App"
+  },
+  "4e19ddd8f4fb": {
+    "action": "View",
+    "seconds": 57630,
+    "simulated_channel": "Website"
+  },
+  "99c0d3e17cca": {
+    "action": "View",
+    "seconds": 28,
+    "simulated_channel": "Website"
+  },
+  "38272c19041f": {
+    "action": "View",
+    "seconds": 2528,
+    "simulated_channel": "Website"
+  },
+  "4def5f69c750": {
+    "action": "View",
+    "seconds": 129779,
+    "simulated_channel": "Website"
+  },
+  "f00c3d0198a6": {
+    "action": "View",
+    "seconds": 5151,
+    "simulated_channel": "Website"
+  },
+  "9a5871a48866": {
+    "action": "View",
+    "seconds": 91,
+    "simulated_channel": "Website"
+  },
+  "e3af1806788b": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "189d3c7851c7": {
+    "action": "View",
+    "seconds": 23,
+    "simulated_channel": "Website"
+  },
+  "05c7d003159b": {
+    "action": "View",
+    "seconds": 61,
+    "simulated_channel": "Website"
+  },
+  "6372dbad2aa1": {
+    "action": "View",
+    "seconds": 144,
+    "simulated_channel": "Store"
+  },
+  "d2d614061a96": {
+    "action": "Cart",
+    "seconds": 7,
+    "simulated_channel": "App"
+  },
+  "eb3ddb886392": {
+    "action": "View",
+    "seconds": 66,
+    "simulated_channel": "Store"
+  },
+  "030265036081": {
+    "action": "View",
+    "seconds": 48,
+    "simulated_channel": "App"
+  },
+  "914e6a1d5618": {
+    "action": "View",
+    "seconds": 158973,
+    "simulated_channel": "Website"
+  },
+  "41c41905ba9f": {
+    "action": "View",
+    "seconds": 14,
+    "simulated_channel": "Store"
+  },
+  "9ab828b970e8": {
+    "action": "View",
+    "seconds": 21,
+    "simulated_channel": "App"
+  },
+  "4cc372d880c3": {
+    "action": "View",
+    "seconds": 41,
+    "simulated_channel": "App"
+  },
+  "a706cf6596aa": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "fa61bf425e74": {
+    "action": "View",
+    "seconds": 117,
+    "simulated_channel": "Website"
+  },
+  "20eeae45babe": {
+    "action": "View",
+    "seconds": 184,
+    "simulated_channel": "Store"
+  },
+  "b3aede22616e": {
+    "action": "View",
+    "seconds": 80321,
+    "simulated_channel": "App"
+  },
+  "2d2a2a79880a": {
+    "action": "View",
+    "seconds": 46,
+    "simulated_channel": "Store"
+  },
+  "081cdba7545d": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "c2a848eb61c0": {
+    "action": "View",
+    "seconds": 33,
+    "simulated_channel": "Website"
+  },
+  "ff0996e1018a": {
+    "action": "View",
+    "seconds": 42,
+    "simulated_channel": "Website"
+  },
+  "9559b1c33c82": {
+    "action": "View",
+    "seconds": 31,
+    "simulated_channel": "Store"
+  },
+  "d648f1aaa7a7": {
+    "action": "View",
+    "seconds": 15634,
+    "simulated_channel": "Store"
+  },
+  "df42c5c49aeb": {
+    "action": "View",
+    "seconds": 128,
+    "simulated_channel": "Website"
+  },
+  "e39c24a87fce": {
+    "action": "View",
+    "seconds": 47,
+    "simulated_channel": "Website"
+  },
+  "e86e0608e431": {
+    "action": "View",
+    "seconds": 162,
+    "simulated_channel": "Store"
+  },
+  "e0caffc8a2bc": {
+    "action": "View",
+    "seconds": 13,
+    "simulated_channel": "Store"
+  },
+  "c99a2e9f4b4e": {
+    "action": "View",
+    "seconds": 254540,
+    "simulated_channel": "App"
+  },
+  "152e9755e88d": {
+    "action": "View",
+    "seconds": 86,
+    "simulated_channel": "Website"
+  },
+  "c4d79f93fd84": {
+    "action": "View",
+    "seconds": 55,
+    "simulated_channel": "App"
+  },
+  "eac0998bd3d8": {
+    "action": "View",
+    "seconds": 19,
+    "simulated_channel": "Website"
+  },
+  "2877843c3442": {
+    "action": "View",
+    "seconds": 267,
+    "simulated_channel": "Website"
+  },
+  "d4ea8c67fca1": {
+    "action": "View",
+    "seconds": 54,
+    "simulated_channel": "App"
+  },
+  "0822fd9678fc": {
+    "action": "View",
+    "seconds": 17,
+    "simulated_channel": "App"
+  },
+  "5a90a50b8350": {
+    "action": "View",
+    "seconds": 136,
+    "simulated_channel": "Store"
+  },
+  "ded9240019f3": {
+    "action": "View",
+    "seconds": 16645,
+    "simulated_channel": "Website"
+  },
+  "a746ccadf53c": {
+    "action": "Purchase",
+    "seconds": 397,
+    "simulated_channel": "Website"
+  },
+  "12b787de42ca": {
+    "action": "View",
+    "seconds": 205043,
+    "simulated_channel": "Store"
+  },
+  "c1189f00ad02": {
+    "action": "View",
+    "seconds": 173,
+    "simulated_channel": "App"
+  },
+  "a4e1c3b8b60b": {
+    "action": "View",
+    "seconds": 2,
+    "simulated_channel": "App"
+  },
+  "ed4a1b322004": {
+    "action": "View",
+    "seconds": 37,
+    "simulated_channel": "Website"
+  },
+  "3a1ebf4cdaf0": {
+    "action": "View",
+    "seconds": 41,
+    "simulated_channel": "App"
+  },
+  "e7593d400e58": {
+    "action": "View",
+    "seconds": 48,
+    "simulated_channel": "Website"
+  },
+  "767c5da67d61": {
+    "action": "View",
+    "seconds": 189,
+    "simulated_channel": "Website"
+  },
+  "512295a9fc12": {
+    "action": "View",
+    "seconds": 182662,
+    "simulated_channel": "Website"
+  },
+  "4eed230daade": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "586308aa78cf": {
+    "action": "View",
+    "seconds": 95551,
+    "simulated_channel": "Website"
+  },
+  "989f3527a54f": {
+    "action": "View",
+    "seconds": 2792,
+    "simulated_channel": "App"
+  },
+  "92952dc3b410": {
+    "action": "View",
+    "seconds": 57,
+    "simulated_channel": "Website"
+  },
+  "8dad1b2d7da9": {
+    "action": "View",
+    "seconds": 84741,
+    "simulated_channel": "Website"
+  },
+  "46efdfe36290": {
+    "action": "View",
+    "seconds": 67,
+    "simulated_channel": "App"
+  },
+  "8aec55c86291": {
+    "action": "Inactive",
+    "seconds": 604800,
+    "simulated_channel": null
+  },
+  "6a214f9aaf10": {
+    "action": "View",
+    "seconds": 1124,
+    "simulated_channel": "Website"
+  },
+  "6e8b0b2d2409": {
+    "action": "View",
+    "seconds": 7,
+    "simulated_channel": "Store"
+  },
+  "b2bcd45eda0c": {
+    "action": "View",
+    "seconds": 26,
+    "simulated_channel": "App"
+  },
+  "1e15051d3b8e": {
+    "action": "View",
+    "seconds": 100734,
+    "simulated_channel": "App"
+  }
+}

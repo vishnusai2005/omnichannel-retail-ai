@@ -1,0 +1,90 @@
+.explorer{max-width:960px;padding:32px 65px;margin:0 auto 26px;border-radius:15px;color:#f4faf8;background:#103f40}
+.explorer h2{color:white;font:700 28px/1.2 Georgia;margin:0 0 8px}
+.explorer p{color:#cfebe2;font-size:15px;margin:0}
+.filters{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}
+.filters label{display:grid;font-size:13px;gap:4px;min-width:0}
+.filters select{padding:9px 10px;border:1px solid #709993;border-radius:6px;background:#fdfefd;color:#133b3b;font:600 15px Arial;min-height:40px}
+.explorer .kpis{border-color:#3c7771}
+.explorer .kpis span,.explorer small{color:#ceebe1}
+.explorer .kpis div{border-color:#467771}
+.explorer ul{list-style:none;padding:0;display:grid;gap:10px}
+.explorer li{display:grid;grid-template-columns:80px 1fr 230px;align-items:center;gap:8px;font:14px Arial;font-variant-numeric:tabular-nums}
+.explorer li span:last-child{text-align:right}
+.explorer li span.track{height:9px;background:#356561;border-radius:3px;overflow:hidden}
+.explorer li i{display:block;height:100%;background:#74d5b5}
+.explorer b{font-variant-numeric:tabular-nums}
+.explorer h3{color:#fff;font-size:15px;margin:22px 0 12px}
+.block:focus-visible,button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #d79022;outline-offset:3px}
+@media screen and (max-width:980px){.explorer{padding:32px}}
+@media screen and (max-width:660px){
+ .explorer{padding:25px 16px;border-radius:0;margin-bottom:14px}
+ .filters label{width:100%}.explorer li{grid-template-columns:68px 1fr;gap:5px}
+ .explorer li span.track{grid-column:1 / -1;grid-row:2}
+ .kpis b{font-size:25px}.kpis span{font-size:13px}
+ .block{scrollbar-width:thin}.block th:first-child,.block td:first-child{box-shadow:1px 0 #d5e6e2}
+}
+@media print{
+ .explorer{display:none}
+ .tight td,.tight th{padding:1.25mm .9mm}
+ .tight table{font-size:9.1pt}
+ section{font:10.45pt/1.33 Arial}
+}
+</style>
+<nav><strong>Journey Lab &nbsp; / &nbsp; Jan 2020</strong>
+<a href="#page-1">Scores</a><a href="#page-2">Errors</a><a href="#page-3">Coverage</a><a href="#page-4">Methods</a><a href="#page-5">Signals</a>
+<button id="results">Results CSV</button><button id="coverage">Coverage CSV</button><button onclick="window.print()">Print</button>
+</nav>
+<main>
+<!-- SUMMARY -->
+<div class="explorer" id="explore">
+<h2>Which forecasts would we keep?</h2>
+<p>Try a minimum confidence for the chosen action. Compare the retained cases with the full week. Deferred forecasts stay in the main results above.</p>
+<div class="filters">
+<label>Model<select id="system"><option value="V3">Frozen V3</option><option value="LightGBM">LightGBM</option><option value="V4">Transformer V4</option><option value="Hybrid">V4 + LightGBM</option></select></label>
+<label>Minimum confidence<select id="threshold"><option value="all">All decisions</option><option>0.50</option><option>0.60</option><option>0.70</option><option>0.80</option><option>0.85</option><option>0.90</option></select></label>
+</div>
+<div aria-live="polite">
+<div class="kpis">
+<div><span>Coverage</span><b id="share"></b></div><div><span>Accuracy</span><b id="acc"></b></div><div><span>Macro F1</span><b id="macro"></b></div><div><span>Cart recall</span><b id="cart"></b></div>
+</div>
+<p id="retained"></p>
+<h3>Share retained by actual outcome</h3>
+<ul id="bars"></ul>
+<small id="note"></small>
+</div></div>
+<!-- OTHER -->
+</main>
+<script>
+const study = /* DATA */;
+const files = /* FILES */;
+const get = id => document.getElementById(id);
+const count = n => n.toLocaleString("en-US");
+const rate = n => n === null ? "—" : (100*n).toFixed(n>0 && n<.01?4:2)+"%";
+function showSelection(){
+ const name=get("system").value, v=get("threshold").value, full=study.models[name];
+ const point=v==="all"?{...full,coverage:1}:study.curves[name].find(t=>t.threshold===Number(v));
+ for(const [id,measure] of Object.entries({share:"coverage",acc:"accuracy",macro:"f1",cart:"cart_recall"}))get(id).textContent=rate(point[measure]);
+ get("retained").textContent=count(point.n)+" forecasts kept, "+count(full.n-point.n)+" deferred.";
+ const list=get("bars");
+ list.replaceChildren();
+ ["View","Cart","Purchase","Inactive"].forEach((cls,i)=>{
+   const ratio=point.support[i]/full.support[i];
+   const item=document.createElement("li"), label=document.createElement("span"), track=document.createElement("span"), bar=document.createElement("i"), value=document.createElement("span");
+   label.textContent=cls;track.className="track";bar.style.width=100*ratio+"%";track.append(bar);
+   value.textContent=count(point.support[i])+" of "+count(full.support[i])+" · "+rate(ratio);
+   item.append(label,track,value);list.append(item);
+ });
+ const hit=point.confusion?.[1][1]||0;
+ get("note").textContent="Across all "+count(full.support[1])+" cart events, "+count(hit)+" were correctly called and retained ("+rate(hit/full.support[1])+"). Cart recall above uses only retained cases. Macro F1 always counts four classes.";
+}
+get("system").value=study.selected;
+for(const key of ["system","threshold"])get(key).addEventListener("change",showSelection);
+showSelection();
+for(const id of ["results","coverage"])get(id).onclick=()=>{
+ const link=document.createElement("a");
+ link.href="data:text/csv;base64,"+files[id];
+ link.download=id==="results"?"hybrid.csv":"hybrid_coverage.csv";
+ link.click();
+};
+document.querySelectorAll(".block").forEach(b=>b.tabIndex=0);
+</script></html>

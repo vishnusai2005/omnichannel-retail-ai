@@ -1,0 +1,25 @@
+{
+  "architecture": {
+    "width": 128,
+    "depth": 3,
+    "heads": 4,
+    "length": 32,
+    "dropout": 0.1
+  },
+  "seed": 3041,
+  "device": "mps",
+  "bfloat16": true,
+  "loss": "multi",
+  "history": [
+    {
+      "shard": 0,
+      "examples": 104889,
+      "updates": 78,
+      "loss": 0.803697465296647,
+      "lr": 6.0330946337871944e-05,
+      "seconds": 47.41517299999987
+    }
+  ],
+  "train_n": 104889,
+  "class_weights": null
+}

@@ -1,0 +1,10 @@
+.venv
+.local
+**/node_modules
+frontend/dist
+data
+experiments/*.log
+checkpoints/*.state
+**/__pycache__
+.git
+.env

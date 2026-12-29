@@ -1,0 +1,256 @@
+{
+  "n": 59324,
+  "selection_shards": [
+    1,
+    3,
+    5,
+    7
+  ],
+  "columns": [
+    "all",
+    "cold",
+    "actual_cart"
+  ],
+  "baseline_nll": [
+    0.6268715923723527,
+    0.7702083478442068,
+    2.29887651181764
+  ],
+  "groups": {
+    "Session pace and timing": {
+      "delta_nll": [
+        0.008642612503626709,
+        0.011549614875335531,
+        0.12156963100546465
+      ],
+      "repeats": [
+        [
+          0.008914239578673988,
+          0.01137588157092595,
+          0.12183860975752347
+        ],
+        [
+          0.007979911158161324,
+          0.010945431594815314,
+          0.11798921933566309
+        ],
+        [
+          0.009033686774044813,
+          0.012327531460265329,
+          0.12488106392320741
+        ]
+      ],
+      "fields": [
+        "hour_sin",
+        "hour_cos",
+        "weekday_sin",
+        "weekday_cos",
+        "elapsed",
+        "session_count",
+        "velocity",
+        "gap1",
+        "gap2",
+        "gap3",
+        "acceleration",
+        "views60",
+        "views3600",
+        "carts3600",
+        "intervisit_gap",
+        "previous_session_events",
+        "session_boundary"
+      ]
+    },
+    "Visit and action history": {
+      "delta_nll": [
+        0.16593203754762673,
+        0.2677447477873762,
+        0.5639024910072917
+      ],
+      "repeats": [
+        [
+          0.16612306102706975,
+          0.26956534340541194,
+          0.5690558815811144
+        ],
+        [
+          0.16764033192231576,
+          0.2691640146428209,
+          0.5635973652913155
+        ],
+        [
+          0.16403271969349464,
+          0.2645048853138958,
+          0.5590542261494451
+        ]
+      ],
+      "fields": [
+        "visit_mean_days",
+        "visit_median_days",
+        "return7",
+        "mature_visits",
+        "last_cart",
+        "last_purchase",
+        "no_history",
+        "event_count",
+        "visit_count",
+        "active_days",
+        "view_count",
+        "cart_count",
+        "purchase_count",
+        "cart_share",
+        "buy_share",
+        "prev_action",
+        "prev2_action",
+        "prev3_action",
+        "events24",
+        "events7",
+        "views_today",
+        "quick_exit_rate",
+        "next_cart_rate",
+        "next_purchase_rate",
+        "log_tenure"
+      ]
+    },
+    "Repeat interest and comparisons": {
+      "delta_nll": [
+        0.012849359615527097,
+        0.0024864694812940145,
+        0.22538761264061957
+      ],
+      "repeats": [
+        [
+          0.012831050800048982,
+          0.002758754915853645,
+          0.22191012064168003
+        ],
+        [
+          0.01293765406615921,
+          0.00266686963823648,
+          0.22515188452868884
+        ],
+        [
+          0.012779373980373099,
+          0.002033783889791918,
+          0.22910083275148985
+        ]
+      ],
+      "fields": [
+        "repeat_product",
+        "repeat_category",
+        "compared",
+        "same_item",
+        "same_category",
+        "same_brand",
+        "last_item_view",
+        "prior_item_views",
+        "prior_item_carts",
+        "prior_item_buys",
+        "session_carts",
+        "session_purchases",
+        "seen_category",
+        "seen_brand"
+      ]
+    },
+    "Price context": {
+      "delta_nll": [
+        0.0014009503836860764,
+        0.0008140750896093637,
+        0.007792544664527205
+      ],
+      "repeats": [
+        [
+          0.0015447653790116034,
+          0.0007330833542166237,
+          0.01091225103344895
+        ],
+        [
+          0.0012984947863293739,
+          0.0009896197544329022,
+          0.004442991107840744
+        ],
+        [
+          0.0013595909857172517,
+          0.0007195221601785651,
+          0.008022391852291921
+        ]
+      ],
+      "fields": [
+        "price_log",
+        "relative_user",
+        "price_change",
+        "category_median",
+        "relative_category",
+        "median_known"
+      ]
+    },
+    "Product, category and brand rates": {
+      "delta_nll": [
+        0.017935191077966484,
+        0.03768483442272005,
+        0.2378288484287213
+      ],
+      "repeats": [
+        [
+          0.018197328264376034,
+          0.03756760514304258,
+          0.24980194731828087
+        ],
+        [
+          0.018032319091248028,
+          0.03785402952613526,
+          0.23748468666549716
+        ],
+        [
+          0.01757592587827539,
+          0.037632868598982294,
+          0.22619991130238581
+        ]
+      ],
+      "fields": [
+        "product_view_cart",
+        "product_cart_purchase",
+        "product_inactive",
+        "product_view_exit",
+        "product_volume",
+        "brand_view_cart",
+        "brand_cart_purchase",
+        "brand_inactive",
+        "brand_view_exit",
+        "brand_volume",
+        "category_view_cart",
+        "category_cart_purchase",
+        "category_inactive",
+        "category_view_exit",
+        "category_volume"
+      ]
+    },
+    "Category and brand codes": {
+      "delta_nll": [
+        0.006321745832577126,
+        0.010139517347105312,
+        0.10225950876794343
+      ],
+      "repeats": [
+        [
+          0.006805956583520345,
+          0.010392142587563158,
+          0.10930197478008674
+        ],
+        [
+          0.005786507842306499,
+          0.009224869493328791,
+          0.09441244636441137
+        ],
+        [
+          0.006372773071904536,
+          0.01080153996042399,
+          0.10306410515933218
+        ]
+      ],
+      "fields": [
+        "category",
+        "brand"
+      ]
+    }
+  }
+}

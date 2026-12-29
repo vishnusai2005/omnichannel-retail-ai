@@ -1,0 +1,222 @@
+{
+  "A-full": {
+    "First recorded event": {
+      "count": 168619,
+      "correct": 96125,
+      "accuracy": 0.5700721745473523,
+      "macro_f1": 0.32026518885932176,
+      "inactive_rate": 0.33110147729496675
+    },
+    "Two to seven events": {
+      "count": 119198,
+      "correct": 75345,
+      "accuracy": 0.6320995318713402,
+      "macro_f1": 0.4130484546072092,
+      "inactive_rate": 0.22304065504454773
+    },
+    "At least eight events": {
+      "count": 307930,
+      "correct": 241172,
+      "accuracy": 0.7832039749293671,
+      "macro_f1": 0.4222923647505142,
+      "inactive_rate": 0.08429188451920891
+    },
+    "After a view": {
+      "count": 498711,
+      "correct": 359567,
+      "accuracy": 0.7209927192301754,
+      "macro_f1": 0.3623708181082742,
+      "inactive_rate": 0.20343044368381688
+    },
+    "After a cart addition": {
+      "count": 63969,
+      "correct": 24706,
+      "accuracy": 0.38621832450093013,
+      "macro_f1": 0.27743653652748973,
+      "inactive_rate": 0.03712735856430459
+    },
+    "After a purchase": {
+      "count": 33067,
+      "correct": 28369,
+      "accuracy": 0.857924819306257,
+      "macro_f1": 0.23207630731561044,
+      "inactive_rate": 0.1374179695769196
+    }
+  },
+  "A-v3": {
+    "First recorded event": {
+      "count": 168619,
+      "correct": 105436,
+      "accuracy": 0.6252913372751588,
+      "macro_f1": 0.31832884082034585,
+      "inactive_rate": 0.33110147729496675
+    },
+    "Two to seven events": {
+      "count": 119198,
+      "correct": 76535,
+      "accuracy": 0.6420829208543768,
+      "macro_f1": 0.3997964729811931,
+      "inactive_rate": 0.22304065504454773
+    },
+    "At least eight events": {
+      "count": 307930,
+      "correct": 241271,
+      "accuracy": 0.7835254765693502,
+      "macro_f1": 0.42193957032099233,
+      "inactive_rate": 0.08429188451920891
+    },
+    "After a view": {
+      "count": 498711,
+      "correct": 372298,
+      "accuracy": 0.7465205299261496,
+      "macro_f1": 0.3465505020668885,
+      "inactive_rate": 0.20343044368381688
+    },
+    "After a cart addition": {
+      "count": 63969,
+      "correct": 22599,
+      "accuracy": 0.3532804952398818,
+      "macro_f1": 0.24258914457576727,
+      "inactive_rate": 0.03712735856430459
+    },
+    "After a purchase": {
+      "count": 33067,
+      "correct": 28345,
+      "accuracy": 0.8571990201711677,
+      "macro_f1": 0.2336718201411384,
+      "inactive_rate": 0.1374179695769196
+    }
+  },
+  "A-v4": {
+    "First recorded event": {
+      "count": 168619,
+      "correct": 91932,
+      "accuracy": 0.545205463204028,
+      "macro_f1": 0.3193488992445005,
+      "inactive_rate": 0.33110147729496675
+    },
+    "Two to seven events": {
+      "count": 119198,
+      "correct": 74752,
+      "accuracy": 0.6271246161848353,
+      "macro_f1": 0.43897948476109994,
+      "inactive_rate": 0.22304065504454773
+    },
+    "At least eight events": {
+      "count": 307930,
+      "correct": 238383,
+      "accuracy": 0.7741467216575195,
+      "macro_f1": 0.4419566286953424,
+      "inactive_rate": 0.08429188451920891
+    },
+    "After a view": {
+      "count": 498711,
+      "correct": 353052,
+      "accuracy": 0.707929041067873,
+      "macro_f1": 0.3885567852496463,
+      "inactive_rate": 0.20343044368381688
+    },
+    "After a cart addition": {
+      "count": 63969,
+      "correct": 24137,
+      "accuracy": 0.3773233910175241,
+      "macro_f1": 0.2512999048567836,
+      "inactive_rate": 0.03712735856430459
+    },
+    "After a purchase": {
+      "count": 33067,
+      "correct": 27878,
+      "accuracy": 0.8430761786675538,
+      "macro_f1": 0.2539818666396654,
+      "inactive_rate": 0.1374179695769196
+    }
+  },
+  "A-v6": {
+    "First recorded event": {
+      "count": 168619,
+      "correct": 102357,
+      "accuracy": 0.6070312361003208,
+      "macro_f1": 0.33934801262668457,
+      "inactive_rate": 0.33110147729496675
+    },
+    "Two to seven events": {
+      "count": 119198,
+      "correct": 76653,
+      "accuracy": 0.6430728703501737,
+      "macro_f1": 0.42983076765717854,
+      "inactive_rate": 0.22304065504454773
+    },
+    "At least eight events": {
+      "count": 307930,
+      "correct": 243890,
+      "accuracy": 0.7920306563179943,
+      "macro_f1": 0.4434800934374133,
+      "inactive_rate": 0.08429188451920891
+    },
+    "After a view": {
+      "count": 498711,
+      "correct": 367970,
+      "accuracy": 0.7378421570809547,
+      "macro_f1": 0.39170080782887595,
+      "inactive_rate": 0.20343044368381688
+    },
+    "After a cart addition": {
+      "count": 63969,
+      "correct": 26600,
+      "accuracy": 0.41582641592021136,
+      "macro_f1": 0.2710951171511975,
+      "inactive_rate": 0.03712735856430459
+    },
+    "After a purchase": {
+      "count": 33067,
+      "correct": 28330,
+      "accuracy": 0.8567453957117368,
+      "macro_f1": 0.2354909899907734,
+      "inactive_rate": 0.1374179695769196
+    }
+  },
+  "A-v6_gru": {
+    "First recorded event": {
+      "count": 168619,
+      "correct": 101382,
+      "accuracy": 0.6012489695704517,
+      "macro_f1": 0.34311532780707343,
+      "inactive_rate": 0.33110147729496675
+    },
+    "Two to seven events": {
+      "count": 119198,
+      "correct": 76768,
+      "accuracy": 0.6440376516384503,
+      "macro_f1": 0.4345452633585551,
+      "inactive_rate": 0.22304065504454773
+    },
+    "At least eight events": {
+      "count": 307930,
+      "correct": 244125,
+      "accuracy": 0.7927938167765402,
+      "macro_f1": 0.4481284484642959,
+      "inactive_rate": 0.08429188451920891
+    },
+    "After a view": {
+      "count": 498711,
+      "correct": 365965,
+      "accuracy": 0.7338217925812746,
+      "macro_f1": 0.3950726353085253,
+      "inactive_rate": 0.20343044368381688
+    },
+    "After a cart addition": {
+      "count": 63969,
+      "correct": 27965,
+      "accuracy": 0.4371648767371696,
+      "macro_f1": 0.28067577286086554,
+      "inactive_rate": 0.03712735856430459
+    },
+    "After a purchase": {
+      "count": 33067,
+      "correct": 28345,
+      "accuracy": 0.8571990201711677,
+      "macro_f1": 0.23473251519930277,
+      "inactive_rate": 0.1374179695769196
+    }
+  }
+}

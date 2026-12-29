@@ -1,0 +1,140 @@
+[
+  {
+    "id": "17038f4d6c7e",
+    "type": "Hit",
+    "actual": "Cart",
+    "seconds": 47,
+    "label": "Cart",
+    "top": 0.5127052664756775,
+    "guidance": "Wait for another click before changing the page. The leading action score is below the review threshold.",
+    "review": {
+      "score": 0.24139325442599807,
+      "cutoff": 0.125,
+      "flag": true,
+      "label": "Cart",
+      "stage": "View"
+    },
+    "history": [
+      "View",
+      "View",
+      "View",
+      "View",
+      "View",
+      "Cart",
+      "Purchase",
+      "View"
+    ],
+    "drivers": [
+      {
+        "name": "Action",
+        "contribution": 0.17991572618484497,
+        "meaning": "The actions already taken describe the shopping stage. A recorded cart addition and a completed order are different events."
+      },
+      {
+        "name": "Session duration",
+        "contribution": -0.06016169860959053,
+        "meaning": "Timing separates a quick sequence of clicks from a return visit. Use it to decide when to offer help on the page."
+      },
+      {
+        "name": "Visits",
+        "contribution": -0.05887654423713684,
+        "meaning": "Timing separates a quick sequence of clicks from a return visit. Use it to decide when to offer help on the page."
+      }
+    ],
+    "reference": 0.14209719002246857,
+    "residual": -7.450580596923828e-09,
+    "net": 0.09929607172324495
+  },
+  {
+    "id": "046d7fa9e25c",
+    "type": "False alert",
+    "actual": "View",
+    "seconds": 229328,
+    "label": "View",
+    "top": 0.75441575050354,
+    "guidance": "Consider testing a clearer basket link on the page. Most cart alerts are false, so avoid automatic coupons or messages.",
+    "review": {
+      "score": 0.12960640870789902,
+      "cutoff": 0.125,
+      "flag": true,
+      "label": "Cart",
+      "stage": "View"
+    },
+    "history": [
+      "View",
+      "View",
+      "View",
+      "View",
+      "Cart",
+      "Purchase",
+      "View",
+      "View"
+    ],
+    "drivers": [
+      {
+        "name": "Spend",
+        "contribution": 0.046746283769607544,
+        "meaning": "The price or spending history helps describe this visit. It cannot establish how the shopper would respond to a discount."
+      },
+      {
+        "name": "Purchases",
+        "contribution": 0.0437234602868557,
+        "meaning": "The actions already taken describe the shopping stage. A recorded cart addition and a completed order are different events."
+      },
+      {
+        "name": "Past 24h item cart rate",
+        "contribution": 0.03610985353589058,
+        "meaning": "Recent activity across shoppers provides a comparison for this product or group. Check whether a promotion or a traffic spike changed that pattern."
+      }
+    ],
+    "reference": 0.14209719002246857,
+    "residual": 2.9802322387695312e-08,
+    "net": -0.012490764172639501
+  },
+  {
+    "id": "11022cd6cf14",
+    "type": "Miss",
+    "actual": "Cart",
+    "seconds": 3,
+    "label": "Cart",
+    "top": 0.387473464012146,
+    "guidance": "Wait for another click before changing the page. The leading action score is below the review threshold.",
+    "review": {
+      "score": 0.09746712129044542,
+      "cutoff": 0.125,
+      "flag": false,
+      "label": "View",
+      "stage": "Cart"
+    },
+    "history": [
+      "View",
+      "View",
+      "View",
+      "View",
+      "View",
+      "View",
+      "View",
+      "Cart"
+    ],
+    "drivers": [
+      {
+        "name": "Action",
+        "contribution": 0.02943636290729046,
+        "meaning": "The actions already taken describe the shopping stage. A recorded cart addition and a completed order are different events."
+      },
+      {
+        "name": "Frequency",
+        "contribution": -0.005241768434643745,
+        "meaning": "Timing separates a quick sequence of clicks from a return visit. Use it to decide when to offer help on the page."
+      },
+      {
+        "name": "Views",
+        "contribution": -0.004283806774765253,
+        "meaning": "The actions already taken describe the shopping stage. A recorded cart addition and a completed order are different events."
+      }
+    ],
+    "reference": 0.07771766930818558,
+    "residual": -2.421438694000244e-08,
+    "net": 0.01974943860471967
+  }
+]

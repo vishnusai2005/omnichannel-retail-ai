@@ -1,0 +1,19 @@
+{
+  "name": "A-full",
+  "sha256": "e95fd00e45df99ed71e7d6086f3e144a96e76887ba7786cc185b4cafe35ac53f",
+  "n": 727175,
+  "policy": {
+    "offset": [
+      0.0,
+      0.4000000059604645,
+      -0.15000000596046448,
+      0.44999998807907104
+    ],
+    "validation_argmax": 0.394933820067588,
+    "validation_policy": 0.43636908672931113
+  },
+  "action": {
+    "temperature": 0.8785541302426022,
+    "threshold": 0.55
+  }
+}

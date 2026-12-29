@@ -1,0 +1,51 @@
+{
+  "train": {
+    "n": 6698263,
+    "history_checks": 1408,
+    "simultaneous": 5660,
+    "last_end": 1576972799,
+    "first": 1574553600,
+    "days": [
+      18224,
+      18225,
+      18226,
+      18227,
+      18228,
+      18229,
+      18230,
+      18231,
+      18232,
+      18233,
+      18234,
+      18235,
+      18236,
+      18237,
+      18238,
+      18239,
+      18240,
+      18241,
+      18242,
+      18243,
+      18244
+    ],
+    "distinct_products": 139461,
+    "v3_slots": 4096,
+    "v3_products_sharing_slot": 139461,
+    "v4_unique_pairs": 139461
+  },
+  "valid": {
+    "n": 951223,
+    "history_checks": 1381,
+    "simultaneous": 443,
+    "last_end": 1577750399,
+    "first": 1576972800,
+    "days": [
+      18252,
+      18253
+    ],
+    "distinct_products": 63267,
+    "v3_slots": 4096,
+    "v3_products_sharing_slot": 63267,
+    "v4_unique_pairs": 63267
+  }
+}

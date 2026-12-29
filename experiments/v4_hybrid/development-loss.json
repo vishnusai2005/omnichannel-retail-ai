@@ -1,0 +1,20 @@
+{
+  "loss": "focal",
+  "average_during_updates": 0.3394370849856896,
+  "valid": {
+    "n": 951223,
+    "raw_cross_entropy": 0.7300365320757972,
+    "objective": 0.3407058948897489,
+    "adjusted_accuracy": 0.7135960757887477,
+    "adjusted_macro_f1": 0.5283621704876629,
+    "calibrated_cross_entropy": 0.6669319604159513
+  },
+  "train": {
+    "n": 6698263,
+    "raw_cross_entropy": 0.7183458367984346,
+    "objective": 0.33326245652012476,
+    "adjusted_accuracy": 0.7473059806699139,
+    "adjusted_macro_f1": 0.4777094855859954,
+    "calibrated_cross_entropy": 0.6366007560150354
+  }
+}

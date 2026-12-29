@@ -1,0 +1,1414 @@
+{
+  "config": {
+    "fields": [
+      "Visit events",
+      "Visit carts",
+      "Visit purchases",
+      "Prior item views",
+      "Prior item carts",
+      "Prior item buys",
+      "Same item as previous",
+      "Visit start",
+      "Previous action was cart",
+      "Item gap",
+      "Visit item views",
+      "Time since cart",
+      "Past 24h item traffic",
+      "Past 24h item cart rate",
+      "Past 24h item buy rate",
+      "Recent price ratio",
+      "Earlier active days",
+      "Typical visit gap",
+      "Recent daily activity",
+      "Earlier quick exits",
+      "Earlier cart follow-ups",
+      "Earlier quick buys",
+      "Time since purchase",
+      "Earlier visit size",
+      "Same category",
+      "Recent item repetition",
+      "Category views today",
+      "Prior items today",
+      "Item history",
+      "Item cart tendency",
+      "Item purchase tendency",
+      "Item quick exit rate",
+      "Category history",
+      "Category cart tendency",
+      "Category purchase tendency",
+      "Category quick exit rate",
+      "Brand history",
+      "Brand cart tendency",
+      "Brand purchase tendency",
+      "Brand quick exit rate",
+      "ID gap band",
+      "ID near recent maximum",
+      "ID within 10k",
+      "ID within 1m",
+      "First event in file",
+      "Earlier activity today",
+      "Same-second event",
+      "Gap under 10s",
+      "Gap under 60s",
+      "Gap under 5m",
+      "Prior cart in last minute",
+      "Prior cart in last hour",
+      "Item cohort volume",
+      "Item cohort cart rate",
+      "Item cohort purchase rate",
+      "Item cohort exit rate",
+      "Category cohort volume",
+      "Category cohort cart rate",
+      "Category cohort purchase rate",
+      "Category cohort exit rate",
+      "Brand cohort volume",
+      "Brand cohort cart rate",
+      "Brand cohort purchase rate",
+      "Brand cohort exit rate"
+    ],
+    "A": "A-v6",
+    "A_candidates": {
+      "A-v6": {
+        "action_accuracy": 0.7468133530443153,
+        "model": "A-v6",
+        "epoch": 4,
+        "lr": 0.0006,
+        "device": "mps",
+        "examples": 1378697,
+        "seed": 317,
+        "train_loss": 0.8013178385098394,
+        "val_loss": 0.9094659090042114,
+        "action_f1": 0.4544245579162729,
+        "channel_f1": null,
+        "switch_ap": null,
+        "online_ap": null,
+        "score": 0.7680861661948852,
+        "seconds": 9.652063665999776,
+        "validation_seconds": 4.489514750000126,
+        "rows_sec": 142839.60899020784,
+        "parameters": 166724,
+        "cpu_pct": 31.4,
+        "rss_mb": 151.437312,
+        "gpu_mb": 1135.214592
+      },
+      "A-v7": {
+        "action_accuracy": 0.7354034448379001,
+        "model": "A-v7",
+        "epoch": 3,
+        "lr": 0.0015,
+        "device": "mps",
+        "examples": 1378697,
+        "seed": 317,
+        "train_loss": 0.8229397032125261,
+        "val_loss": 0.9309948086738586,
+        "action_f1": 0.4531469201205862,
+        "channel_f1": null,
+        "switch_ap": null,
+        "online_ap": null,
+        "score": 0.7521215342093543,
+        "seconds": 10.786299833000157,
+        "validation_seconds": 4.047468916999605,
+        "rows_sec": 127819.27272056205,
+        "parameters": 166724,
+        "cpu_pct": 34.5,
+        "rss_mb": 150.880256,
+        "gpu_mb": 1135.214592
+      },
+      "A-v8": {
+        "action_accuracy": 0.7335194416749751,
+        "model": "A-v8",
+        "epoch": 3,
+        "lr": 0.0015,
+        "device": "mps",
+        "examples": 1378697,
+        "seed": 317,
+        "train_loss": 0.8079123803127155,
+        "val_loss": 0.9350197911262512,
+        "action_f1": 0.4535938485147375,
+        "channel_f1": null,
+        "switch_ap": null,
+        "online_ap": null,
+        "score": 0.7489511765306897,
+        "seconds": 23.334238166999967,
+        "validation_seconds": 10.736856333000105,
+        "rows_sec": 59084.723063716636,
+        "parameters": 166724,
+        "cpu_pct": 33.7,
+        "rss_mb": 151.552,
+        "gpu_mb": 1133.11744
+      }
+    },
+    "B": "B-v6",
+    "training": "Independent channel likelihood on active training cases with a frozen action encoder",
+    "models": [
+      "A-majority",
+      "A-markov",
+      "A-linear",
+      "A-gru",
+      "A-order",
+      "A-full",
+      "A-v3",
+      "A-v3_gru",
+      "A-v4",
+      "A-v4_gru",
+      "A-v6_gru",
+      "A-v6",
+      "B-majority",
+      "B-markov",
+      "B-linear",
+      "B-gru",
+      "B-order",
+      "B-full",
+      "B-v3",
+      "B-v3_gru",
+      "B-v4",
+      "B-v4_gru",
+      "B-v6_gru",
+      "B-v6",
+      "B-v6_inventory",
+      "B-v6_promo",
+      "B-v6_time",
+      "B-v6_behavior",
+      "B-v6_channel",
+      "B-v6_profiles",
+      "B-v6_identity"
+    ]
+  },
+  "rules": {
+    "A-majority": {
+      "name": "A-majority",
+      "sha256": "5c4829a6ee4ec32a18d7dda54b2420c2fc19a44d2c062aeac8c8480ec46bf76f",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "validation_argmax": 0.2211358811366021,
+        "validation_policy": 0.2211358811366021
+      },
+      "action": {
+        "temperature": 1.0,
+        "threshold": 0.55
+      }
+    },
+    "A-markov": {
+      "name": "A-markov",
+      "sha256": "7a80230e8e8d4736afff934b5bb28f21267feef4267bf90561ad9226c5f24c6c",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          2.0,
+          2.0,
+          0.0
+        ],
+        "validation_argmax": 0.2211358811366021,
+        "validation_policy": 0.29496549815326295
+      },
+      "action": {
+        "temperature": 1.0,
+        "threshold": 0.55
+      }
+    },
+    "A-linear": {
+      "name": "A-linear",
+      "sha256": "85f164b11f155209a6baedfb83b43f50db18e50e1f7f3358769a02cf81e7e947",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.800000011920929,
+          0.05000000074505806,
+          0.20000000298023224
+        ],
+        "validation_argmax": 0.347887389071111,
+        "validation_policy": 0.42096976899653454
+      },
+      "action": {
+        "temperature": 0.8867233270563211,
+        "threshold": 0.55
+      }
+    },
+    "A-gru": {
+      "name": "A-gru",
+      "sha256": "92c3aefef294ddd9712031113b35ed0b835a622f21e7d54b3d9b4c63e0efa4a2",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.25,
+          -0.20000000298023224,
+          0.4000000059604645
+        ],
+        "validation_argmax": 0.40818036135273483,
+        "validation_policy": 0.43701625055751114
+      },
+      "action": {
+        "temperature": 0.8801670011742652,
+        "threshold": 0.55
+      }
+    },
+    "A-order": {
+      "name": "A-order",
+      "sha256": "c71bf8ceceb44fe8b644edbef20939461a5129820ef75c98c4c8934f48fedebc",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.550000011920929,
+          0.0,
+          0.800000011920929
+        ],
+        "validation_argmax": 0.3355524250507369,
+        "validation_policy": 0.4106072303035594
+      },
+      "action": {
+        "temperature": 0.7977541322189575,
+        "threshold": 0.55
+      }
+    },
+    "A-full": {
+      "name": "A-full",
+      "sha256": "e95fd00e45df99ed71e7d6086f3e144a96e76887ba7786cc185b4cafe35ac53f",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.4000000059604645,
+          -0.15000000596046448,
+          0.44999998807907104
+        ],
+        "validation_argmax": 0.394933820067588,
+        "validation_policy": 0.43636908672931113
+      },
+      "action": {
+        "temperature": 0.8785541302426022,
+        "threshold": 0.55
+      }
+    },
+    "A-v3": {
+      "name": "A-v3",
+      "sha256": "6eb973de7f830c5800212135a9af3098b0544636f403928442e2887d05a0d4c3",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.25,
+          -0.05000000074505806,
+          0.4000000059604645
+        ],
+        "validation_argmax": 0.4168190832738717,
+        "validation_policy": 0.43840636177174847
+      },
+      "action": {
+        "temperature": 0.855810065394384,
+        "threshold": 0.55
+      }
+    },
+    "A-v3_gru": {
+      "name": "A-v3_gru",
+      "sha256": "0e00c1cf4b4aa8b2e345efd40cd3e389ce56d69305693664a3c1a0d8353a3077",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.30000001192092896,
+          -0.3500000238418579,
+          0.4000000059604645
+        ],
+        "validation_argmax": 0.4151710920363462,
+        "validation_policy": 0.43969641827246175
+      },
+      "action": {
+        "temperature": 0.9314010413742716,
+        "threshold": 0.55
+      }
+    },
+    "A-v4": {
+      "name": "A-v4",
+      "sha256": "1936d92a679faeb4962e5ec2af36303541ff1dcb915e62632ea097e7adb727fd",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.10000000149011612,
+          -0.20000000298023224,
+          0.05000000074505806
+        ],
+        "validation_argmax": 0.44895489426389185,
+        "validation_policy": 0.45304675671215106
+      },
+      "action": {
+        "temperature": 0.7792013808000373,
+        "threshold": 0.55
+      }
+    },
+    "A-v4_gru": {
+      "name": "A-v4_gru",
+      "sha256": "1f18f903134a6fdceb59f9314ca5a2e4eed74dc6e038a5f2e73cde191a7994f0",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.25,
+          -0.05000000074505806,
+          0.10000000149011612
+        ],
+        "validation_argmax": 0.44519683899221174,
+        "validation_policy": 0.4507683098136077
+      },
+      "action": {
+        "temperature": 0.7925828651351312,
+        "threshold": 0.55
+      }
+    },
+    "A-v6_gru": {
+      "name": "A-v6_gru",
+      "sha256": "2ee502156604134f09e3977e16ebe0dcbb33f604d9f0d0ca4f32e0fbc7b109e1",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          -0.15000000596046448,
+          -0.6499999761581421,
+          0.30000001192092896
+        ],
+        "validation_argmax": 0.4600512006798146,
+        "validation_policy": 0.47229101845567756
+      },
+      "action": {
+        "temperature": 0.9212736863860945,
+        "threshold": 0.55
+      }
+    },
+    "A-v6": {
+      "name": "A-v6",
+      "sha256": "c3140fe9903b3de76f01a7010b26cd5e1a39f681d2bf9297c4eaee05fd793b48",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.0,
+          -0.5,
+          0.30000001192092896
+        ],
+        "validation_argmax": 0.4544245579162729,
+        "validation_policy": 0.4660804939542518
+      },
+      "action": {
+        "temperature": 0.9046494728381328,
+        "threshold": 0.55
+      }
+    },
+    "B-majority": {
+      "name": "B-majority",
+      "sha256": "cdc45ff4148e5711aade050d537f50af15569760559ff3f29c17c98cb1d862de",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "validation_argmax": 0.2211358811366021,
+        "validation_policy": 0.2211358811366021
+      },
+      "action": {
+        "temperature": 1.0,
+        "threshold": 0.55
+      },
+      "channel": {
+        "temperature": 1.0,
+        "threshold": 1.01
+      },
+      "switch": {
+        "all": {
+          "f1": 0.05,
+          "balanced": 0.84
+        },
+        "online_store": {
+          "f1": 0.05,
+          "balanced": 1.0
+        },
+        "web_store": {
+          "f1": 0.05,
+          "balanced": 1.0
+        },
+        "app_store": {
+          "f1": 0.05,
+          "balanced": 1.0
+        },
+        "web_app": {
+          "f1": 0.05,
+          "balanced": 1.0
+        },
+        "app_web": {
+          "f1": 0.05,
+          "balanced": 1.0
+        },
+        "store_online": {
+          "f1": 0.05,
+          "balanced": 1.0
+        }
+      }
+    },
+    "B-markov": {
+      "name": "B-markov",
+      "sha256": "cc060b998a11d81827eb1eed8e5d59fc32f6a2b6ad5fdeea76db78c571cfd0e9",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          2.0,
+          2.0,
+          0.0
+        ],
+        "validation_argmax": 0.2211358811366021,
+        "validation_policy": 0.29496549815326295
+      },
+      "action": {
+        "temperature": 1.0,
+        "threshold": 0.55
+      },
+      "channel": {
+        "temperature": 1.0,
+        "threshold": 0.55
+      },
+      "switch": {
+        "all": {
+          "f1": 0.05,
+          "balanced": 0.43
+        },
+        "online_store": {
+          "f1": 0.05,
+          "balanced": 1.0
+        },
+        "web_store": {
+          "f1": 0.05,
+          "balanced": 1.0
+        },
+        "app_store": {
+          "f1": 0.05,
+          "balanced": 1.0
+        },
+        "web_app": {
+          "f1": 0.05,
+          "balanced": 1.0
+        },
+        "app_web": {
+          "f1": 0.05,
+          "balanced": 1.0
+        },
+        "store_online": {
+          "f1": 0.05,
+          "balanced": 1.0
+        }
+      }
+    },
+    "B-linear": {
+      "name": "B-linear",
+      "sha256": "7c62c20ce656475b6ddb37054a3fe9f9885181ddf609dc0f22345a5a598ae8aa",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.699999988079071,
+          0.0,
+          0.30000001192092896
+        ],
+        "validation_argmax": 0.34235780604752525,
+        "validation_policy": 0.4230310233888826
+      },
+      "action": {
+        "temperature": 0.8416600948402208,
+        "threshold": 0.55
+      },
+      "channel": {
+        "temperature": 1.061904066566286,
+        "threshold": 0.55
+      },
+      "switch": {
+        "all": {
+          "f1": 0.23,
+          "balanced": 0.31
+        },
+        "online_store": {
+          "f1": 0.11,
+          "balanced": 0.08
+        },
+        "web_store": {
+          "f1": 0.11,
+          "balanced": 0.08
+        },
+        "app_store": {
+          "f1": 0.11,
+          "balanced": 0.07
+        },
+        "web_app": {
+          "f1": 0.17,
+          "balanced": 0.17
+        },
+        "app_web": {
+          "f1": 0.23,
+          "balanced": 0.23
+        },
+        "store_online": {
+          "f1": 0.31,
+          "balanced": 0.48
+        }
+      }
+    },
+    "B-gru": {
+      "name": "B-gru",
+      "sha256": "6af07120ea319aa7fa9ad1a568fcd0ea63be4edc6aa8badaa4a8229a9332cd37",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.3499999940395355,
+          -0.25,
+          0.44999998807907104
+        ],
+        "validation_argmax": 0.41172737096825146,
+        "validation_policy": 0.43922550861835047
+      },
+      "action": {
+        "temperature": 0.8878599295924304,
+        "threshold": 0.55
+      },
+      "channel": {
+        "temperature": 1.003194400885953,
+        "threshold": 0.55
+      },
+      "switch": {
+        "all": {
+          "f1": 0.15,
+          "balanced": 0.31
+        },
+        "online_store": {
+          "f1": 0.13,
+          "balanced": 0.08
+        },
+        "web_store": {
+          "f1": 0.13,
+          "balanced": 0.08
+        },
+        "app_store": {
+          "f1": 0.13,
+          "balanced": 0.08
+        },
+        "web_app": {
+          "f1": 0.17,
+          "balanced": 0.17
+        },
+        "app_web": {
+          "f1": 0.19,
+          "balanced": 0.2
+        },
+        "store_online": {
+          "f1": 0.39,
+          "balanced": 0.48
+        }
+      }
+    },
+    "B-order": {
+      "name": "B-order",
+      "sha256": "259a41d287822ff1629997cce54c6f4564716a39f3b913ee1bda26dea6b7ee80",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.4000000059604645,
+          0.0,
+          0.800000011920929
+        ],
+        "validation_argmax": 0.32724776935207756,
+        "validation_policy": 0.4117655573462964
+      },
+      "action": {
+        "temperature": 0.8312690752520833,
+        "threshold": 0.55
+      },
+      "channel": {
+        "temperature": 1.0058728982824379,
+        "threshold": 1.01
+      },
+      "switch": {
+        "all": {
+          "f1": 0.05,
+          "balanced": 0.75
+        },
+        "online_store": {
+          "f1": 0.05,
+          "balanced": 0.22
+        },
+        "web_store": {
+          "f1": 0.05,
+          "balanced": 0.22
+        },
+        "app_store": {
+          "f1": 0.05,
+          "balanced": 0.22
+        },
+        "web_app": {
+          "f1": 0.05,
+          "balanced": 0.39
+        },
+        "app_web": {
+          "f1": 0.37,
+          "balanced": 0.42
+        },
+        "store_online": {
+          "f1": 0.75,
+          "balanced": 0.83
+        }
+      }
+    },
+    "B-full": {
+      "name": "B-full",
+      "sha256": "4f055ec384ba36ebb30c2ead605cb406a64dbff0b6d693664a321a47d528553d",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.25,
+          -0.05000000074505806,
+          0.30000001192092896
+        ],
+        "validation_argmax": 0.4229124830541701,
+        "validation_policy": 0.4371770627628971
+      },
+      "action": {
+        "temperature": 0.8522992080588919,
+        "threshold": 0.55
+      },
+      "channel": {
+        "temperature": 0.9939603021412298,
+        "threshold": 0.55
+      },
+      "switch": {
+        "all": {
+          "f1": 0.17,
+          "balanced": 0.31
+        },
+        "online_store": {
+          "f1": 0.13,
+          "balanced": 0.08
+        },
+        "web_store": {
+          "f1": 0.13,
+          "balanced": 0.09
+        },
+        "app_store": {
+          "f1": 0.13,
+          "balanced": 0.08
+        },
+        "web_app": {
+          "f1": 0.17,
+          "balanced": 0.18
+        },
+        "app_web": {
+          "f1": 0.17,
+          "balanced": 0.18
+        },
+        "store_online": {
+          "f1": 0.35,
+          "balanced": 0.46
+        }
+      }
+    },
+    "B-v3": {
+      "name": "B-v3",
+      "sha256": "bf18d9d5a23cf87899cc00d5e308b0a6b46d69ba868757a03d66fb3d3774aefe",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.6000000238418579,
+          0.0,
+          0.4000000059604645
+        ],
+        "validation_argmax": 0.41639913885496144,
+        "validation_policy": 0.4402717153617839
+      },
+      "action": {
+        "temperature": 0.9107570448526815,
+        "threshold": 0.55
+      },
+      "channel": {
+        "temperature": 1.003140420662948,
+        "threshold": 0.55
+      },
+      "switch": {
+        "all": {
+          "f1": 0.25,
+          "balanced": 0.31
+        },
+        "online_store": {
+          "f1": 0.17,
+          "balanced": 0.11
+        },
+        "web_store": {
+          "f1": 0.19,
+          "balanced": 0.11
+        },
+        "app_store": {
+          "f1": 0.17,
+          "balanced": 0.1
+        },
+        "web_app": {
+          "f1": 0.17,
+          "balanced": 0.17
+        },
+        "app_web": {
+          "f1": 0.19,
+          "balanced": 0.21
+        },
+        "store_online": {
+          "f1": 0.29,
+          "balanced": 0.42
+        }
+      }
+    },
+    "B-v3_gru": {
+      "name": "B-v3_gru",
+      "sha256": "77b91a89258bf89ba1847a2078ca2840e572c2a05057ac6007b204953756b6c9",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.30000001192092896,
+          -0.3500000238418579,
+          0.45000001788139343
+        ],
+        "validation_argmax": 0.41527849938820044,
+        "validation_policy": 0.4399511948480094
+      },
+      "action": {
+        "temperature": 0.9291613495441444,
+        "threshold": 0.55
+      },
+      "channel": {
+        "temperature": 1.0041606157801988,
+        "threshold": 0.55
+      },
+      "switch": {
+        "all": {
+          "f1": 0.25,
+          "balanced": 0.32
+        },
+        "online_store": {
+          "f1": 0.17,
+          "balanced": 0.11
+        },
+        "web_store": {
+          "f1": 0.19,
+          "balanced": 0.11
+        },
+        "app_store": {
+          "f1": 0.17,
+          "balanced": 0.11
+        },
+        "web_app": {
+          "f1": 0.17,
+          "balanced": 0.17
+        },
+        "app_web": {
+          "f1": 0.19,
+          "balanced": 0.21
+        },
+        "store_online": {
+          "f1": 0.29,
+          "balanced": 0.43
+        }
+      }
+    },
+    "B-v4": {
+      "name": "B-v4",
+      "sha256": "275019f819d7397302cffaa4a6232716057a7e3a441b056da734bef9ba1a048b",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.30000001192092896,
+          -0.05000000074505806,
+          0.10000000149011612
+        ],
+        "validation_argmax": 0.445789569549715,
+        "validation_policy": 0.4510433091377383
+      },
+      "action": {
+        "temperature": 0.8372092103010512,
+        "threshold": 0.55
+      },
+      "channel": {
+        "temperature": 0.9950485032803544,
+        "threshold": 0.55
+      },
+      "switch": {
+        "all": {
+          "f1": 0.23,
+          "balanced": 0.31
+        },
+        "online_store": {
+          "f1": 0.17,
+          "balanced": 0.11
+        },
+        "web_store": {
+          "f1": 0.17,
+          "balanced": 0.11
+        },
+        "app_store": {
+          "f1": 0.15,
+          "balanced": 0.11
+        },
+        "web_app": {
+          "f1": 0.15,
+          "balanced": 0.16
+        },
+        "app_web": {
+          "f1": 0.19,
+          "balanced": 0.21
+        },
+        "store_online": {
+          "f1": 0.29,
+          "balanced": 0.41
+        }
+      }
+    },
+    "B-v4_gru": {
+      "name": "B-v4_gru",
+      "sha256": "1e4e6a80dfe28a648a11b212478d5354ecba37aec9d626c2cf3b0f613187d00f",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.15000000596046448,
+          -0.25,
+          0.05000000074505806
+        ],
+        "validation_argmax": 0.4473976932789607,
+        "validation_policy": 0.45177348087244384
+      },
+      "action": {
+        "temperature": 0.866431538558312,
+        "threshold": 0.55
+      },
+      "channel": {
+        "temperature": 0.995352137997204,
+        "threshold": 0.55
+      },
+      "switch": {
+        "all": {
+          "f1": 0.23,
+          "balanced": 0.31
+        },
+        "online_store": {
+          "f1": 0.17,
+          "balanced": 0.11
+        },
+        "web_store": {
+          "f1": 0.17,
+          "balanced": 0.11
+        },
+        "app_store": {
+          "f1": 0.15,
+          "balanced": 0.11
+        },
+        "web_app": {
+          "f1": 0.15,
+          "balanced": 0.16
+        },
+        "app_web": {
+          "f1": 0.19,
+          "balanced": 0.21
+        },
+        "store_online": {
+          "f1": 0.29,
+          "balanced": 0.41
+        }
+      }
+    },
+    "B-v6_gru": {
+      "name": "B-v6_gru",
+      "sha256": "f581402856def8392db31001c9ef44594addb61b0bd5766c2d0fb9f7d79e32f6",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          -0.15000000596046448,
+          -0.6499999761581421,
+          0.30000001192092896
+        ],
+        "validation_argmax": 0.4600512006798146,
+        "validation_policy": 0.47229101845567756
+      },
+      "action": {
+        "temperature": 0.9212736863860945,
+        "threshold": 0.55
+      },
+      "channel": {
+        "temperature": 0.9988250801056842,
+        "threshold": 0.55
+      },
+      "switch": {
+        "all": {
+          "f1": 0.23,
+          "balanced": 0.32
+        },
+        "online_store": {
+          "f1": 0.15,
+          "balanced": 0.12
+        },
+        "web_store": {
+          "f1": 0.17,
+          "balanced": 0.12
+        },
+        "app_store": {
+          "f1": 0.15,
+          "balanced": 0.12
+        },
+        "web_app": {
+          "f1": 0.17,
+          "balanced": 0.17
+        },
+        "app_web": {
+          "f1": 0.19,
+          "balanced": 0.21
+        },
+        "store_online": {
+          "f1": 0.31,
+          "balanced": 0.44
+        }
+      }
+    },
+    "B-v6": {
+      "name": "B-v6",
+      "sha256": "427875ddc9be5abaf4156f398b3c0ab879faa2521726a95aa3dcc47685e24401",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.0,
+          -0.5,
+          0.30000001192092896
+        ],
+        "validation_argmax": 0.4544245579162729,
+        "validation_policy": 0.4660804939542518
+      },
+      "action": {
+        "temperature": 0.9046494728381328,
+        "threshold": 0.55
+      },
+      "channel": {
+        "temperature": 0.9988250801056842,
+        "threshold": 0.55
+      },
+      "switch": {
+        "all": {
+          "f1": 0.23,
+          "balanced": 0.32
+        },
+        "online_store": {
+          "f1": 0.15,
+          "balanced": 0.12
+        },
+        "web_store": {
+          "f1": 0.17,
+          "balanced": 0.12
+        },
+        "app_store": {
+          "f1": 0.15,
+          "balanced": 0.12
+        },
+        "web_app": {
+          "f1": 0.17,
+          "balanced": 0.17
+        },
+        "app_web": {
+          "f1": 0.19,
+          "balanced": 0.21
+        },
+        "store_online": {
+          "f1": 0.31,
+          "balanced": 0.44
+        }
+      }
+    },
+    "B-v6_inventory": {
+      "name": "B-v6_inventory",
+      "sha256": "b3a4da3e4340a56863c0e61694ebff21250497d64291d0e6ef98bfbd0fb917bb",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.0,
+          -0.5,
+          0.30000001192092896
+        ],
+        "validation_argmax": 0.4544245579162729,
+        "validation_policy": 0.4660804939542518
+      },
+      "action": {
+        "temperature": 0.9046494728381328,
+        "threshold": 0.55
+      },
+      "channel": {
+        "temperature": 0.9900731279341137,
+        "threshold": 0.55
+      },
+      "switch": {
+        "all": {
+          "f1": 0.05,
+          "balanced": 0.31
+        },
+        "online_store": {
+          "f1": 0.11,
+          "balanced": 0.13
+        },
+        "web_store": {
+          "f1": 0.11,
+          "balanced": 0.13
+        },
+        "app_store": {
+          "f1": 0.11,
+          "balanced": 0.13
+        },
+        "web_app": {
+          "f1": 0.15,
+          "balanced": 0.16
+        },
+        "app_web": {
+          "f1": 0.17,
+          "balanced": 0.19
+        },
+        "store_online": {
+          "f1": 0.05,
+          "balanced": 0.44
+        }
+      }
+    },
+    "B-v6_promo": {
+      "name": "B-v6_promo",
+      "sha256": "d858347cfea32da8c2a958988ccb9d80668768c848e7690556a89ec23a869812",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.0,
+          -0.5,
+          0.30000001192092896
+        ],
+        "validation_argmax": 0.4544245579162729,
+        "validation_policy": 0.4660804939542518
+      },
+      "action": {
+        "temperature": 0.9046494728381328,
+        "threshold": 0.55
+      },
+      "channel": {
+        "temperature": 0.9987267182619923,
+        "threshold": 0.55
+      },
+      "switch": {
+        "all": {
+          "f1": 0.25,
+          "balanced": 0.3
+        },
+        "online_store": {
+          "f1": 0.17,
+          "balanced": 0.16
+        },
+        "web_store": {
+          "f1": 0.17,
+          "balanced": 0.16
+        },
+        "app_store": {
+          "f1": 0.17,
+          "balanced": 0.16
+        },
+        "web_app": {
+          "f1": 0.15,
+          "balanced": 0.2
+        },
+        "app_web": {
+          "f1": 0.17,
+          "balanced": 0.24
+        },
+        "store_online": {
+          "f1": 0.31,
+          "balanced": 0.56
+        }
+      }
+    },
+    "B-v6_time": {
+      "name": "B-v6_time",
+      "sha256": "07efa182fac2f8fb01c7db2749447616070a2175d92af661b606ff2c99c2139c",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.550000011920929,
+          0.0,
+          0.30000001192092896
+        ],
+        "validation_argmax": 0.4502988810390656,
+        "validation_policy": 0.45743396099369615
+      },
+      "action": {
+        "temperature": 0.9035473533390114,
+        "threshold": 0.55
+      },
+      "channel": {
+        "temperature": 0.9988250801056842,
+        "threshold": 0.55
+      },
+      "switch": {
+        "all": {
+          "f1": 0.23,
+          "balanced": 0.32
+        },
+        "online_store": {
+          "f1": 0.15,
+          "balanced": 0.12
+        },
+        "web_store": {
+          "f1": 0.17,
+          "balanced": 0.12
+        },
+        "app_store": {
+          "f1": 0.15,
+          "balanced": 0.12
+        },
+        "web_app": {
+          "f1": 0.17,
+          "balanced": 0.17
+        },
+        "app_web": {
+          "f1": 0.19,
+          "balanced": 0.21
+        },
+        "store_online": {
+          "f1": 0.31,
+          "balanced": 0.44
+        }
+      }
+    },
+    "B-v6_behavior": {
+      "name": "B-v6_behavior",
+      "sha256": "d6e0804ccae43e78ccb878d35ec76b7b1c61eda57b4403005cadc3e63fa26d7e",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.44999998807907104,
+          0.0,
+          0.5
+        ],
+        "validation_argmax": 0.3869409762704326,
+        "validation_policy": 0.4386312531089978
+      },
+      "action": {
+        "temperature": 0.83614414728904,
+        "threshold": 0.55
+      },
+      "channel": {
+        "temperature": 0.9988250801056842,
+        "threshold": 0.55
+      },
+      "switch": {
+        "all": {
+          "f1": 0.23,
+          "balanced": 0.32
+        },
+        "online_store": {
+          "f1": 0.15,
+          "balanced": 0.12
+        },
+        "web_store": {
+          "f1": 0.17,
+          "balanced": 0.12
+        },
+        "app_store": {
+          "f1": 0.15,
+          "balanced": 0.12
+        },
+        "web_app": {
+          "f1": 0.17,
+          "balanced": 0.17
+        },
+        "app_web": {
+          "f1": 0.19,
+          "balanced": 0.21
+        },
+        "store_online": {
+          "f1": 0.31,
+          "balanced": 0.44
+        }
+      }
+    },
+    "B-v6_channel": {
+      "name": "B-v6_channel",
+      "sha256": "d85dedd5c72ce2710653a8ef2d96206343f184951fc8c37f4eca6bc6dc19c43f",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          0.0,
+          -0.5,
+          0.30000001192092896
+        ],
+        "validation_argmax": 0.4544245579162729,
+        "validation_policy": 0.4660804939542518
+      },
+      "action": {
+        "temperature": 0.9046494728381328,
+        "threshold": 0.55
+      },
+      "channel": {
+        "temperature": 1.1390568676498334,
+        "threshold": 1.01
+      },
+      "switch": {
+        "all": {
+          "f1": 0.49,
+          "balanced": 0.61
+        },
+        "online_store": {
+          "f1": 0.23,
+          "balanced": 0.17
+        },
+        "web_store": {
+          "f1": 0.25,
+          "balanced": 0.17
+        },
+        "app_store": {
+          "f1": 0.23,
+          "balanced": 0.17
+        },
+        "web_app": {
+          "f1": 0.37,
+          "balanced": 0.37
+        },
+        "app_web": {
+          "f1": 0.45,
+          "balanced": 0.47
+        },
+        "store_online": {
+          "f1": 0.69,
+          "balanced": 0.82
+        }
+      }
+    },
+    "B-v6_profiles": {
+      "name": "B-v6_profiles",
+      "sha256": "3c43c96f91f261c9f71d8de6826231745ee9e35e819398896083037aff1db505",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          -0.25,
+          -0.550000011920929,
+          0.550000011920929
+        ],
+        "validation_argmax": 0.415678074351601,
+        "validation_policy": 0.44956309475686196
+      },
+      "action": {
+        "temperature": 0.8897566118836253,
+        "threshold": 0.55
+      },
+      "channel": {
+        "temperature": 0.9988250801056842,
+        "threshold": 0.55
+      },
+      "switch": {
+        "all": {
+          "f1": 0.23,
+          "balanced": 0.32
+        },
+        "online_store": {
+          "f1": 0.15,
+          "balanced": 0.12
+        },
+        "web_store": {
+          "f1": 0.17,
+          "balanced": 0.12
+        },
+        "app_store": {
+          "f1": 0.15,
+          "balanced": 0.12
+        },
+        "web_app": {
+          "f1": 0.17,
+          "balanced": 0.17
+        },
+        "app_web": {
+          "f1": 0.19,
+          "balanced": 0.21
+        },
+        "store_online": {
+          "f1": 0.31,
+          "balanced": 0.44
+        }
+      }
+    },
+    "B-v6_identity": {
+      "name": "B-v6_identity",
+      "sha256": "c6e539d8d2cc851e132d0445f68ba031fa5241660b052c2622428a05fbcc5194",
+      "n": 727175,
+      "policy": {
+        "offset": [
+          0.0,
+          -0.10000000149011612,
+          -0.550000011920929,
+          0.5
+        ],
+        "validation_argmax": 0.4278244887008904,
+        "validation_policy": 0.45980865744637744
+      },
+      "action": {
+        "temperature": 0.883014270597537,
+        "threshold": 0.55
+      },
+      "channel": {
+        "temperature": 0.9988250801056842,
+        "threshold": 0.55
+      },
+      "switch": {
+        "all": {
+          "f1": 0.23,
+          "balanced": 0.32
+        },
+        "online_store": {
+          "f1": 0.15,
+          "balanced": 0.12
+        },
+        "web_store": {
+          "f1": 0.17,
+          "balanced": 0.12
+        },
+        "app_store": {
+          "f1": 0.15,
+          "balanced": 0.12
+        },
+        "web_app": {
+          "f1": 0.17,
+          "balanced": 0.17
+        },
+        "app_web": {
+          "f1": 0.19,
+          "balanced": 0.21
+        },
+        "store_online": {
+          "f1": 0.31,
+          "balanced": 0.44
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,424 @@
+{
+  "ga4": {
+    "Checkout and shipping or payment steps": {
+      "fields": [
+        "Earlier begin_checkout",
+        "Earlier add_shipping_info",
+        "Earlier add_payment_info",
+        "Last 30 min begin_checkout",
+        "Last 30 min add_shipping_info",
+        "Last 30 min add_payment_info"
+      ],
+      "mean": [
+        -0.0011652705406416015,
+        0.008929968838108296,
+        0.005563212121957595
+      ],
+      "runs": [
+        [
+          -0.0010553393575621905,
+          0.00542278023603826,
+          0.005800705656973992
+        ],
+        [
+          -0.0014510916166480259,
+          0.010591098962691281,
+          0.0054002630827288955
+        ],
+        [
+          -0.0009893806477145883,
+          0.010776027315595349,
+          0.005488667626169896
+        ]
+      ]
+    },
+    "Selections, search and promotions": {
+      "fields": [
+        "Earlier view_promotion",
+        "Earlier select_item",
+        "Earlier view_search_results",
+        "Earlier select_promotion",
+        "Last 30 min view_promotion",
+        "Last 30 min select_item",
+        "Last 30 min view_search_results",
+        "Last 30 min select_promotion"
+      ],
+      "mean": [
+        0.013235714442758803,
+        0.01782552508382586,
+        -0.0028789103451694795
+      ],
+      "runs": [
+        [
+          0.0143789987467845,
+          0.0215833447828383,
+          -0.0027104401295599545
+        ],
+        [
+          0.012268320031660118,
+          0.02018318636009936,
+          -0.0007813370304333156
+        ],
+        [
+          0.013059824549831789,
+          0.01171004410853993,
+          -0.005144953875515168
+        ]
+      ]
+    },
+    "Device and acquisition": {
+      "fields": [
+        "Desktop",
+        "Mobile",
+        "Tablet",
+        "Organic",
+        "Referral",
+        "Paid search",
+        "Direct source",
+        "Google source"
+      ],
+      "mean": [
+        0.002682320867137119,
+        0.004801896084595747,
+        0.003069921165086309
+      ],
+      "runs": [
+        [
+          0.0029021832332959407,
+          0.0006226114432896779,
+          0.004041421794192257
+        ],
+        [
+          0.00211067871512427,
+          0.004035573881747911,
+          0.001734568851450291
+        ],
+        [
+          0.003034100652991145,
+          0.009747502928749652,
+          0.003433772849616379
+        ]
+      ]
+    },
+    "Engagement and page activity": {
+      "fields": [
+        "Earlier page_view",
+        "Earlier user_engagement",
+        "Earlier scroll",
+        "Earlier session_start",
+        "Earlier first_visit",
+        "Earlier click",
+        "Earlier remove_from_cart",
+        "Earlier other",
+        "Last 30 min page_view",
+        "Last 30 min user_engagement",
+        "Last 30 min scroll",
+        "Last 30 min session_start",
+        "Last 30 min first_visit",
+        "Last 30 min click",
+        "Last 30 min remove_from_cart",
+        "Last 30 min other",
+        "Previous 30 min engagement"
+      ],
+      "mean": [
+        0.07224677351977658,
+        0.059075217620783084,
+        0.0005560096276809127
+      ],
+      "runs": [
+        [
+          0.07248862212255125,
+          0.06120557719135927,
+          0.0015476096347139534
+        ],
+        [
+          0.06985027372864583,
+          0.05371396546933155,
+          0.0003439385720118149
+        ],
+        [
+          0.07440142470813266,
+          0.06230611020165844,
+          -0.00022351932368303018
+        ]
+      ]
+    },
+    "Added units": {
+      "fields": [
+        "Earlier added units in 30 min"
+      ],
+      "mean": [
+        -0.0008354769914034055,
+        0.0027238019983656194,
+        -9.358227415212639e-09
+      ],
+      "runs": [
+        [
+          -0.0010553393575621905,
+          0.0005828439740654945,
+          0.0
+        ],
+        [
+          -0.0007915045181716707,
+          0.00364950944694975,
+          6.158181564797083e-05
+        ],
+        [
+          -0.0006595870984763552,
+          0.003939052574081614,
+          -6.160989033021647e-05
+        ]
+      ]
+    },
+    "All additional inputs": {
+      "fields": [
+        "Earlier page_view",
+        "Earlier user_engagement",
+        "Earlier scroll",
+        "Earlier session_start",
+        "Earlier first_visit",
+        "Earlier view_promotion",
+        "Earlier select_item",
+        "Earlier begin_checkout",
+        "Earlier view_search_results",
+        "Earlier select_promotion",
+        "Earlier add_shipping_info",
+        "Earlier add_payment_info",
+        "Earlier click",
+        "Earlier remove_from_cart",
+        "Earlier other",
+        "Last 30 min page_view",
+        "Last 30 min user_engagement",
+        "Last 30 min scroll",
+        "Last 30 min session_start",
+        "Last 30 min first_visit",
+        "Last 30 min view_promotion",
+        "Last 30 min select_item",
+        "Last 30 min begin_checkout",
+        "Last 30 min view_search_results",
+        "Last 30 min select_promotion",
+        "Last 30 min add_shipping_info",
+        "Last 30 min add_payment_info",
+        "Last 30 min click",
+        "Last 30 min remove_from_cart",
+        "Last 30 min other",
+        "Desktop",
+        "Mobile",
+        "Tablet",
+        "Organic",
+        "Referral",
+        "Paid search",
+        "Direct source",
+        "Google source",
+        "Previous 30 min engagement",
+        "Earlier added units in 30 min"
+      ],
+      "mean": [
+        0.08798891893674556,
+        0.073419853572121,
+        0.011410052489901401
+      ],
+      "runs": [
+        [
+          0.08838467119583138,
+          0.07034984594299032,
+          0.014426733022904425
+        ],
+        [
+          0.08594419893146887,
+          0.07016378008516727,
+          0.005119116499955334
+        ],
+        [
+          0.08963788668293643,
+          0.0797459346882054,
+          0.014684307946844444
+        ]
+      ]
+    }
+  },
+  "cosmetics": {
+    "Removal counts": {
+      "fields": [
+        "Earlier remove_from_cart",
+        "Last 30 min remove_from_cart",
+        "Removals within hour",
+        "Removals since purchase",
+        "Prior removed to added ratio"
+      ],
+      "mean": [
+        0.006704840530469491,
+        0.005463196351140971,
+        0.010468451313397797
+      ],
+      "runs": [
+        [
+          0.006821446452738522,
+          0.005920842025089135,
+          0.010422967177738052
+        ],
+        [
+          0.006666214818717875,
+          0.005551903618061016,
+          0.010709480129644344
+        ],
+        [
+          0.006626860319952077,
+          0.004916843410272764,
+          0.010272906632810996
+        ]
+      ]
+    },
+    "Timing and session": {
+      "fields": [
+        "Prior removal gap",
+        "Latest event removal",
+        "Removal within minute",
+        "Removed in session"
+      ],
+      "mean": [
+        0.004326808503195445,
+        0.0017961576373188293,
+        -0.0005786804965825695
+      ],
+      "runs": [
+        [
+          0.004405517500727041,
+          0.0023811665631546797,
+          -0.0004784331000675657
+        ],
+        [
+          0.004252472227748938,
+          0.0013815267528117237,
+          -0.000508086597402313
+        ],
+        [
+          0.004322435781110356,
+          0.0016257795959900845,
+          -0.0007495217922778297
+        ]
+      ]
+    },
+    "Removed item and category": {
+      "fields": [
+        "Same item removed",
+        "Same category removed"
+      ],
+      "mean": [
+        2.2592397439624712e-05,
+        -9.622477666763422e-05,
+        -0.00044726477884245625
+      ],
+      "runs": [
+        [
+          2.842269355307625e-05,
+          -1.2175291165539281e-05,
+          -0.000493285383871056
+        ],
+        [
+          5.028630397851952e-05,
+          -9.300507728354779e-05,
+          -0.0003813562575122331
+        ],
+        [
+          -1.0931805212721635e-05,
+          -0.0001834939615538156,
+          -0.00046715269514407964
+        ]
+      ]
+    },
+    "Net additions since purchase": {
+      "fields": [
+        "Adds minus removals since last purchase, clipped"
+      ],
+      "mean": [
+        0.0008009369285855161,
+        0.0007799318335244831,
+        0.000461882339541253
+      ],
+      "runs": [
+        [
+          0.0008854762222305634,
+          0.0008570001778426262,
+          0.00037039624986023867
+        ],
+        [
+          0.0008636126118051202,
+          0.0008948803610019929,
+          0.0005983227662127444
+        ],
+        [
+          0.0006537219517208648,
+          0.0005879149617288304,
+          0.000416928002550776
+        ]
+      ]
+    },
+    "All additional inputs": {
+      "fields": [
+        "Earlier page_view",
+        "Earlier user_engagement",
+        "Earlier scroll",
+        "Earlier session_start",
+        "Earlier first_visit",
+        "Earlier view_promotion",
+        "Earlier select_item",
+        "Earlier begin_checkout",
+        "Earlier view_search_results",
+        "Earlier select_promotion",
+        "Earlier add_shipping_info",
+        "Earlier add_payment_info",
+        "Earlier click",
+        "Earlier remove_from_cart",
+        "Earlier other",
+        "Last 30 min page_view",
+        "Last 30 min user_engagement",
+        "Last 30 min scroll",
+        "Last 30 min session_start",
+        "Last 30 min first_visit",
+        "Last 30 min view_promotion",
+        "Last 30 min select_item",
+        "Last 30 min begin_checkout",
+        "Last 30 min view_search_results",
+        "Last 30 min select_promotion",
+        "Last 30 min add_shipping_info",
+        "Last 30 min add_payment_info",
+        "Last 30 min click",
+        "Last 30 min remove_from_cart",
+        "Last 30 min other",
+        "Prior removal gap",
+        "Latest event removal",
+        "Removal within minute",
+        "Removals within hour",
+        "Same item removed",
+        "Same category removed",
+        "Removed in session",
+        "Adds minus removals since last purchase, clipped",
+        "Removals since purchase",
+        "Prior removed to added ratio"
+      ],
+      "mean": [
+        0.012739197007892056,
+        0.008865132494734399,
+        0.008483893106141616
+      ],
+      "runs": [
+        [
+          0.013247161556776521,
+          0.009541772769440682,
+          0.00809038195389411
+        ],
+        [
+          0.012788025737842212,
+          0.009179460785413873,
+          0.00883460473702935
+        ],
+        [
+          0.012182403729057434,
+          0.007874163929348643,
+          0.008526692627501387
+        ]
+      ]
+    }
+  }
+}

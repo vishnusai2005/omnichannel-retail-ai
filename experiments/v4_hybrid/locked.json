@@ -1,0 +1,168 @@
+{
+  "hashes": {
+    "feature_engineering/v4_source.py": "143e09cfc1286ca7ddcf8fdfb713a4fecc4597d38cb24907f0ef8070159df917",
+    "feature_engineering/v4_prior.py": "b384f1a1bc96a6ef31341a4a1da733eae0397ec0d6fb12162b5c4e39104c8853",
+    "feature_engineering/v4_study.py": "fa4d8bf34ac59aaf13b3b53b4d096e6e6b63f56258dac984bee741d0aca98ff8",
+    "models/v4_hybrid.py": "4eae683a7adddc44fe8f17ef3db82e1c499a71c230eba4ad3bb000d9b30a1369",
+    "training/v4_neural.py": "d7edb84694862ca6bcdd38c825f5f77e03ba605bbf74ec3daaae7cd5856f237b",
+    "training/v4_common.py": "71b4c61180f7efa51936d87ed33799095e1eccd1b8066024e8fba296087c9351",
+    "training/v4_gbdt.py": "de4eb5debe7c969a0432934c76ae0f7386237da044e0c1204954cf7964f5ae4f",
+    "evaluation/v4_policy.py": "0041378e8bb1bf1fb2d777d2d5378576a0496545bb5eba36b6ea1b844900a1eb",
+    "evaluation/v4_freeze.py": "5660b0e83aa25119e43817efd7c2600368632c118febcc7aec1d653918444cc9",
+    "evaluation/v4_study.py": "5b887a8b95caddcdfbc8ab04462090e9a79a27cbb495702b003ca387b000ce96",
+    "scripts/audit_v4.py": "0e18a19567057a210577589ca19bbf23a7a063aaf7c2eb526aee1aee0a17407e",
+    "experiments/v3_study/locked.json": "d2db2cedcc5909c8d322b96d33bf2d42ef9065ad7814a9d32a88fde56a0eb474",
+    "experiments/v3_study/predictions.npz": "cac17d3e455ebf3469da5ca6408df4c0a8ea2a0523690d12dd639bdca8235d19",
+    "experiments/v3_study/refit-E.pt": "e106c2f367313cba14b4c8e98a7cd8d1dc185b5ece7754565b185d656ef80ee5",
+    "experiments/v4_hybrid/plan.md": "f6499b30d6ebac76264fa6ff2318507111d2fffb4d8e344027f0544337fe3f48",
+    "experiments/v4_hybrid/priors.json": "e72cd30a0ae32f4455ea96f5effe2f28bbedc036c271fb845eb516fec8e66c88",
+    "experiments/v4_hybrid/development-inputs.json": "2b044e09b63becaaf828fea67a145690ea3e4f841a17051a200c87c7290bc55b",
+    "experiments/v4_hybrid/audit-development.json": "3368e44612e6ac075b1625aa86cb4b2999f106948b9b1bc60ac905da5c5ba8e0",
+    "experiments/v4_hybrid/scaler.json": "8ab9bc5f4e05b821fac431130218f34d97f0afde10cf70b9e9ddfdccbf09e849",
+    "experiments/v4_hybrid/pilots.json": "31f5850f9236b51519541e395f830ca02fb2c6fe4d979563c77d3c618a667c5f",
+    "experiments/v4_hybrid/main-focal.pt": "8ae579c795ee105a1316807700db6b3b30f3f7c9a5cf5377214e6b9f0035e62b",
+    "experiments/v4_hybrid/main-focal.json": "18e8ca758c76e94c774fadb293b1e3666668ce3db9b2644786629ab2e723f700",
+    "experiments/v4_hybrid/main-focal-valid.npy": "5584f2a3e93b20211d07d8d28ce04a71bb222e16108453ea605eff3c7a8b0e2e",
+    "experiments/v4_hybrid/gbdt.txt": "359f2e3e5268f8f15699ca639d0312845e2e78001d4929f025875e8c85664a61",
+    "experiments/v4_hybrid/gbdt.json": "2fbc60482e273ad79d2911245d350fc5b42ed5198edd1aba88c915743b165fe5",
+    "experiments/v4_hybrid/gbdt-valid.npy": "a645dda8867e9abb93ff2fc10825c01a511c37f5f5e606768ca9e51be35a022d"
+  },
+  "selected": "Hybrid",
+  "policies": {
+    "V4": {
+      "multipliers": [
+        [
+          1.0,
+          2.0238466849223475,
+          0.8913661439068313,
+          0.9277434863285529
+        ],
+        [
+          1.0,
+          0.6440364210831414,
+          0.6537697851298473,
+          1.0778841508846315
+        ],
+        [
+          1.0,
+          0.4147829116815814,
+          1.0,
+          0.6537697851298473
+        ]
+      ],
+      "mix": null,
+      "temperature": [
+        0.482328593820074,
+        0.8233128099894508,
+        0.4061748844455683
+      ],
+      "second_temperature": null,
+      "calibration": {
+        "accuracy": 0.7141152045456456,
+        "macro_f1": 0.5302212012355245,
+        "cart_recall": 0.31003569690085997,
+        "objective": 1.24433640578117
+      },
+      "selection": {
+        "accuracy": 0.7130763518246978,
+        "macro_f1": 0.5264914983191198,
+        "cart_recall": 0.3034407027818448,
+        "objective": 1.2264492557075073
+      }
+    },
+    "LightGBM": {
+      "multipliers": [
+        [
+          1.0,
+          4.549421126845645,
+          9.487735836358526,
+          1.7506725002961012
+        ],
+        [
+          1.0,
+          0.6603402807049829,
+          1.8870221414587378,
+          1.0996588551261028
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          0.6250022682827008
+        ]
+      ],
+      "mix": null,
+      "temperature": [
+        1.0210061193123108,
+        1.058671281895706,
+        1.058764026530148
+      ],
+      "second_temperature": null,
+      "calibration": {
+        "accuracy": 0.7054219095409806,
+        "macro_f1": 0.5383072108416437,
+        "cart_recall": 0.3114554600032452,
+        "objective": 1.2437291203826244
+      },
+      "selection": {
+        "accuracy": 0.7043036653840733,
+        "macro_f1": 0.5347527922212252,
+        "cart_recall": 0.3061656092402798,
+        "objective": 1.2313876760858582
+      }
+    },
+    "Hybrid": {
+      "multipliers": [
+        [
+          1.0,
+          3.142441356839166,
+          9.727919012559884,
+          1.3034309757783689
+        ],
+        [
+          1.0,
+          0.8693582353988059,
+          0.9231163463866359,
+          1.2092495976572515
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.552707218511336
+        ]
+      ],
+      "mix": [
+        0.4,
+        0.6000000000000001,
+        0.1
+      ],
+      "temperature": [
+        0.482328593820074,
+        0.8233128099894508,
+        0.4061748844455683
+      ],
+      "second_temperature": [
+        1.0210061193123108,
+        1.058671281895706,
+        1.058764026530148
+      ],
+      "calibration": {
+        "accuracy": 0.714047961267872,
+        "macro_f1": 0.5322612519742542,
+        "cart_recall": 0.311414895343177,
+        "objective": 1.2463092132421263
+      },
+      "selection": {
+        "accuracy": 0.713223615146243,
+        "macro_f1": 0.5290107052033718,
+        "cart_recall": 0.30457946965999677,
+        "objective": 1.2313932596696082
+      }
+    }
+  },
+  "loss": "focal",
+  "cart_recall_floor": 0.31,
+  "calibration_shards": "even",
+  "selection_shards": "odd"
+}

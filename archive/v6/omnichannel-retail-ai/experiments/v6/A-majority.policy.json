@@ -1,0 +1,19 @@
+{
+  "name": "A-majority",
+  "sha256": "5c4829a6ee4ec32a18d7dda54b2420c2fc19a44d2c062aeac8c8480ec46bf76f",
+  "n": 727175,
+  "policy": {
+    "offset": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "validation_argmax": 0.2211358811366021,
+    "validation_policy": 0.2211358811366021
+  },
+  "action": {
+    "temperature": 1.0,
+    "threshold": 0.55
+  }
+}

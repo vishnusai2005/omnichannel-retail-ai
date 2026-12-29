@@ -1,0 +1,19 @@
+{
+  "name": "A-markov",
+  "sha256": "7a80230e8e8d4736afff934b5bb28f21267feef4267bf90561ad9226c5f24c6c",
+  "n": 727175,
+  "policy": {
+    "offset": [
+      0.0,
+      2.0,
+      2.0,
+      0.0
+    ],
+    "validation_argmax": 0.2211358811366021,
+    "validation_policy": 0.29496549815326295
+  },
+  "action": {
+    "temperature": 1.0,
+    "threshold": 0.55
+  }
+}

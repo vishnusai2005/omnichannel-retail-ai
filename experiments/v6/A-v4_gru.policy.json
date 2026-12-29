@@ -1,0 +1,19 @@
+{
+  "name": "A-v4_gru",
+  "sha256": "1f18f903134a6fdceb59f9314ca5a2e4eed74dc6e038a5f2e73cde191a7994f0",
+  "n": 727175,
+  "policy": {
+    "offset": [
+      0.0,
+      0.25,
+      -0.05000000074505806,
+      0.10000000149011612
+    ],
+    "validation_argmax": 0.44519683899221174,
+    "validation_policy": 0.4507683098136077
+  },
+  "action": {
+    "temperature": 0.7925828651351312,
+    "threshold": 0.55
+  }
+}

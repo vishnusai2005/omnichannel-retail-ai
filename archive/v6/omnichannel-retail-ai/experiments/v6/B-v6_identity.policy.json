@@ -1,0 +1,53 @@
+{
+  "name": "B-v6_identity",
+  "sha256": "c6e539d8d2cc851e132d0445f68ba031fa5241660b052c2622428a05fbcc5194",
+  "n": 727175,
+  "policy": {
+    "offset": [
+      0.0,
+      -0.10000000149011612,
+      -0.550000011920929,
+      0.5
+    ],
+    "validation_argmax": 0.4278244887008904,
+    "validation_policy": 0.45980865744637744
+  },
+  "action": {
+    "temperature": 0.883014270597537,
+    "threshold": 0.55
+  },
+  "channel": {
+    "temperature": 0.9988250801056842,
+    "threshold": 0.55
+  },
+  "switch": {
+    "all": {
+      "f1": 0.23,
+      "balanced": 0.32
+    },
+    "online_store": {
+      "f1": 0.15,
+      "balanced": 0.12
+    },
+    "web_store": {
+      "f1": 0.17,
+      "balanced": 0.12
+    },
+    "app_store": {
+      "f1": 0.15,
+      "balanced": 0.12
+    },
+    "web_app": {
+      "f1": 0.17,
+      "balanced": 0.17
+    },
+    "app_web": {
+      "f1": 0.19,
+      "balanced": 0.21
+    },
+    "store_online": {
+      "f1": 0.31,
+      "balanced": 0.44
+    }
+  }
+}

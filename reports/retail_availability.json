@@ -1,0 +1,42 @@
+{
+  "ga4": {
+    "all": {
+      "n": 15161,
+      "earlier": 1920,
+      "recent": 1102,
+      "later_only": 240
+    },
+    "cart": {
+      "n": 2544,
+      "earlier": 224,
+      "recent": 34,
+      "later_only": 4
+    },
+    "purchase": {
+      "n": 124,
+      "earlier": 40,
+      "recent": 21,
+      "later_only": 84
+    }
+  },
+  "cosmetics": {
+    "all": {
+      "n": 457381,
+      "earlier": 117403,
+      "recent": 30347,
+      "later_only": 2209
+    },
+    "cart": {
+      "n": 79199,
+      "earlier": 37023,
+      "recent": 10002,
+      "later_only": 597
+    },
+    "purchase": {
+      "n": 1841,
+      "earlier": 1044,
+      "recent": 408,
+      "later_only": 75
+    }
+  }
+}

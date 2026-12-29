@@ -1,0 +1,7 @@
+{
+  "files": 64,
+  "rows": 67501979,
+  "non_null_sessions": 67501969,
+  "distinct_session_hashes": 13776050,
+  "reconstructed_sessions": 14120575
+}

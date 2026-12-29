@@ -1,0 +1,3165 @@
+{
+  "ga4": {
+    "source": {
+      "source": "ga4",
+      "sha256": "52e3b49255c562528c37c317c971129b7145c3abfb7358af183d889e72626ac6",
+      "n": 4295584,
+      "events": {
+        "view_search_results": 26172,
+        "select_item": 31007,
+        "user_engagement": 1058721,
+        "page_view": 1350428,
+        "view_item": 386068,
+        "begin_checkout": 38757,
+        "scroll": 493072,
+        "click": 1446,
+        "view_promotion": 190104,
+        "add_shipping_info": 19722,
+        "add_payment_info": 13899,
+        "session_start": 354970,
+        "first_visit": 257462,
+        "purchase": 5692,
+        "add_to_cart": 58543,
+        "select_promotion": 9450,
+        "view_item_list": 71
+      },
+      "first": 18567,
+      "last": 18658,
+      "days": 92,
+      "coverage": {
+        "device_category": 4295584,
+        "traffic_source": 3164571,
+        "traffic_medium": 3698102,
+        "engagement_time_msec": 2431818,
+        "ecommerce_total_item_quantity": 93999
+      }
+    },
+    "features": {
+      "users": 270154,
+      "counts": {
+        "train": 32601,
+        "validation": 15161,
+        "test": 19345
+      },
+      "fields": [
+        "Prior views",
+        "Prior adds",
+        "Prior orders",
+        "Prior active days",
+        "Prior visits",
+        "Prior events",
+        "Prior time span",
+        "Prior last gap",
+        "Prior cart gap",
+        "Prior buy gap",
+        "Prior visit events",
+        "Prior visit carts",
+        "Prior visit purchases",
+        "Prior same item",
+        "Prior same category",
+        "Prior item views",
+        "Prior item carts",
+        "Prior item purchases",
+        "Prior events last minute",
+        "Prior events last hour",
+        "Prior events last day",
+        "Prior cart rate",
+        "Prior purchase rate",
+        "Prior same visit",
+        "Earlier page_view",
+        "Earlier user_engagement",
+        "Earlier scroll",
+        "Earlier session_start",
+        "Earlier first_visit",
+        "Earlier view_promotion",
+        "Earlier select_item",
+        "Earlier begin_checkout",
+        "Earlier view_search_results",
+        "Earlier select_promotion",
+        "Earlier add_shipping_info",
+        "Earlier add_payment_info",
+        "Earlier click",
+        "Earlier remove_from_cart",
+        "Earlier other",
+        "Last 30 min page_view",
+        "Last 30 min user_engagement",
+        "Last 30 min scroll",
+        "Last 30 min session_start",
+        "Last 30 min first_visit",
+        "Last 30 min view_promotion",
+        "Last 30 min select_item",
+        "Last 30 min begin_checkout",
+        "Last 30 min view_search_results",
+        "Last 30 min select_promotion",
+        "Last 30 min add_shipping_info",
+        "Last 30 min add_payment_info",
+        "Last 30 min click",
+        "Last 30 min remove_from_cart",
+        "Last 30 min other",
+        "Desktop",
+        "Mobile",
+        "Tablet",
+        "Organic",
+        "Referral",
+        "Paid search",
+        "Direct source",
+        "Google source",
+        "Previous 30 min engagement",
+        "Earlier added units in 30 min"
+      ],
+      "dates": [
+        [
+          "2020-11-02",
+          "2020-12-04"
+        ],
+        [
+          "2020-12-11",
+          "2020-12-23"
+        ],
+        [
+          "2021-01-01",
+          "2021-01-24"
+        ]
+      ]
+    },
+    "verified": {
+      "labels": {
+        "train": 32601,
+        "validation": 15161,
+        "test": 19345
+      },
+      "replayed": 1152
+    },
+    "models": {
+      "Context": {
+        "accuracy": 0.604290514344792,
+        "macro": 0.39368524249270087,
+        "cart": 0.24052478134110788,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.6111869031377899,
+            "recall": 0.7084870848708487,
+            "f1": 0.65625,
+            "support": 9485,
+            "tp": 6720,
+            "fp": 4275,
+            "fn": 2765
+          },
+          {
+            "label": "Cart",
+            "precision": 0.2563438632832729,
+            "recall": 0.22654462242562928,
+            "f1": 0.24052478134110788,
+            "support": 2185,
+            "tp": 495,
+            "fp": 1436,
+            "fn": 1690
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.05454545454545454,
+            "recall": 0.02654867256637168,
+            "f1": 0.03571428571428571,
+            "support": 113,
+            "tp": 3,
+            "fp": 52,
+            "fn": 110
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.7027027027027027,
+            "recall": 0.5913779423432954,
+            "f1": 0.64225190291541,
+            "support": 7562,
+            "tp": 4472,
+            "fp": 1892,
+            "fn": 3090
+          }
+        ],
+        "matrix": [
+          [
+            6720,
+            1032,
+            18,
+            1715
+          ],
+          [
+            1525,
+            495,
+            8,
+            157
+          ],
+          [
+            55,
+            35,
+            3,
+            20
+          ],
+          [
+            2695,
+            369,
+            26,
+            4472
+          ]
+        ],
+        "passes": false
+      },
+      "Context raw": {
+        "accuracy": 0.5790126647712587,
+        "macro": 0.4015132463733477,
+        "cart": 0.3141776256530355,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.6290233988794903,
+            "recall": 0.603690036900369,
+            "f1": 0.6160964062836238,
+            "support": 9485,
+            "tp": 5726,
+            "fp": 3377,
+            "fn": 3759
+          },
+          {
+            "label": "Cart",
+            "precision": 0.2590612002376708,
+            "recall": 0.39908466819221966,
+            "f1": 0.3141776256530355,
+            "support": 2185,
+            "tp": 872,
+            "fp": 2494,
+            "fn": 1313
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.03076923076923077,
+            "recall": 0.035398230088495575,
+            "f1": 0.03292181069958848,
+            "support": 113,
+            "tp": 4,
+            "fp": 126,
+            "fn": 109
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.6817373258227097,
+            "recall": 0.6081724411531341,
+            "f1": 0.6428571428571429,
+            "support": 7562,
+            "tp": 4599,
+            "fp": 2147,
+            "fn": 2963
+          }
+        ],
+        "matrix": [
+          [
+            5726,
+            1830,
+            28,
+            1901
+          ],
+          [
+            1086,
+            872,
+            1,
+            226
+          ],
+          [
+            22,
+            67,
+            4,
+            20
+          ],
+          [
+            2269,
+            597,
+            97,
+            4599
+          ]
+        ],
+        "passes": false
+      },
+      "Core": {
+        "accuracy": 0.49056603773584906,
+        "macro": 0.2695445145948694,
+        "cart": 0.2552249815588886,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.50265604249668,
+            "recall": 0.8779124934106484,
+            "f1": 0.6392844804422095,
+            "support": 9485,
+            "tp": 8327,
+            "fp": 8239,
+            "fn": 1158
+          },
+          {
+            "label": "Cart",
+            "precision": 0.27577045696068014,
+            "recall": 0.23752860411899313,
+            "f1": 0.2552249815588886,
+            "support": 2185,
+            "tp": 519,
+            "fp": 1363,
+            "fn": 1666
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.03614457831325301,
+            "recall": 0.02654867256637168,
+            "f1": 0.030612244897959183,
+            "support": 113,
+            "tp": 3,
+            "fp": 80,
+            "fn": 110
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.7874692874692875,
+            "recall": 0.08476593493784713,
+            "f1": 0.15305635148042024,
+            "support": 7562,
+            "tp": 641,
+            "fp": 173,
+            "fn": 6921
+          }
+        ],
+        "matrix": [
+          [
+            8327,
+            980,
+            39,
+            139
+          ],
+          [
+            1614,
+            519,
+            30,
+            22
+          ],
+          [
+            64,
+            34,
+            3,
+            12
+          ],
+          [
+            6561,
+            349,
+            11,
+            641
+          ]
+        ],
+        "passes": false
+      },
+      "Core raw": {
+        "accuracy": 0.4632204704057896,
+        "macro": 0.2727492992511717,
+        "cart": 0.3227848101265823,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.4994029454690195,
+            "recall": 0.7936742224565103,
+            "f1": 0.6130542774542938,
+            "support": 9485,
+            "tp": 7528,
+            "fp": 7546,
+            "fn": 1957
+          },
+          {
+            "label": "Cart",
+            "precision": 0.2620610904938624,
+            "recall": 0.42013729977116704,
+            "f1": 0.3227848101265823,
+            "support": 2185,
+            "tp": 918,
+            "fp": 2585,
+            "fn": 1267
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.02631578947368421,
+            "recall": 0.035398230088495575,
+            "f1": 0.03018867924528302,
+            "support": 113,
+            "tp": 4,
+            "fp": 148,
+            "fn": 109
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.8295454545454546,
+            "recall": 0.06757471568368156,
+            "f1": 0.12496943017852775,
+            "support": 7562,
+            "tp": 511,
+            "fp": 105,
+            "fn": 7051
+          }
+        ],
+        "matrix": [
+          [
+            7528,
+            1835,
+            34,
+            88
+          ],
+          [
+            1258,
+            918,
+            1,
+            8
+          ],
+          [
+            30,
+            70,
+            4,
+            9
+          ],
+          [
+            6258,
+            680,
+            113,
+            511
+          ]
+        ],
+        "passes": false
+      },
+      "GRU": {
+        "accuracy": 0.6090462651848023,
+        "macro": 0.3857477913911529,
+        "cart": 0.22360570687418937,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.6073657378922387,
+            "recall": 0.7285187137585661,
+            "f1": 0.662448470904036,
+            "support": 9485,
+            "tp": 6910,
+            "fp": 4467,
+            "fn": 2575
+          },
+          {
+            "label": "Cart",
+            "precision": 0.25808383233532933,
+            "recall": 0.19725400457665904,
+            "f1": 0.22360570687418937,
+            "support": 2185,
+            "tp": 431,
+            "fp": 1239,
+            "fn": 1754
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.0625,
+            "recall": 0.008849557522123894,
+            "f1": 0.015503875968992248,
+            "support": 113,
+            "tp": 1,
+            "fp": 15,
+            "fn": 112
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.7067812798471824,
+            "recall": 0.5871462576038086,
+            "f1": 0.6414331118173938,
+            "support": 7562,
+            "tp": 4440,
+            "fp": 1842,
+            "fn": 3122
+          }
+        ],
+        "matrix": [
+          [
+            6910,
+            895,
+            4,
+            1676
+          ],
+          [
+            1604,
+            431,
+            3,
+            147
+          ],
+          [
+            69,
+            24,
+            1,
+            19
+          ],
+          [
+            2794,
+            320,
+            8,
+            4440
+          ]
+        ],
+        "passes": false
+      },
+      "GRU raw": {
+        "accuracy": 0.5861462910312742,
+        "macro": 0.39140632290390553,
+        "cart": 0.2955703645629165,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.627924944812362,
+            "recall": 0.5997891407485504,
+            "f1": 0.6135346454569965,
+            "support": 9485,
+            "tp": 5689,
+            "fp": 3371,
+            "fn": 3796
+          },
+          {
+            "label": "Cart",
+            "precision": 0.25848474460061704,
+            "recall": 0.34508009153318076,
+            "f1": 0.2955703645629165,
+            "support": 2185,
+            "tp": 754,
+            "fp": 2163,
+            "fn": 1431
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 113,
+            "tp": 0,
+            "fp": 15,
+            "fn": 113
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.6658506731946144,
+            "recall": 0.6474477651414969,
+            "f1": 0.656520281595709,
+            "support": 7562,
+            "tp": 4896,
+            "fp": 2457,
+            "fn": 2666
+          }
+        ],
+        "matrix": [
+          [
+            5689,
+            1614,
+            3,
+            2179
+          ],
+          [
+            1176,
+            754,
+            0,
+            255
+          ],
+          [
+            40,
+            50,
+            0,
+            23
+          ],
+          [
+            2155,
+            499,
+            12,
+            4896
+          ]
+        ],
+        "passes": false
+      },
+      "Order": {
+        "accuracy": 0.4974928922202119,
+        "macro": 0.2585455436679226,
+        "cart": 0.2384981491274458,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.5033853400058875,
+            "recall": 0.9014232999472852,
+            "f1": 0.646014355874575,
+            "support": 9485,
+            "tp": 8550,
+            "fp": 8435,
+            "fn": 935
+          },
+          {
+            "label": "Cart",
+            "precision": 0.28240450845335,
+            "recall": 0.20640732265446224,
+            "f1": 0.2384981491274458,
+            "support": 2185,
+            "tp": 451,
+            "fp": 1146,
+            "fn": 1734
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 113,
+            "tp": 0,
+            "fp": 0,
+            "fn": 113
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.8165137614678899,
+            "recall": 0.08238561227188575,
+            "f1": 0.14966966966966966,
+            "support": 7562,
+            "tp": 623,
+            "fp": 140,
+            "fn": 6939
+          }
+        ],
+        "matrix": [
+          [
+            8550,
+            816,
+            0,
+            119
+          ],
+          [
+            1725,
+            451,
+            0,
+            9
+          ],
+          [
+            84,
+            17,
+            0,
+            12
+          ],
+          [
+            6626,
+            313,
+            0,
+            623
+          ]
+        ],
+        "passes": false
+      },
+      "Order raw": {
+        "accuracy": 0.46115275264926336,
+        "macro": 0.26266939489969415,
+        "cart": 0.2616279069767442,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.4983981693363844,
+            "recall": 0.803690036900369,
+            "f1": 0.6152542372881356,
+            "support": 9485,
+            "tp": 7623,
+            "fp": 7672,
+            "fn": 1862
+          },
+          {
+            "label": "Cart",
+            "precision": 0.25579361609094886,
+            "recall": 0.26773455377574373,
+            "f1": 0.2616279069767442,
+            "support": 2185,
+            "tp": 585,
+            "fp": 1702,
+            "fn": 1600
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.013333333333333334,
+            "recall": 0.02654867256637168,
+            "f1": 0.01775147928994083,
+            "support": 113,
+            "tp": 3,
+            "fp": 222,
+            "fn": 110
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.4616384915474642,
+            "recall": 0.09389050515736577,
+            "f1": 0.15604395604395604,
+            "support": 7562,
+            "tp": 710,
+            "fp": 828,
+            "fn": 6852
+          }
+        ],
+        "matrix": [
+          [
+            7623,
+            1273,
+            44,
+            545
+          ],
+          [
+            1343,
+            585,
+            1,
+            256
+          ],
+          [
+            24,
+            59,
+            3,
+            27
+          ],
+          [
+            6305,
+            370,
+            177,
+            710
+          ]
+        ],
+        "passes": false
+      },
+      "Majority": {
+        "accuracy": 0.4903075730162833,
+        "macro": 0.16449878598681927,
+        "cart": 0.0,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.4903075730162833,
+            "recall": 1.0,
+            "f1": 0.6579951439472771,
+            "support": 9485,
+            "tp": 9485,
+            "fp": 9860,
+            "fn": 0
+          },
+          {
+            "label": "Cart",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2185,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2185
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 113,
+            "tp": 0,
+            "fp": 0,
+            "fn": 113
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 7562,
+            "tp": 0,
+            "fp": 0,
+            "fn": 7562
+          }
+        ],
+        "matrix": [
+          [
+            9485,
+            0,
+            0,
+            0
+          ],
+          [
+            2185,
+            0,
+            0,
+            0
+          ],
+          [
+            113,
+            0,
+            0,
+            0
+          ],
+          [
+            7562,
+            0,
+            0,
+            0
+          ]
+        ],
+        "passes": false
+      },
+      "Markov": {
+        "accuracy": 0.5163608167485139,
+        "macro": 0.20426816740851017,
+        "cart": 0.0,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.5040361640297062,
+            "recall": 0.9874538745387453,
+            "f1": 0.667402999964371,
+            "support": 9485,
+            "tp": 9366,
+            "fp": 9216,
+            "fn": 119
+          },
+          {
+            "label": "Cart",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2185,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2185
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 113,
+            "tp": 0,
+            "fp": 0,
+            "fn": 113
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.8165137614678899,
+            "recall": 0.08238561227188575,
+            "f1": 0.14966966966966966,
+            "support": 7562,
+            "tp": 623,
+            "fp": 140,
+            "fn": 6939
+          }
+        ],
+        "matrix": [
+          [
+            9366,
+            0,
+            0,
+            119
+          ],
+          [
+            2176,
+            0,
+            0,
+            9
+          ],
+          [
+            101,
+            0,
+            0,
+            12
+          ],
+          [
+            6939,
+            0,
+            0,
+            623
+          ]
+        ],
+        "passes": false
+      },
+      "Logistic": {
+        "accuracy": 0.6157663478935126,
+        "macro": 0.38212673099869265,
+        "cart": 0.19539886465491485,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.6073008849557522,
+            "recall": 0.7524512387981023,
+            "f1": 0.6721288317558978,
+            "support": 9485,
+            "tp": 7137,
+            "fp": 4615,
+            "fn": 2348
+          },
+          {
+            "label": "Cart",
+            "precision": 0.28141135972461273,
+            "recall": 0.1496567505720824,
+            "f1": 0.19539886465491485,
+            "support": 2185,
+            "tp": 327,
+            "fp": 835,
+            "fn": 1858
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.03125,
+            "recall": 0.017699115044247787,
+            "f1": 0.022598870056497175,
+            "support": 113,
+            "tp": 2,
+            "fp": 62,
+            "fn": 111
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.6982880477461914,
+            "recall": 0.5879396984924623,
+            "f1": 0.6383803575274607,
+            "support": 7562,
+            "tp": 4446,
+            "fp": 1921,
+            "fn": 3116
+          }
+        ],
+        "matrix": [
+          [
+            7137,
+            644,
+            36,
+            1668
+          ],
+          [
+            1620,
+            327,
+            7,
+            231
+          ],
+          [
+            53,
+            36,
+            2,
+            22
+          ],
+          [
+            2942,
+            155,
+            19,
+            4446
+          ]
+        ],
+        "passes": false
+      },
+      "Logistic raw": {
+        "accuracy": 0.607650555699147,
+        "macro": 0.39349258325541336,
+        "cart": 0.23939630497007547,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.6158441319731642,
+            "recall": 0.706483921982077,
+            "f1": 0.6580575468918787,
+            "support": 9485,
+            "tp": 6701,
+            "fp": 4180,
+            "fn": 2784
+          },
+          {
+            "label": "Cart",
+            "precision": 0.27744270205066346,
+            "recall": 0.21052631578947367,
+            "f1": 0.23939630497007547,
+            "support": 2185,
+            "tp": 460,
+            "fp": 1198,
+            "fn": 1725
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.027777777777777776,
+            "recall": 0.035398230088495575,
+            "f1": 0.0311284046692607,
+            "support": 113,
+            "tp": 4,
+            "fp": 140,
+            "fn": 109
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.688982287601321,
+            "recall": 0.6069822798201534,
+            "f1": 0.6453880764904387,
+            "support": 7562,
+            "tp": 4590,
+            "fp": 2072,
+            "fn": 2972
+          }
+        ],
+        "matrix": [
+          [
+            6701,
+            908,
+            39,
+            1837
+          ],
+          [
+            1509,
+            460,
+            1,
+            215
+          ],
+          [
+            44,
+            45,
+            4,
+            20
+          ],
+          [
+            2627,
+            245,
+            100,
+            4590
+          ]
+        ],
+        "passes": false
+      }
+    },
+    "intervals": {
+      "Core": {
+        "accuracy": [
+          0.10551410801899964,
+          0.12193003529213606
+        ],
+        "macro": [
+          0.11418411692005623,
+          0.13387154688128236
+        ],
+        "cart": [
+          -0.029508992211445505,
+          -9.799839877538341e-05
+        ]
+      },
+      "GRU": {
+        "accuracy": [
+          -0.006765706380812658,
+          -0.0025352608637419006
+        ],
+        "macro": [
+          9.873340715279983e-05,
+          0.018193440757596543
+        ],
+        "cart": [
+          0.008168479500282759,
+          0.02570098550882011
+        ]
+      },
+      "Logistic": {
+        "accuracy": [
+          -0.01531827799015196,
+          -0.007389096231571357
+        ],
+        "macro": [
+          0.0014223564602567698,
+          0.021814777606252906
+        ],
+        "cart": [
+          0.024799106262288016,
+          0.06584656021278085
+        ]
+      }
+    },
+    "timing": {
+      "old_order": {
+        "accuracy": 0.5972602739726027,
+        "macro": 0.37424885972934196,
+        "cart": 0.1868748475237863,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.609549795361528,
+            "recall": 0.6948678071539658,
+            "f1": 0.6494186046511627,
+            "support": 9645,
+            "tp": 6702,
+            "fp": 4293,
+            "fn": 2943
+          },
+          {
+            "label": "Cart",
+            "precision": 0.19834282755049198,
+            "recall": 0.17666051660516605,
+            "f1": 0.1868748475237863,
+            "support": 2168,
+            "tp": 383,
+            "fp": 1548,
+            "fn": 1785
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.01818181818181818,
+            "recall": 0.01020408163265306,
+            "f1": 0.013071895424836602,
+            "support": 98,
+            "tp": 1,
+            "fp": 54,
+            "fn": 97
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.7020741671904462,
+            "recall": 0.6010223298358892,
+            "f1": 0.6476300913175823,
+            "support": 7434,
+            "tp": 4468,
+            "fp": 1896,
+            "fn": 2966
+          }
+        ],
+        "matrix": [
+          [
+            6702,
+            1217,
+            22,
+            1704
+          ],
+          [
+            1607,
+            383,
+            6,
+            172
+          ],
+          [
+            48,
+            29,
+            1,
+            20
+          ],
+          [
+            2638,
+            302,
+            26,
+            4468
+          ]
+        ]
+      },
+      "no_same_next": {
+        "accuracy": 0.613026613511475,
+        "macro": 0.3855357992276774,
+        "cart": 0.2171919770773639,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.6144510302003952,
+            "recall": 0.7193523515805705,
+            "f1": 0.6627765374467222,
+            "support": 9079,
+            "tp": 6531,
+            "fp": 4098,
+            "fn": 2548
+          },
+          {
+            "label": "Cart",
+            "precision": 0.24626380766731643,
+            "recall": 0.19425935417734494,
+            "f1": 0.2171919770773639,
+            "support": 1951,
+            "tp": 379,
+            "fp": 1160,
+            "fn": 1572
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.020833333333333332,
+            "recall": 0.01020408163265306,
+            "f1": 0.0136986301369863,
+            "support": 98,
+            "tp": 1,
+            "fp": 47,
+            "fn": 97
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.7040655531043177,
+            "recall": 0.6010223298358892,
+            "f1": 0.6484760522496371,
+            "support": 7434,
+            "tp": 4468,
+            "fp": 1878,
+            "fn": 2966
+          }
+        ],
+        "matrix": [
+          [
+            6531,
+            829,
+            15,
+            1704
+          ],
+          [
+            1412,
+            379,
+            6,
+            154
+          ],
+          [
+            48,
+            29,
+            1,
+            20
+          ],
+          [
+            2638,
+            302,
+            26,
+            4468
+          ]
+        ]
+      },
+      "no_ties": {
+        "accuracy": 0.6263246279460305,
+        "macro": 0.3734926119327062,
+        "cart": 0.1490481976508708,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.6208735909822867,
+            "recall": 0.7319648789748457,
+            "f1": 0.6718579830102375,
+            "support": 8428,
+            "tp": 6169,
+            "fp": 3767,
+            "fn": 2259
+          },
+          {
+            "label": "Cart",
+            "precision": 0.18363273453093812,
+            "recall": 0.125426039536469,
+            "f1": 0.1490481976508708,
+            "support": 1467,
+            "tp": 184,
+            "fp": 818,
+            "fn": 1283
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.023809523809523808,
+            "recall": 0.011904761904761904,
+            "f1": 0.015873015873015872,
+            "support": 84,
+            "tp": 1,
+            "fp": 41,
+            "fn": 83
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.7094927651454921,
+            "recall": 0.6120713305898491,
+            "f1": 0.6571912511967007,
+            "support": 7290,
+            "tp": 4462,
+            "fp": 1827,
+            "fn": 2828
+          }
+        ],
+        "matrix": [
+          [
+            6169,
+            565,
+            12,
+            1682
+          ],
+          [
+            1154,
+            184,
+            4,
+            125
+          ],
+          [
+            41,
+            22,
+            1,
+            20
+          ],
+          [
+            2572,
+            231,
+            25,
+            4462
+          ]
+        ]
+      }
+    },
+    "groups": {
+      "extra": {
+        "Context": {
+          "accuracy": 0.6045367445232793,
+          "macro": 0.3938545358273149,
+          "cart": 0.24070021881838075,
+          "classes": [
+            {
+              "label": "View",
+              "precision": 0.6111869031377899,
+              "recall": 0.7097591888466414,
+              "f1": 0.6567951913209207,
+              "support": 9468,
+              "tp": 6720,
+              "fp": 4275,
+              "fn": 2748
+            },
+            {
+              "label": "Cart",
+              "precision": 0.25647668393782386,
+              "recall": 0.22675217590471827,
+              "f1": 0.24070021881838075,
+              "support": 2183,
+              "tp": 495,
+              "fp": 1435,
+              "fn": 1688
+            },
+            {
+              "label": "Purchase",
+              "precision": 0.05454545454545454,
+              "recall": 0.02654867256637168,
+              "f1": 0.03571428571428571,
+              "support": 113,
+              "tp": 3,
+              "fp": 52,
+              "fn": 110
+            },
+            {
+              "label": "Inactive",
+              "precision": 0.7039026702480644,
+              "recall": 0.5904572564612326,
+              "f1": 0.6422084474556725,
+              "support": 7545,
+              "tp": 4455,
+              "fp": 1874,
+              "fn": 3090
+            }
+          ],
+          "matrix": [
+            [
+              6720,
+              1031,
+              18,
+              1699
+            ],
+            [
+              1525,
+              495,
+              8,
+              155
+            ],
+            [
+              55,
+              35,
+              3,
+              20
+            ],
+            [
+              2695,
+              369,
+              26,
+              4455
+            ]
+          ]
+        },
+        "Core": {
+          "accuracy": 0.4906520275519188,
+          "macro": 0.2696813851105602,
+          "cart": 0.25541338582677164,
+          "classes": [
+            {
+              "label": "View",
+              "precision": 0.502752404573226,
+              "recall": 0.8777989015631601,
+              "f1": 0.6393322820108466,
+              "support": 9468,
+              "tp": 8311,
+              "fp": 8220,
+              "fn": 1157
+            },
+            {
+              "label": "Cart",
+              "precision": 0.2759170653907496,
+              "recall": 0.23774622079706825,
+              "f1": 0.25541338582677164,
+              "support": 2183,
+              "tp": 519,
+              "fp": 1362,
+              "fn": 1664
+            },
+            {
+              "label": "Purchase",
+              "precision": 0.03614457831325301,
+              "recall": 0.02654867256637168,
+              "f1": 0.030612244897959183,
+              "support": 113,
+              "tp": 3,
+              "fp": 80,
+              "fn": 110
+            },
+            {
+              "label": "Inactive",
+              "precision": 0.7874692874692875,
+              "recall": 0.08495692511597085,
+              "f1": 0.15336762770666348,
+              "support": 7545,
+              "tp": 641,
+              "fp": 173,
+              "fn": 6904
+            }
+          ],
+          "matrix": [
+            [
+              8311,
+              979,
+              39,
+              139
+            ],
+            [
+              1612,
+              519,
+              30,
+              22
+            ],
+            [
+              64,
+              34,
+              3,
+              12
+            ],
+            [
+              6544,
+              349,
+              11,
+              641
+            ]
+          ]
+        }
+      },
+      "none": {
+        "Context": {
+          "accuracy": 0.4722222222222222,
+          "macro": 0.16346153846153846,
+          "cart": 0.0,
+          "classes": [
+            {
+              "label": "View",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 17,
+              "tp": 0,
+              "fp": 0,
+              "fn": 17
+            },
+            {
+              "label": "Cart",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 2,
+              "tp": 0,
+              "fp": 1,
+              "fn": 2
+            },
+            {
+              "label": "Purchase",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            {
+              "label": "Inactive",
+              "precision": 0.4857142857142857,
+              "recall": 1.0,
+              "f1": 0.6538461538461539,
+              "support": 17,
+              "tp": 17,
+              "fp": 18,
+              "fn": 0
+            }
+          ],
+          "matrix": [
+            [
+              0,
+              1,
+              0,
+              16
+            ],
+            [
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              17
+            ]
+          ]
+        },
+        "Core": {
+          "accuracy": 0.4444444444444444,
+          "macro": 0.15384615384615385,
+          "cart": 0.0,
+          "classes": [
+            {
+              "label": "View",
+              "precision": 0.45714285714285713,
+              "recall": 0.9411764705882353,
+              "f1": 0.6153846153846154,
+              "support": 17,
+              "tp": 16,
+              "fp": 19,
+              "fn": 1
+            },
+            {
+              "label": "Cart",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 2,
+              "tp": 0,
+              "fp": 1,
+              "fn": 2
+            },
+            {
+              "label": "Purchase",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 0,
+              "tp": 0,
+              "fp": 0,
+              "fn": 0
+            },
+            {
+              "label": "Inactive",
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 17,
+              "tp": 0,
+              "fp": 0,
+              "fn": 17
+            }
+          ],
+          "matrix": [
+            [
+              16,
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              17,
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "changed": 417,
+    "simultaneous": 783,
+    "unambiguous": 17269,
+    "n": 19345,
+    "users": 13982,
+    "exposed": 19309
+  },
+  "cosmetics": {
+    "source": {
+      "source": "cosmetics",
+      "sha256": "9e6412743b279180e025d0d4491033dc693867ae92a7851264ea2dbbf5568922",
+      "n": 20692840,
+      "events": {
+        "remove_from_cart": 3979679,
+        "view": 9657821,
+        "purchase": 1287007,
+        "cart": 5768333
+      },
+      "first": 18170,
+      "last": 18321,
+      "days": 152,
+      "coverage": {}
+    },
+    "features": {
+      "users": 1639358,
+      "counts": {
+        "train": 1047318,
+        "validation": 457381,
+        "test": 523325
+      },
+      "fields": [
+        "Prior views",
+        "Prior adds",
+        "Prior orders",
+        "Prior active days",
+        "Prior visits",
+        "Prior events",
+        "Prior time span",
+        "Prior last gap",
+        "Prior cart gap",
+        "Prior buy gap",
+        "Prior visit events",
+        "Prior visit carts",
+        "Prior visit purchases",
+        "Prior same item",
+        "Prior same category",
+        "Prior item views",
+        "Prior item carts",
+        "Prior item purchases",
+        "Prior events last minute",
+        "Prior events last hour",
+        "Prior events last day",
+        "Prior cart rate",
+        "Prior purchase rate",
+        "Prior same visit",
+        "Earlier page_view",
+        "Earlier user_engagement",
+        "Earlier scroll",
+        "Earlier session_start",
+        "Earlier first_visit",
+        "Earlier view_promotion",
+        "Earlier select_item",
+        "Earlier begin_checkout",
+        "Earlier view_search_results",
+        "Earlier select_promotion",
+        "Earlier add_shipping_info",
+        "Earlier add_payment_info",
+        "Earlier click",
+        "Earlier remove_from_cart",
+        "Earlier other",
+        "Last 30 min page_view",
+        "Last 30 min user_engagement",
+        "Last 30 min scroll",
+        "Last 30 min session_start",
+        "Last 30 min first_visit",
+        "Last 30 min view_promotion",
+        "Last 30 min select_item",
+        "Last 30 min begin_checkout",
+        "Last 30 min view_search_results",
+        "Last 30 min select_promotion",
+        "Last 30 min add_shipping_info",
+        "Last 30 min add_payment_info",
+        "Last 30 min click",
+        "Last 30 min remove_from_cart",
+        "Last 30 min other",
+        "Prior removal gap",
+        "Latest event removal",
+        "Removal within minute",
+        "Removals within hour",
+        "Same item removed",
+        "Same category removed",
+        "Removed in session",
+        "Adds minus removals since last purchase, clipped",
+        "Removals since purchase",
+        "Prior removed to added ratio"
+      ],
+      "dates": [
+        [
+          "2019-11-01",
+          "2019-12-16"
+        ],
+        [
+          "2019-12-24",
+          "2020-01-15"
+        ],
+        [
+          "2020-02-01",
+          "2020-02-22"
+        ]
+      ]
+    },
+    "verified": {
+      "labels": {
+        "train": 1047318,
+        "validation": 457381,
+        "test": 523325
+      },
+      "replayed": 1152
+    },
+    "models": {
+      "Context": {
+        "accuracy": 0.5900176754406917,
+        "macro": 0.4722851466522851,
+        "cart": 0.5703869523504956,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.600184833393233,
+            "recall": 0.5086502480201898,
+            "f1": 0.5506394404013284,
+            "support": 229820,
+            "tp": 116898,
+            "fp": 77872,
+            "fn": 112922
+          },
+          {
+            "label": "Cart",
+            "precision": 0.5919288464091331,
+            "recall": 0.5503579363120217,
+            "f1": 0.5703869523504956,
+            "support": 97224,
+            "tp": 53508,
+            "fp": 36888,
+            "fn": 43716
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.09076505205975555,
+            "recall": 0.192326139088729,
+            "f1": 0.12332769491004152,
+            "support": 2085,
+            "tp": 401,
+            "fp": 4017,
+            "fn": 1684
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.5902430467911064,
+            "recall": 0.7104368782055244,
+            "f1": 0.6447864989472749,
+            "support": 194196,
+            "tp": 137964,
+            "fp": 95777,
+            "fn": 56232
+          }
+        ],
+        "matrix": [
+          [
+            116898,
+            27885,
+            1884,
+            83153
+          ],
+          [
+            29602,
+            53508,
+            1580,
+            12534
+          ],
+          [
+            776,
+            818,
+            401,
+            90
+          ],
+          [
+            47494,
+            8185,
+            553,
+            137964
+          ]
+        ],
+        "passes": false
+      },
+      "Context raw": {
+        "accuracy": 0.5840214016146754,
+        "macro": 0.4667468279535585,
+        "cart": 0.5844795314128239,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.6250971128277361,
+            "recall": 0.43062396658254287,
+            "f1": 0.5099487042080069,
+            "support": 229820,
+            "tp": 98966,
+            "fp": 59355,
+            "fn": 130854
+          },
+          {
+            "label": "Cart",
+            "precision": 0.5621763873186582,
+            "recall": 0.6086254422776269,
+            "f1": 0.5844795314128239,
+            "support": 97224,
+            "tp": 59173,
+            "fp": 46084,
+            "fn": 38051
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.07498543972044264,
+            "recall": 0.24700239808153476,
+            "f1": 0.1150452362336647,
+            "support": 2085,
+            "tp": 515,
+            "fp": 6353,
+            "fn": 1570
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.5812226400768747,
+            "recall": 0.7568590496199715,
+            "f1": 0.6575138399597383,
+            "support": 194196,
+            "tp": 146979,
+            "fp": 105900,
+            "fn": 47217
+          }
+        ],
+        "matrix": [
+          [
+            98966,
+            35538,
+            3146,
+            92170
+          ],
+          [
+            21992,
+            59173,
+            2422,
+            13637
+          ],
+          [
+            553,
+            924,
+            515,
+            93
+          ],
+          [
+            36810,
+            9622,
+            785,
+            146979
+          ]
+        ],
+        "passes": false
+      },
+      "Core": {
+        "accuracy": 0.589364161849711,
+        "macro": 0.47050806390449723,
+        "cart": 0.5727595128814507,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.6018500603962622,
+            "recall": 0.5008093290401183,
+            "f1": 0.5467003279840972,
+            "support": 229820,
+            "tp": 115096,
+            "fp": 76141,
+            "fn": 114724
+          },
+          {
+            "label": "Cart",
+            "precision": 0.5872386406612999,
+            "recall": 0.5589772072739241,
+            "f1": 0.5727595128814507,
+            "support": 97224,
+            "tp": 54346,
+            "fp": 38199,
+            "fn": 42878
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.08810041033067825,
+            "recall": 0.1750599520383693,
+            "f1": 0.11721258831085421,
+            "support": 2085,
+            "tp": 365,
+            "fp": 3778,
+            "fn": 1720
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.5888785046728972,
+            "recall": 0.7138252075222971,
+            "f1": 0.645359826441587,
+            "support": 194196,
+            "tp": 138622,
+            "fp": 96778,
+            "fn": 55574
+          }
+        ],
+        "matrix": [
+          [
+            115096,
+            28926,
+            1822,
+            83976
+          ],
+          [
+            28737,
+            54346,
+            1431,
+            12710
+          ],
+          [
+            762,
+            866,
+            365,
+            92
+          ],
+          [
+            46642,
+            8407,
+            525,
+            138622
+          ]
+        ],
+        "passes": false
+      },
+      "Core raw": {
+        "accuracy": 0.5836850905269192,
+        "macro": 0.46541930716450886,
+        "cart": 0.5841805181173525,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.6250285048268174,
+            "recall": 0.42934470455138807,
+            "f1": 0.5090278780875344,
+            "support": 229820,
+            "tp": 98672,
+            "fp": 59196,
+            "fn": 131148
+          },
+          {
+            "label": "Cart",
+            "precision": 0.5607504044350681,
+            "recall": 0.609653994898379,
+            "f1": 0.5841805181173525,
+            "support": 97224,
+            "tp": 59273,
+            "fp": 46430,
+            "fn": 37951
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.07309322033898305,
+            "recall": 0.2316546762589928,
+            "f1": 0.11112389278730013,
+            "support": 2085,
+            "tp": 483,
+            "fp": 6125,
+            "fn": 1602
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.5808071231621278,
+            "recall": 0.757116521452553,
+            "f1": 0.6573449396658485,
+            "support": 194196,
+            "tp": 147029,
+            "fp": 106117,
+            "fn": 47167
+          }
+        ],
+        "matrix": [
+          [
+            98672,
+            35783,
+            3053,
+            92312
+          ],
+          [
+            21942,
+            59273,
+            2299,
+            13710
+          ],
+          [
+            552,
+            955,
+            483,
+            95
+          ],
+          [
+            36702,
+            9692,
+            773,
+            147029
+          ]
+        ],
+        "passes": false
+      },
+      "GRU": {
+        "accuracy": 0.5913590980748101,
+        "macro": 0.471977733093614,
+        "cart": 0.5714968076806726,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.6032969608583557,
+            "recall": 0.5040031328866069,
+            "f1": 0.549198108175385,
+            "support": 229820,
+            "tp": 115830,
+            "fp": 76165,
+            "fn": 113990
+          },
+          {
+            "label": "Cart",
+            "precision": 0.590381262541531,
+            "recall": 0.5537830165391261,
+            "f1": 0.5714968076806726,
+            "support": 97224,
+            "tp": 53841,
+            "fp": 37356,
+            "fn": 43383
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.09796784956020625,
+            "recall": 0.15491606714628298,
+            "f1": 0.1200297287253809,
+            "support": 2085,
+            "tp": 323,
+            "fp": 2974,
+            "fn": 1762
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.5889265145501529,
+            "recall": 0.7182382747327443,
+            "f1": 0.6471862877930177,
+            "support": 194196,
+            "tp": 139479,
+            "fp": 97357,
+            "fn": 54717
+          }
+        ],
+        "matrix": [
+          [
+            115830,
+            28157,
+            1402,
+            84431
+          ],
+          [
+            29389,
+            53841,
+            1160,
+            12834
+          ],
+          [
+            807,
+            863,
+            323,
+            92
+          ],
+          [
+            45969,
+            8336,
+            412,
+            139479
+          ]
+        ],
+        "passes": false
+      },
+      "GRU raw": {
+        "accuracy": 0.585794678259208,
+        "macro": 0.4681157218528446,
+        "cart": 0.586894194595392,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.6310658199438257,
+            "recall": 0.42331824906448523,
+            "f1": 0.5067255581627311,
+            "support": 229820,
+            "tp": 97287,
+            "fp": 56876,
+            "fn": 132533
+          },
+          {
+            "label": "Cart",
+            "precision": 0.5622921005267572,
+            "recall": 0.6137476343289723,
+            "f1": 0.586894194595392,
+            "support": 97224,
+            "tp": 59671,
+            "fp": 46450,
+            "fn": 37553
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.08128916741271262,
+            "recall": 0.21774580335731414,
+            "f1": 0.11838331160365059,
+            "support": 2085,
+            "tp": 454,
+            "fp": 5131,
+            "fn": 1631
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.5793184078056056,
+            "recall": 0.7680333271540094,
+            "f1": 0.6604598230496046,
+            "support": 194196,
+            "tp": 149149,
+            "fp": 108307,
+            "fn": 45047
+          }
+        ],
+        "matrix": [
+          [
+            97287,
+            35742,
+            2555,
+            94236
+          ],
+          [
+            21660,
+            59671,
+            1923,
+            13970
+          ],
+          [
+            567,
+            963,
+            454,
+            101
+          ],
+          [
+            34649,
+            9745,
+            653,
+            149149
+          ]
+        ],
+        "passes": false
+      },
+      "Order": {
+        "accuracy": 0.5747575598337553,
+        "macro": 0.42598049230712476,
+        "cart": 0.536949529028405,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.5880651311608337,
+            "recall": 0.4670437733878688,
+            "f1": 0.5206138563917506,
+            "support": 229820,
+            "tp": 107336,
+            "fp": 75188,
+            "fn": 122484
+          },
+          {
+            "label": "Cart",
+            "precision": 0.547171624420765,
+            "recall": 0.5271023615568172,
+            "f1": 0.536949529028405,
+            "support": 97224,
+            "tp": 51247,
+            "fp": 42411,
+            "fn": 45977
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.030303030303030304,
+            "recall": 0.0009592326139088729,
+            "f1": 0.0018596001859600185,
+            "support": 2085,
+            "tp": 2,
+            "fp": 64,
+            "fn": 2083
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.5755290860743817,
+            "recall": 0.7322498918618303,
+            "f1": 0.6444989836223834,
+            "support": 194196,
+            "tp": 142200,
+            "fp": 104877,
+            "fn": 51996
+          }
+        ],
+        "matrix": [
+          [
+            107336,
+            31806,
+            19,
+            90659
+          ],
+          [
+            31837,
+            51247,
+            20,
+            14120
+          ],
+          [
+            807,
+            1178,
+            2,
+            98
+          ],
+          [
+            42544,
+            9427,
+            25,
+            142200
+          ]
+        ],
+        "passes": false
+      },
+      "Order raw": {
+        "accuracy": 0.5669555247695027,
+        "macro": 0.4206657592995139,
+        "cart": 0.5766514224313026,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.6263567582730113,
+            "recall": 0.3497780871986772,
+            "f1": 0.4488844340083594,
+            "support": 229820,
+            "tp": 80386,
+            "fp": 47953,
+            "fn": 149434
+          },
+          {
+            "label": "Cart",
+            "precision": 0.5011502106821547,
+            "recall": 0.6789372994322389,
+            "f1": 0.5766514224313026,
+            "support": 97224,
+            "tp": 66009,
+            "fp": 65706,
+            "fn": 31215
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2085,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2085
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.5709212180604776,
+            "recall": 0.7739963747965972,
+            "f1": 0.6571271807583935,
+            "support": 194196,
+            "tp": 150307,
+            "fp": 112964,
+            "fn": 43889
+          }
+        ],
+        "matrix": [
+          [
+            80386,
+            51527,
+            0,
+            97907
+          ],
+          [
+            16269,
+            66009,
+            0,
+            14946
+          ],
+          [
+            320,
+            1654,
+            0,
+            111
+          ],
+          [
+            31364,
+            12525,
+            0,
+            150307
+          ]
+        ],
+        "passes": false
+      },
+      "Majority": {
+        "accuracy": 0.4391534897052501,
+        "macro": 0.15257354161549236,
+        "cart": 0.0,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.4391534897052501,
+            "recall": 1.0,
+            "f1": 0.6102941664619694,
+            "support": 229820,
+            "tp": 229820,
+            "fp": 293505,
+            "fn": 0
+          },
+          {
+            "label": "Cart",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 97224,
+            "tp": 0,
+            "fp": 0,
+            "fn": 97224
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2085,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2085
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 194196,
+            "tp": 0,
+            "fp": 0,
+            "fn": 194196
+          }
+        ],
+        "matrix": [
+          [
+            229820,
+            0,
+            0,
+            0
+          ],
+          [
+            97224,
+            0,
+            0,
+            0
+          ],
+          [
+            2085,
+            0,
+            0,
+            0
+          ],
+          [
+            194196,
+            0,
+            0,
+            0
+          ]
+        ],
+        "passes": false
+      },
+      "Markov": {
+        "accuracy": 0.4797095495151197,
+        "macro": 0.310420200257881,
+        "cart": 0.5421325004903514,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.4621105417203592,
+            "recall": 0.8051605604386042,
+            "f1": 0.5872037674058466,
+            "support": 229820,
+            "tp": 185042,
+            "fp": 215386,
+            "fn": 44778
+          },
+          {
+            "label": "Cart",
+            "precision": 0.5304242567388031,
+            "recall": 0.5543692915329548,
+            "f1": 0.5421325004903514,
+            "support": 97224,
+            "tp": 53898,
+            "fp": 47715,
+            "fn": 43326
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "support": 2085,
+            "tp": 0,
+            "fp": 0,
+            "fn": 2085
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.5686900958466453,
+            "recall": 0.06232878123133329,
+            "f1": 0.11234453313532579,
+            "support": 194196,
+            "tp": 12104,
+            "fp": 9180,
+            "fn": 182092
+          }
+        ],
+        "matrix": [
+          [
+            185042,
+            37517,
+            0,
+            7261
+          ],
+          [
+            41502,
+            53898,
+            0,
+            1824
+          ],
+          [
+            612,
+            1378,
+            0,
+            95
+          ],
+          [
+            173272,
+            8820,
+            0,
+            12104
+          ]
+        ],
+        "passes": false
+      },
+      "Logistic": {
+        "accuracy": 0.5844265036067453,
+        "macro": 0.44801041022202664,
+        "cart": 0.556489380820991,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.602246225604517,
+            "recall": 0.46968497084674965,
+            "f1": 0.527768949820806,
+            "support": 229820,
+            "tp": 107943,
+            "fp": 71291,
+            "fn": 121877
+          },
+          {
+            "label": "Cart",
+            "precision": 0.5724103434027098,
+            "recall": 0.5414300995638937,
+            "f1": 0.556489380820991,
+            "support": 97224,
+            "tp": 52640,
+            "fp": 39322,
+            "fn": 44584
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.05445783132530121,
+            "recall": 0.054196642685851316,
+            "f1": 0.05432692307692308,
+            "support": 2085,
+            "tp": 113,
+            "fp": 1962,
+            "fn": 1972
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.5804706183464372,
+            "recall": 0.7474355805474882,
+            "f1": 0.6534563871693866,
+            "support": 194196,
+            "tp": 145149,
+            "fp": 104905,
+            "fn": 49047
+          }
+        ],
+        "matrix": [
+          [
+            107943,
+            29798,
+            1041,
+            91038
+          ],
+          [
+            30013,
+            52640,
+            795,
+            13776
+          ],
+          [
+            866,
+            1015,
+            113,
+            91
+          ],
+          [
+            40412,
+            8509,
+            126,
+            145149
+          ]
+        ],
+        "passes": false
+      },
+      "Logistic raw": {
+        "accuracy": 0.5836201213395118,
+        "macro": 0.4417444439982252,
+        "cart": 0.5709043407157743,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.6163704886936555,
+            "recall": 0.4298233400052215,
+            "f1": 0.5064652741460813,
+            "support": 229820,
+            "tp": 98782,
+            "fp": 61482,
+            "fn": 131038
+          },
+          {
+            "label": "Cart",
+            "precision": 0.5540051479553327,
+            "recall": 0.5888669464329795,
+            "f1": 0.5709043407157743,
+            "support": 97224,
+            "tp": 57252,
+            "fp": 46090,
+            "fn": 39972
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.05858310626702997,
+            "recall": 0.02062350119904077,
+            "f1": 0.030507272082298687,
+            "support": 2085,
+            "tp": 43,
+            "fp": 691,
+            "fn": 2042
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.5766588798579069,
+            "recall": 0.7690477661743805,
+            "f1": 0.6591008890487465,
+            "support": 194196,
+            "tp": 149346,
+            "fp": 109639,
+            "fn": 44850
+          }
+        ],
+        "matrix": [
+          [
+            98782,
+            35301,
+            362,
+            95375
+          ],
+          [
+            25527,
+            57252,
+            266,
+            14179
+          ],
+          [
+            736,
+            1221,
+            43,
+            85
+          ],
+          [
+            35219,
+            9568,
+            63,
+            149346
+          ]
+        ],
+        "passes": false
+      }
+    },
+    "intervals": {
+      "Core": {
+        "accuracy": [
+          0.00022999615795948336,
+          0.0010667136655962111
+        ],
+        "macro": [
+          0.0006417763555018497,
+          0.0029214402433035114
+        ],
+        "cart": [
+          -0.0031220434548260177,
+          -0.0015734594365655664
+        ]
+      },
+      "GRU": {
+        "accuracy": [
+          -0.0018097804419703878,
+          -0.0008857702643969484
+        ],
+        "macro": [
+          -0.0014091755912040386,
+          0.0020592006217133164
+        ],
+        "cart": [
+          -0.001941317065631823,
+          -0.0002566521603036637
+        ]
+      },
+      "Logistic": {
+        "accuracy": [
+          0.004787248685403733,
+          0.006455356529361202
+        ],
+        "macro": [
+          0.02079467697413761,
+          0.02770849073278488
+        ],
+        "cart": [
+          0.01257731999335052,
+          0.015148026867857232
+        ]
+      }
+    },
+    "timing": {
+      "old_order": {
+        "accuracy": 0.571209095686237,
+        "macro": 0.4466278740293971,
+        "cart": 0.5852689944552675,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.591348770344509,
+            "recall": 0.5143253936357385,
+            "f1": 0.5501542841311845,
+            "support": 223938,
+            "tp": 115177,
+            "fp": 79593,
+            "fn": 108761
+          },
+          {
+            "label": "Cart",
+            "precision": 0.6048608345502013,
+            "recall": 0.5669065195753152,
+            "f1": 0.5852689944552675,
+            "support": 96448,
+            "tp": 54677,
+            "fp": 35719,
+            "fn": 41771
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.09212313263920326,
+            "recall": 0.01939665443454225,
+            "f1": 0.03204598244163616,
+            "support": 20983,
+            "tp": 407,
+            "fp": 4011,
+            "fn": 20576
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.5504682533231225,
+            "recall": 0.7071324935698741,
+            "f1": 0.6190422350895003,
+            "support": 181956,
+            "tp": 128667,
+            "fp": 105074,
+            "fn": 53289
+          }
+        ],
+        "matrix": [
+          [
+            115177,
+            27309,
+            1876,
+            79576
+          ],
+          [
+            28657,
+            54677,
+            1602,
+            11512
+          ],
+          [
+            5666,
+            924,
+            407,
+            13986
+          ],
+          [
+            45270,
+            7486,
+            533,
+            128667
+          ]
+        ]
+      },
+      "no_same_next": {
+        "accuracy": 0.5905484913273426,
+        "macro": 0.4744463452989084,
+        "cart": 0.5771201099973388,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.6022213322653851,
+            "recall": 0.5122636967324061,
+            "f1": 0.5536119694578548,
+            "support": 220162,
+            "tp": 112781,
+            "fp": 74494,
+            "fn": 107381
+          },
+          {
+            "label": "Cart",
+            "precision": 0.5998133038307288,
+            "recall": 0.5560814564724988,
+            "f1": 0.5771201099973388,
+            "support": 93596,
+            "tp": 52047,
+            "fp": 34725,
+            "fn": 41549
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.09093001841620627,
+            "recall": 0.20339855818743563,
+            "f1": 0.1256761056315622,
+            "support": 1942,
+            "tp": 395,
+            "fp": 3949,
+            "fn": 1547
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.5868104804688391,
+            "recall": 0.7071324935698741,
+            "f1": 0.6413771961088777,
+            "support": 181956,
+            "tp": 128667,
+            "fp": 90598,
+            "fn": 53289
+          }
+        ],
+        "matrix": [
+          [
+            112781,
+            26455,
+            1865,
+            79061
+          ],
+          [
+            28486,
+            52047,
+            1551,
+            11512
+          ],
+          [
+            738,
+            784,
+            395,
+            25
+          ],
+          [
+            45270,
+            7486,
+            533,
+            128667
+          ]
+        ]
+      },
+      "no_ties": {
+        "accuracy": 0.5921694789579565,
+        "macro": 0.4798206711338442,
+        "cart": 0.5781810389551801,
+        "classes": [
+          {
+            "label": "View",
+            "precision": 0.605140060712781,
+            "recall": 0.5111601846951253,
+            "f1": 0.5541941005080311,
+            "support": 219172,
+            "tp": 112032,
+            "fp": 73102,
+            "fn": 107140
+          },
+          {
+            "label": "Cart",
+            "precision": 0.6002716532206128,
+            "recall": 0.5576586278541048,
+            "f1": 0.5781810389551801,
+            "support": 91929,
+            "tp": 51265,
+            "fp": 34138,
+            "fn": 40664
+          },
+          {
+            "label": "Purchase",
+            "precision": 0.08567415730337079,
+            "recall": 0.4621212121212121,
+            "f1": 0.14454976303317535,
+            "support": 792,
+            "tp": 366,
+            "fp": 3906,
+            "fn": 426
+          },
+          {
+            "label": "Inactive",
+            "precision": 0.5879212789879249,
+            "recall": 0.7079036287792906,
+            "f1": 0.6423577820389901,
+            "support": 181714,
+            "tp": 128636,
+            "fp": 90162,
+            "fn": 53078
+          }
+        ],
+        "matrix": [
+          [
+            112032,
+            26410,
+            1861,
+            78869
+          ],
+          [
+            27872,
+            51265,
+            1512,
+            11280
+          ],
+          [
+            165,
+            248,
+            366,
+            13
+          ],
+          [
+            45065,
+            7480,
+            533,
+            128636
+          ]
+        ]
+      }
+    },
+    "groups": {
+      "extra": {
+        "Context": {
+          "accuracy": 0.6249674733281291,
+          "macro": 0.4484153573906373,
+          "cart": 0.5797098310957124,
+          "classes": [
+            {
+              "label": "View",
+              "precision": 0.6389860868116304,
+              "recall": 0.7671859761434394,
+              "f1": 0.6972420767945818,
+              "support": 79978,
+              "tp": 61358,
+              "fp": 34666,
+              "fn": 18620
+            },
+            {
+              "label": "Cart",
+              "precision": 0.6045298527684942,
+              "recall": 0.5568474914718362,
+              "f1": 0.5797098310957124,
+              "support": 48076,
+              "tp": 26771,
+              "fp": 17513,
+              "fn": 21305
+            },
+            {
+              "label": "Purchase",
+              "precision": 0.10365251727541955,
+              "recall": 0.07996953541507996,
+              "f1": 0.09028374892519346,
+              "support": 1313,
+              "tp": 105,
+              "fp": 908,
+              "fn": 1208
+            },
+            {
+              "label": "Inactive",
+              "precision": 0.6319864505202032,
+              "recall": 0.321767338726235,
+              "f1": 0.4264257727470614,
+              "support": 24353,
+              "tp": 7836,
+              "fp": 4563,
+              "fn": 16517
+            }
+          ],
+          "matrix": [
+            [
+              61358,
+              14581,
+              490,
+              3549
+            ],
+            [
+              20005,
+              26771,
+              346,
+              954
+            ],
+            [
+              625,
+              523,
+              105,
+              60
+            ],
+            [
+              14036,
+              2409,
+              72,
+              7836
+            ]
+          ]
+        },
+        "Core": {
+          "accuracy": 0.6226645849596669,
+          "macro": 0.44395708024941577,
+          "cart": 0.582173950153636,
+          "classes": [
+            {
+              "label": "View",
+              "precision": 0.6409850352861152,
+              "recall": 0.7540698692140338,
+              "f1": 0.6929440557030092,
+              "support": 79978,
+              "tp": 60309,
+              "fp": 33779,
+              "fn": 19669
+            },
+            {
+              "label": "Cart",
+              "precision": 0.5976298957329361,
+              "recall": 0.5674972959480822,
+              "f1": 0.582173950153636,
+              "support": 48076,
+              "tp": 27283,
+              "fp": 18369,
+              "fn": 20793
+            },
+            {
+              "label": "Purchase",
+              "precision": 0.08823529411764706,
+              "recall": 0.0594059405940594,
+              "f1": 0.07100591715976332,
+              "support": 1313,
+              "tp": 78,
+              "fp": 806,
+              "fn": 1235
+            },
+            {
+              "label": "Inactive",
+              "precision": 0.6143860720830788,
+              "recall": 0.3303905063031249,
+              "f1": 0.4297043979812545,
+              "support": 24353,
+              "tp": 8046,
+              "fp": 5050,
+              "fn": 16307
+            }
+          ],
+          "matrix": [
+            [
+              60309,
+              15314,
+              473,
+              3882
+            ],
+            [
+              19422,
+              27283,
+              264,
+              1107
+            ],
+            [
+              617,
+              557,
+              78,
+              61
+            ],
+            [
+              13740,
+              2498,
+              69,
+              8046
+            ]
+          ]
+        }
+      },
+      "none": {
+        "Context": {
+          "accuracy": 0.5754819334154029,
+          "macro": 0.4538054401388783,
+          "cart": 0.5613478899853034,
+          "classes": [
+            {
+              "label": "View",
+              "precision": 0.5624531626597533,
+              "recall": 0.370657092137051,
+              "f1": 0.44684377363348193,
+              "support": 149842,
+              "tp": 55540,
+              "fp": 43206,
+              "fn": 94302
+            },
+            {
+              "label": "Cart",
+              "precision": 0.5798273768216516,
+              "recall": 0.5440099291934565,
+              "f1": 0.5613478899853034,
+              "support": 49148,
+              "tp": 26737,
+              "fp": 19375,
+              "fn": 22411
+            },
+            {
+              "label": "Purchase",
+              "precision": 0.08693098384728341,
+              "recall": 0.38341968911917096,
+              "f1": 0.1417285132870481,
+              "support": 772,
+              "tp": 296,
+              "fp": 3109,
+              "fn": 476
+            },
+            {
+              "label": "Inactive",
+              "precision": 0.5879046904789873,
+              "recall": 0.7661664007347962,
+              "f1": 0.6653015836496798,
+              "support": 169843,
+              "tp": 130128,
+              "fp": 91214,
+              "fn": 39715
+            }
+          ],
+          "matrix": [
+            [
+              55540,
+              13304,
+              1394,
+              79604
+            ],
+            [
+              9597,
+              26737,
+              1234,
+              11580
+            ],
+            [
+              151,
+              295,
+              296,
+              30
+            ],
+            [
+              33458,
+              5776,
+              481,
+              130128
+            ]
+          ]
+        },
+        "Core": {
+          "accuracy": 0.5755144005086511,
+          "macro": 0.45388954559231465,
+          "cart": 0.5635718078737206,
+          "classes": [
+            {
+              "label": "View",
+              "precision": 0.5639481621015142,
+              "recall": 0.36563179882809893,
+              "f1": 0.44363559805822883,
+              "support": 149842,
+              "tp": 54787,
+              "fp": 42362,
+              "fn": 95055
+            },
+            {
+              "label": "Cart",
+              "precision": 0.5771223850041584,
+              "recall": 0.5506429559697241,
+              "f1": 0.5635718078737206,
+              "support": 49148,
+              "tp": 27063,
+              "fp": 19830,
+              "fn": 22085
+            },
+            {
+              "label": "Purchase",
+              "precision": 0.08806382325866831,
+              "recall": 0.37176165803108807,
+              "f1": 0.14239642768543787,
+              "support": 772,
+              "tp": 287,
+              "fp": 2972,
+              "fn": 485
+            },
+            {
+              "label": "Inactive",
+              "precision": 0.5873758456887865,
+              "recall": 0.768804130873807,
+              "f1": 0.6659543487518711,
+              "support": 169843,
+              "tp": 130576,
+              "fp": 91728,
+              "fn": 39267
+            }
+          ],
+          "matrix": [
+            [
+              54787,
+              13612,
+              1349,
+              80094
+            ],
+            [
+              9315,
+              27063,
+              1167,
+              11603
+            ],
+            [
+              145,
+              309,
+              287,
+              31
+            ],
+            [
+              32902,
+              5909,
+              456,
+              130576
+            ]
+          ]
+        }
+      }
+    },
+    "changed": 22159,
+    "simultaneous": 25669,
+    "unambiguous": 493607,
+    "n": 523325,
+    "users": 298157,
+    "exposed": 153720
+  }
+}

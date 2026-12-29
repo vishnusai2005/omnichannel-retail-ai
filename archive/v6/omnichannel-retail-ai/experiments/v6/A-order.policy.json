@@ -1,0 +1,19 @@
+{
+  "name": "A-order",
+  "sha256": "c71bf8ceceb44fe8b644edbef20939461a5129820ef75c98c4c8934f48fedebc",
+  "n": 727175,
+  "policy": {
+    "offset": [
+      0.0,
+      0.550000011920929,
+      0.0,
+      0.800000011920929
+    ],
+    "validation_argmax": 0.3355524250507369,
+    "validation_policy": 0.4106072303035594
+  },
+  "action": {
+    "temperature": 0.7977541322189575,
+    "threshold": 0.55
+  }
+}

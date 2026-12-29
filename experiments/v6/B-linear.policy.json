@@ -1,0 +1,53 @@
+{
+  "name": "B-linear",
+  "sha256": "7c62c20ce656475b6ddb37054a3fe9f9885181ddf609dc0f22345a5a598ae8aa",
+  "n": 727175,
+  "policy": {
+    "offset": [
+      0.0,
+      0.699999988079071,
+      0.0,
+      0.30000001192092896
+    ],
+    "validation_argmax": 0.34235780604752525,
+    "validation_policy": 0.4230310233888826
+  },
+  "action": {
+    "temperature": 0.8416600948402208,
+    "threshold": 0.55
+  },
+  "channel": {
+    "temperature": 1.061904066566286,
+    "threshold": 0.55
+  },
+  "switch": {
+    "all": {
+      "f1": 0.23,
+      "balanced": 0.31
+    },
+    "online_store": {
+      "f1": 0.11,
+      "balanced": 0.08
+    },
+    "web_store": {
+      "f1": 0.11,
+      "balanced": 0.08
+    },
+    "app_store": {
+      "f1": 0.11,
+      "balanced": 0.07
+    },
+    "web_app": {
+      "f1": 0.17,
+      "balanced": 0.17
+    },
+    "app_web": {
+      "f1": 0.23,
+      "balanced": 0.23
+    },
+    "store_online": {
+      "f1": 0.31,
+      "balanced": 0.48
+    }
+  }
+}

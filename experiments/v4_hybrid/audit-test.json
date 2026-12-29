@@ -1,0 +1,22 @@
+{
+  "test": {
+    "n": 2308236,
+    "history_checks": 1408,
+    "simultaneous": 1662,
+    "last_end": 1579651198,
+    "first": 1578441600,
+    "days": [
+      18269,
+      18270,
+      18271,
+      18272,
+      18273,
+      18274,
+      18275
+    ],
+    "distinct_products": 102057,
+    "v3_slots": 4096,
+    "v3_products_sharing_slot": 102057,
+    "v4_unique_pairs": 102057
+  }
+}

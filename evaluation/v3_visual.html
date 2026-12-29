@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Journey Lab | Transformer V3</title>
+<style>
+@page {size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;background:#f2f5f3;color:#153239;font:16px/1.48 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px;max-width:960px;margin:auto;padding:22px 0}
+nav strong{margin-right:auto;white-space:nowrap}a{color:#066f64}
+button,nav a{cursor:pointer;color:#11594f;border:1px solid #b1d6cf;background:#fff;display:inline-flex;text-decoration:none;font:600 13px Arial;border-radius:7px;padding:10px 13px}
+button:hover,nav a:hover{background:#daefe9}
+nav a:first-of-type{background:#105854;color:white}
+section{background:white;max-width:960px;margin:0 auto 26px;padding:45px 65px 30px;border-radius:15px;box-shadow:0 1px 8px #183f370c}
+header,footer{color:#466563;font:600 12px/1.3 Arial;letter-spacing:.32px;display:flex;gap:16px;align-items:center;justify-content:space-between}
+header{border-bottom:1px solid #cee0dc;padding-bottom:15px;margin-bottom:26px}
+footer{font-weight:400;border-top:1px solid #cee0dc;padding-top:12px;margin-top:28px}
+h1{font:700 38px/1.1 Georgia;letter-spacing:-.8px;margin:0 0 18px}
+h2{font-size:19px;line-height:1.2;color:#07685f;margin:26px 0 11px}
+p{margin:0 0 13px}
+.lead{font:22px/1.34 Georgia;color:#175852}
+small{display:block;color:#496663;font-size:14px}
+.callout{padding:14px 18px;border-left:3px solid #1c8171;background:#edf7f3;margin:16px 0}
+.block{overflow:auto;margin:12px 0 16px}
+table{width:100%;font:14px/1.22 Arial;font-variant-numeric:tabular-nums;border-collapse:collapse;white-space:nowrap}
+td,th{text-align:right;padding:8px 6px;border-bottom:1px solid #dde7e4}
+td:first-child,th:first-child{text-align:left}
+th{color:#145e57;background:#edf5f3}
+tr.hi{background:#eef7f2;color:#10453f;font-weight:bold}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid #276962;border-bottom:1px solid #bfd4d0;padding:12px 0;margin:16px 0}
+.kpis div{border-left:1px solid #d7e4e2;padding:0 14px}
+.kpis div:first-child{padding-left:0;border:0}
+.kpis b{font-size:30px;font-weight:630;letter-spacing:-.6px;display:block;line-height:1.4}
+.kpis span{color:#376961;font-size:14px} .kpis em{font-size:13px;color:#5f5c47;font-style:normal}
+.row{display:flex;align-items:center;justify-content:space-between;gap:15px;margin:18px 0 7px}.row h2{margin:0}
+td .share{display:none}
+.pct td .share{display:inline}
+.pct td .number{display:none}
+@media screen and (max-width:980px){nav{padding:18px} section{padding:32px}}
+@media screen and (max-width:660px){
+body{font-size:15px}section{padding:24px 16px;border-radius:0;margin-bottom:14px}
+h1{font-size:30px}.lead{font-size:19px}header,footer{font-size:10.5px}
+.kpis{grid-template-columns:repeat(2,1fr);row-gap:12px}.kpis div:nth-child(3){padding-left:0;border:0}
+table{font-size:13px}.block{max-width:100%}td:first-child,th:first-child{position:sticky;left:0;background:#f2f7f5}
+button,nav a{padding:9px;font-size:12px}nav{gap:6px}nav strong{width:100%}
+}
+@media print{
+body{background:white;font:10.75pt/1.38 Arial;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+nav,button{display:none}
+section{position:relative;width:210mm;height:296.8mm;max-width:none;border-radius:0;box-shadow:none;break-after:page;padding:15mm 17mm 18mm;margin:0}
+section:last-of-type{break-after:auto}
+header,footer{font-size:8.5pt}
+header{padding-bottom:3mm;margin-bottom:6mm}
+footer{position:absolute;bottom:10mm;left:17mm;right:17mm;padding-top:3mm}
+h1{font-size:24pt;margin:0 0 4mm}
+h2{font-size:13.3pt;margin:5mm 0 2.5mm}
+p{margin-bottom:3mm}.lead{font-size:13.5pt}
+.callout{margin:3.5mm 0;padding:3.5mm}
+table{font:9.4pt/1.2 Arial}
+td,th{padding:1.5mm 1mm}
+.block{margin:2.5mm 0 3.8mm;overflow:visible}
+small{font:9.6pt/1.35 Arial}
+.kpis{padding:3mm 0;margin:4mm 0}.kpis span{font-size:9.75pt}.kpis b{font-size:19pt}.kpis em{font-size:9.1pt}
+.dense table{font-size:9pt}.dense td,.dense th{padding:1.12mm .85mm}.dense small+p{margin-top:3mm}.dense p{font-size:10.5pt}
+.row{margin:5mm 0 2mm}
+}
+</style>
+<nav><strong>Journey Lab &nbsp; / &nbsp; Transformer V3</strong><a href="#errors">Errors</a><a href="#training">Training</a><a href="#validation">Validation</a><button onclick="download('results')">Results CSV</button><button onclick="download('epochs')">Training CSV</button><button onclick="window.print()">Print</button></nav>
+<!-- CONTENT -->
+<script>
+const files=/* FILES */;
+function download(key){
+ const a=document.createElement("a");
+ a.href="data:text/csv;base64,"+files[key];
+ a.download=key==="epochs"?"v3_training.csv":"transformer_v3.csv";
+ a.click()
+}
+function switchCounts(b){
+ const on=document.getElementById("matrix").classList.toggle("pct");
+ b.textContent=on?"Show counts":"Show row percentages";b.setAttribute("aria-pressed",on)
+}
+</script>
+</html>

@@ -1,0 +1,25 @@
+{
+  "status": {
+    "status": "ready",
+    "customers": 768
+  },
+  "checkpoints": {
+    "A-majority": "5c4829a6ee4ec32a18d7dda54b2420c2fc19a44d2c062aeac8c8480ec46bf76f",
+    "A-markov": "7a80230e8e8d4736afff934b5bb28f21267feef4267bf90561ad9226c5f24c6c",
+    "A-linear": "85f164b11f155209a6baedfb83b43f50db18e50e1f7f3358769a02cf81e7e947",
+    "A-gru": "92c3aefef294ddd9712031113b35ed0b835a622f21e7d54b3d9b4c63e0efa4a2",
+    "A-order": "c71bf8ceceb44fe8b644edbef20939461a5129820ef75c98c4c8934f48fedebc",
+    "A-full": "e95fd00e45df99ed71e7d6086f3e144a96e76887ba7786cc185b4cafe35ac53f",
+    "B-majority": "cdc45ff4148e5711aade050d537f50af15569760559ff3f29c17c98cb1d862de",
+    "B-markov": "cc060b998a11d81827eb1eed8e5d59fc32f6a2b6ad5fdeea76db78c571cfd0e9",
+    "B-linear": "7c62c20ce656475b6ddb37054a3fe9f9885181ddf609dc0f22345a5a598ae8aa",
+    "B-gru": "6af07120ea319aa7fa9ad1a568fcd0ea63be4edc6aa8badaa4a8229a9332cd37",
+    "B-order": "259a41d287822ff1629997cce54c6f4564716a39f3b913ee1bda26dea6b7ee80",
+    "B-full": "4f055ec384ba36ebb30c2ead605cb406a64dbff0b6d693664a321a47d528553d",
+    "B-no_inventory": "6ae1acffb978015c7ace93b1f9d59a455ec8e4e00576bf302181013dd777d509",
+    "B-no_promo": "2bc086ce0f02eb5fa881f7d711649d61a9116f8a2b235a40852021728dfdb088",
+    "B-no_time": "c2c1e196d196921db6ae12ab7000479e0861a29bee4205b4b7ad199d1a52a2c7",
+    "B-no_behavior": "905aa9b55d9461455374bc4800ad083984072bd02249f4673065ad08ae38bc06",
+    "B-no_channel": "568c7b932e6816a954aa689d06df7d9d78f7ae95a27b30a3bca42e5a7ae1dec7"
+  }
+}
