@@ -4,6 +4,10 @@ B.Tech AI & ML · Mohan Babu University · Section B1, Batch 4
 
 [Dashboard](http://127.0.0.1:8765/) · [Swagger](http://127.0.0.1:8765/docs) · [Presentation with notes](http://127.0.0.1:8765/presentation.html) · [Updated report](docs/updated.pdf) · [Original report](docs/report.pdf) · [IEEE-style draft](docs/paper.pdf) · [Viva](docs/VIVA.md) · [Résumé](docs/RESUME.md)
 
+## Datasets
+
+Download the Transformer V4 hybrid dataset ZIP from the [Google Drive folder](https://drive.google.com/drive/folders/12UsxIpcyyTJZrLWJMsbmn3RB81QOfElG?usp=sharing).
+
 ## January 8–14 benchmark · Transformer V4 and LightGBM
 
 [Interactive results](docs/hybrid-study.html) · [Five-page report](docs/hybrid-study.pdf) · [All model scores](reports/hybrid.csv) · [Coverage by confidence](reports/hybrid_coverage.csv) · [Methods and reproduction](docs/HYBRID.md)
